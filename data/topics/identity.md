@@ -1,12 +1,12 @@
 # Netskope Docs — Identity
-_Generated: 2026-11-28 16:06 UTC_
+_Generated: 2026-11-29 16:09 UTC_
 _Pages: 49_
 
 ---
 ## Integrate an Identity Provider (IdP)
 **URL:** https://docs.netskope.com/en/integrate-an-identity-provider-idp/
 **Last Modified:** 2025-08-31T01:50:48+00:00
-**Scraped:** 2026-11-28T14:59:52.290375+00:00
+**Scraped:** 2026-11-29T14:59:58.543766+00:00
 
 Integrate an Identity Provider (IdP) - Netskope Technical Documentation
 Integrate an Identity Provider (IdP)
@@ -51,8 +51,9 @@ Integrate an Identity Provider (IdP)
 ## Configure the 3rd-Party Identity Service Provider Proxy Settings
 **URL:** https://docs.netskope.com/en/configure-the-3rd-party-identity-service-provider-proxy-settings/
 **Last Modified:** 2025-09-04T02:27:26+00:00
-**Scraped:** 2026-11-28T15:11:20.009836+00:00
+**Scraped:** 2026-11-29T15:11:48.321577+00:00
 
+Configure the 3rd-Party Identity Service Provider Proxy Settings - Netskope Technical Documentation
 Configure the 3rd-Party Identity Service Provider Proxy Settings
 You need to have the SAML Proxy Settings dialog box open in the Netskope tenant UI to complete these steps.
 Login to the SSO Identify Provider Administration UI.
@@ -67,8 +68,9 @@ Configure the 3rd-Party Identity Service Provider Proxy Settings
 ## Configure the SAML Proxy in the Netskope UI
 **URL:** https://docs.netskope.com/en/configure-the-saml-proxy-in-the-netskope-ui/
 **Last Modified:** 2025-09-04T02:26:57+00:00
-**Scraped:** 2026-11-28T15:11:22.138362+00:00
+**Scraped:** 2026-11-29T15:11:50.497697+00:00
 
+Configure the SAML Proxy in the Netskope UI - Netskope Technical Documentation
 Configure the SAML Proxy in the Netskope UI
 The SAML Proxy must be configured with the Assertion Consumer Service (ACS) URL, Identity Provider (IdP) URL, and IdP Certificate by following these procedures.
 To configure the SAML Reverse Proxy in the Netskope UI:
@@ -128,14 +130,14 @@ Tip
 To update your CA, click the Replace link at the bottom of this window.
 In this Topic
 Configure the SAML Proxy in the Netskope UI
-Configure the SAML Proxy in the Netskope UI - Netskope Technical Documentation
 
 ---
 ## SAML Reverse Proxy Global Settings
 **URL:** https://docs.netskope.com/en/saml-reverse-proxy-global-settings/
 **Last Modified:** 2025-09-04T02:25:24+00:00
-**Scraped:** 2026-11-28T15:11:56.593952+00:00
+**Scraped:** 2026-11-29T15:12:26.314319+00:00
 
+SAML Reverse Proxy Global Settings - Netskope Technical Documentation
 SAML Reverse Proxy Global Settings
 Netskope SAML Reverse Proxy has a global settings feature. Go to
 Settings > Security Cloud Platform > Reverse Proxy > SAML
@@ -157,13 +159,12 @@ Save
 .
 In this Topic
 SAML Reverse Proxy Global Settings
-SAML Reverse Proxy Global Settings - Netskope Technical Documentation
 
 ---
 ## SAML Reverse Proxy
 **URL:** https://docs.netskope.com/en/saml-reverse-proxy/
 **Last Modified:** 2025-09-04T02:24:46+00:00
-**Scraped:** 2026-11-28T15:11:58.743303+00:00
+**Scraped:** 2026-11-29T15:12:28.519870+00:00
 
 SAML Reverse Proxy
 Netskope SAML proxy is required to direct the cloud app by your company to the reverse proxy running in your tenant in the Netskope cloud. If you use Netskope Client,  the traffic is redirected directly to the Netskope Cloud,
@@ -175,13 +176,12 @@ Configure the 3rd-Party Identity Service Provider Proxy Settings
 Configure the SaaS App Service Provider Proxy Settings
 In this Topic
 SAML Reverse Proxy
-SAML Reverse Proxy - Netskope Technical Documentation
 
 ---
 ## User Identity Methods for IPSec and GRE Tunnels
 **URL:** https://docs.netskope.com/en/user-identity-methods-for-ipsec-and-gre-tunnels-432170/
 **Last Modified:** 2026-05-26T19:48:17+00:00
-**Scraped:** 2026-11-28T15:12:02.077305+00:00
+**Scraped:** 2026-11-29T15:12:32.111388+00:00
 
 User Identity Methods for IPSec and GRE Tunnels - Netskope Technical Documentation
 User Identity Methods for IPSec and GRE Tunnels
@@ -392,8 +392,9 @@ User Identity Methods for IPSec and GRE Tunnels
 ## User Identity Methods for IPSec and GRE Tunnels
 **URL:** https://docs.netskope.com/en/user-identity-methods-for-ipsec-and-gre-tunnels/
 **Last Modified:** 2026-05-28T18:12:35+00:00
-**Scraped:** 2026-11-28T15:12:03.172426+00:00
+**Scraped:** 2026-11-29T15:12:33.223634+00:00
 
+User Identity Methods for IPSec and GRE Tunnels - Netskope Technical Documentation
 User Identity Methods for IPSec and GRE Tunnels
 To steer tunnel traffic and identify users, you can use one of the following methods:
 Configuring the Netskope Client
@@ -602,8 +603,9 @@ User Identity Methods for IPSec and GRE Tunnels
 ## Add an Azure AD Account in Netskope SAML – Forward Proxy
 **URL:** https://docs.netskope.com/en/add-an-azure-ad-account-in-netskope-saml-forward-proxy/
 **Last Modified:** 2025-09-01T13:15:50+00:00
-**Scraped:** 2026-11-28T15:12:09.615921+00:00
+**Scraped:** 2026-11-29T15:12:39.880312+00:00
 
+Add an Azure AD Account in Netskope SAML – Forward Proxy - Netskope Technical Documentation
 Add an Azure AD Account in Netskope SAML – Forward Proxy
 Log in to the Netskope UI.
 Go to
@@ -625,14 +627,14 @@ OK
 The account is added.
 In this Topic
 Add an Azure AD Account in Netskope SAML – Forward Proxy
-Add an Azure AD Account in Netskope SAML – Forward Proxy - Netskope Technical Documentation
 
 ---
 ## Bypass SAML Forward Proxy Authentication Methods
 **URL:** https://docs.netskope.com/en/bypass-saml-forward-proxy-authentication-methods/
 **Last Modified:** 2025-08-31T01:55:21+00:00
-**Scraped:** 2026-11-28T15:12:21.668601+00:00
+**Scraped:** 2026-11-29T15:12:52.227285+00:00
 
+Bypass SAML Forward Proxy Authentication Methods - Netskope Technical Documentation
 Bypass SAML Forward Proxy Authentication Methods
 There are use cases where SAML Auth will need to be bypassed for traffic steered via the IPSec or GRE tunnel.
 Netskope has three methods of bypass:
@@ -651,14 +653,14 @@ Settings > Security Cloud Platform > Forward Proxy > SAML
 .
 In this Topic
 Bypass SAML Forward Proxy Authentication Methods
-Bypass SAML Forward Proxy Authentication Methods - Netskope Technical Documentation
 
 ---
 ## Configure ADFS for Netskope SAML
 **URL:** https://docs.netskope.com/en/configure-adfs-for-netskope-saml/
 **Last Modified:** 2025-08-31T01:55:40+00:00
-**Scraped:** 2026-11-28T15:12:35.699543+00:00
+**Scraped:** 2026-11-29T15:13:06.666680+00:00
 
+Configure ADFS for Netskope SAML - Netskope Technical Documentation
 Configure ADFS for Netskope SAML
 Add the Netskope Secure Web Gateway service as a relying party trust. Open the ADFS Management window and select the Relying Party Trusts folder. Right click the Relying Party Trusts folder to add a Relying Part Trust.
 When the Add Relying Party Trust wizard appears, click
@@ -741,14 +743,14 @@ Finish
 .
 In this Topic
 Configure ADFS for Netskope SAML
-Configure ADFS for Netskope SAML - Netskope Technical Documentation
 
 ---
 ## Configure ADFS for Netskope SSO Manually
 **URL:** https://docs.netskope.com/en/configure-adfs-for-netskope-sso-manually/
 **Last Modified:** 2025-08-31T01:38:38+00:00
-**Scraped:** 2026-11-28T15:12:36.776675+00:00
+**Scraped:** 2026-11-29T15:13:07.786572+00:00
 
+Configure ADFS for Netskope SSO Manually - Netskope Technical Documentation
 Configure ADFS for Netskope SSO Manually
 To complete these steps, you need the Netskope Assertion Consumer Service URL, Service Provider Entity ID, and SAML certificate. Go to
 Settings > Administration > SSO
@@ -892,14 +894,14 @@ Configure Netskope SSO for ADFS
 section to complete the integration.
 In this Topic
 Configure ADFS for Netskope SSO Manually
-Configure ADFS for Netskope SSO Manually - Netskope Technical Documentation
 
 ---
 ## Configure ADFS for Netskope SSO using the Metadata File
 **URL:** https://docs.netskope.com/en/configure-adfs-for-netskope-sso-using-the-metadata-file/
 **Last Modified:** 2025-08-31T01:38:37+00:00
-**Scraped:** 2026-11-28T15:12:37.848476+00:00
+**Scraped:** 2026-11-29T15:13:08.896576+00:00
 
+Configure ADFS for Netskope SSO using the Metadata File - Netskope Technical Documentation
 Configure ADFS for Netskope SSO using the Metadata File
 To complete these steps, you need the Netskope Metadata file. Go to
 Settings > Administration > SSO
@@ -1035,7 +1037,7 @@ Configure ADFS for Netskope SSO using the Metadata File
 ## Configure an Enterprise Application in Microsoft Azure Active Directory for SAML Auth
 **URL:** https://docs.netskope.com/en/configure-an-enterprise-application-in-microsoft-azure-active-directory-for-saml-auth/
 **Last Modified:** 2025-09-01T13:15:49+00:00
-**Scraped:** 2026-11-28T15:12:41.110045+00:00
+**Scraped:** 2026-11-29T15:13:12.237537+00:00
 
 Configure an Enterprise Application in Microsoft Azure Active Directory for SAML Auth - Netskope Technical Documentation
 Configure an Enterprise Application in Microsoft Azure Active Directory for SAML Auth
@@ -1127,7 +1129,7 @@ Configure an Enterprise Application in Microsoft Azure Active Directory for SAML
 ## Configure Google IdP for Netskope SAML Forward Proxy
 **URL:** https://docs.netskope.com/en/configure-google-idp-for-netskope-saml-forward-proxy/
 **Last Modified:** 2025-08-31T01:55:36+00:00
-**Scraped:** 2026-11-28T15:12:43.321196+00:00
+**Scraped:** 2026-11-29T15:13:14.446612+00:00
 
 Configure Google IdP for Netskope SAML Forward Proxy - Netskope Technical Documentation
 Configure Google IdP for Netskope SAML Forward Proxy
@@ -1189,7 +1191,7 @@ Configure Google IdP for Netskope SAML Forward Proxy
 ## Configure Netskope SAML for ADFS
 **URL:** https://docs.netskope.com/en/configure-netskope-saml-for-adfs/
 **Last Modified:** 2025-08-31T01:55:40+00:00
-**Scraped:** 2026-11-28T15:12:48.694395+00:00
+**Scraped:** 2026-11-29T15:13:19.996593+00:00
 
 Configure Netskope SAML for ADFS - Netskope Technical Documentation
 Configure Netskope SAML for ADFS
@@ -1225,8 +1227,9 @@ Configure Netskope SAML for ADFS
 ## Configure Netskope SSO for ADFS
 **URL:** https://docs.netskope.com/en/configure-netskope-sso-for-adfs/
 **Last Modified:** 2025-08-31T01:38:39+00:00
-**Scraped:** 2026-11-28T15:12:51.926870+00:00
+**Scraped:** 2026-11-29T15:13:23.328180+00:00
 
+Configure Netskope SSO for ADFS - Netskope Technical Documentation
 Configure Netskope SSO for ADFS
 To complete these steps, you need the IdP URL, the IdP Entity ID, and the IdP certificate from ADFS. The IdP URL and IdP Entity ID can be found by browsing the federation metadata URL on the ADFS server (ex.
 https://
@@ -1270,13 +1273,12 @@ https://
 ) and log in as tenant admin to turn this feature off.
 In this Topic
 Configure Netskope SSO for ADFS
-Configure Netskope SSO for ADFS - Netskope Technical Documentation
 
 ---
 ## Configure the Netskope Plugin with SailPoint IdentityIQ
 **URL:** https://docs.netskope.com/en/configure-the-netskope-plugin-with-sailpoint-identityiq/
 **Last Modified:** 2026-10-19T07:16:10+00:00
-**Scraped:** 2026-11-28T15:12:58.345557+00:00
+**Scraped:** 2026-11-29T15:13:29.925086+00:00
 
 Configure the Netskope Plugin with SailPoint IdentityIQ
 The Netskope Plugin provides an easy way to generate alerts for use in IdentityIQ. When installed, Identity administrators can specify which information Netskope sends to IdentityIQ in order to create alerts, as well as what actions IdentityIQ should take based on the content of those alerts. In addition to creating Netskope policy alerts, the plugin also provides an interface to view all the upstream ‘sources’ that generated the initial alert in Netskope.
@@ -1288,13 +1290,12 @@ SailPoint Developer Community
 .
 In this Topic
 Configure the Netskope Plugin with SailPoint IdentityIQ
-Configure the Netskope Plugin with SailPoint IdentityIQ - Netskope Technical Documentation
 
 ---
 ## CrowdStrike Falcon Identity Protection Plugin for User Risk Exchange
 **URL:** https://docs.netskope.com/en/crowdstrike-falcon-identity-protection-plugin-for-user-risk-exchange/
 **Last Modified:** 2026-05-28T00:23:50+00:00
-**Scraped:** 2026-11-28T15:13:17.733366+00:00
+**Scraped:** 2026-11-29T15:13:51.411078+00:00
 
 CrowdStrike Falcon Identity Protection Plugin for User Risk Exchange - Netskope Technical Documentation
 CrowdStrike Falcon Identity Protection Plugin for User Risk Exchange
@@ -1474,8 +1475,9 @@ CrowdStrike Falcon Identity Protection Plugin for User Risk Exchange
 ## Disable the Re-Sign SAML Assertion
 **URL:** https://docs.netskope.com/en/disable-the-re-sign-saml-assertion/
 **Last Modified:** 2025-08-31T01:55:01+00:00
-**Scraped:** 2026-11-28T15:13:18.796987+00:00
+**Scraped:** 2026-11-29T15:13:52.508029+00:00
 
+Disable the Re-Sign SAML Assertion - Netskope Technical Documentation
 Disable the Re-Sign SAML Assertion
 If you are working within a new Okta environment, log into your Netskope tenant to disable the Re-Sign SAML Assertion setting following the steps below.
 Go to
@@ -1487,13 +1489,12 @@ Save
 .
 In this Topic
 Disable the Re-Sign SAML Assertion
-Disable the Re-Sign SAML Assertion - Netskope Technical Documentation
 
 ---
 ## Enable Authentication and Configure SSO Domain Bypass Settings
 **URL:** https://docs.netskope.com/en/enable-authentication-and-configure-sso-domain-bypass-settings/
 **Last Modified:** 2025-08-31T01:55:19+00:00
-**Scraped:** 2026-11-28T15:13:22.024173+00:00
+**Scraped:** 2026-11-29T15:13:55.802278+00:00
 
 Enable Authentication and Configure SSO Domain Bypass Settings - Netskope Technical Documentation
 Enable Authentication and Configure SSO Domain Bypass Settings
@@ -1537,8 +1538,9 @@ Enable Authentication and Configure SSO Domain Bypass Settings
 ## Get Netskope SAML Settings
 **URL:** https://docs.netskope.com/en/get-netskope-saml-settings/
 **Last Modified:** 2025-09-01T13:15:49+00:00
-**Scraped:** 2026-11-28T15:13:27.696493+00:00
+**Scraped:** 2026-11-29T15:14:01.315254+00:00
 
+Get Netskope SAML Settings - Netskope Technical Documentation
 Get Netskope SAML Settings
 Log in to your tenant WebUI
 Go to
@@ -1561,14 +1563,14 @@ SAML Certificate
 details of the IdP account.
 In this Topic
 Get Netskope SAML Settings
-Get Netskope SAML Settings - Netskope Technical Documentation
 
 ---
 ## Get the Netskope SAML Settings
 **URL:** https://docs.netskope.com/en/get-the-netskope-saml-settings/
 **Last Modified:** 2025-08-31T01:55:36+00:00
-**Scraped:** 2026-11-28T15:13:29.861020+00:00
+**Scraped:** 2026-11-29T15:14:03.541705+00:00
 
+Get the Netskope SAML Settings - Netskope Technical Documentation
 Get the Netskope SAML Settings
 Log in to the Netskope UI.
 Go to
@@ -1576,14 +1578,14 @@ Settings > Security Cloud Platform > Forward Proxy > SAML
 . Copy the SAML Entity ID and SAML ACS URL to a text editor. These will be used to configure Google SAML Auth later in the integration.
 In this Topic
 Get the Netskope SAML Settings
-Get the Netskope SAML Settings - Netskope Technical Documentation
 
 ---
 ## Netskope Explicit Proxy for Chromebooks with Google SAML Forward Proxy
 **URL:** https://docs.netskope.com/en/netskope-explicit-proxy-for-chromebooks-with-google-saml-forward-proxy/
 **Last Modified:** 2026-10-19T07:18:25+00:00
-**Scraped:** 2026-11-28T15:14:14.230858+00:00
+**Scraped:** 2026-11-29T15:14:49.542745+00:00
 
+Netskope Explicit Proxy for Chromebooks with Google SAML Forward Proxy - Netskope Technical Documentation
 Netskope Explicit Proxy for Chromebooks with Google SAML Forward Proxy
 This document explains how to configure Google SAML forward proxy and Chromebook for protection using explicit proxy. SAML forward proxy is required to provide identity to traffic reaching our edge from the Cloud explicit proxy.
 Refer the
@@ -1790,14 +1792,14 @@ proxy-
 with your tenant name and save your changes.
 In this Topic
 Netskope Explicit Proxy for Chromebooks with Google SAML Forward Proxy
-Netskope Explicit Proxy for Chromebooks with Google SAML Forward Proxy - Netskope Technical Documentation
 
 ---
 ## Netskope Forward Proxy over IPSec/GRE with Azure AD SAML Auth
 **URL:** https://docs.netskope.com/en/netskope-forward-proxy-over-ipsec-gre-with-azure-ad-saml-auth/
 **Last Modified:** 2025-08-31T01:55:17+00:00
-**Scraped:** 2026-11-28T15:14:15.296458+00:00
+**Scraped:** 2026-11-29T15:14:50.631512+00:00
 
+Netskope Forward Proxy over IPSec/GRE with Azure AD SAML Auth - Netskope Technical Documentation
 Netskope Forward Proxy over IPSec/GRE with Azure AD SAML Auth
 Netskope integrates with identity providers to gather user identity information for traffic steered through an IPSec or GRE tunnel. This guide explains how to configure Azure AD SAML Auth with Netskope Forward Proxy over IPSec or GRE tunnels. This guide does not cover how to configure an IPSec or GRE tunnel and installing Netskope certificates onto the devices connecting to the web via the tunnel. Refer to
 IPSec
@@ -1823,14 +1825,14 @@ Bypass SAML Forward Proxy Authentication Methods
 Tips and FAQs
 In this Topic
 Netskope Forward Proxy over IPSec/GRE with Azure AD SAML Auth
-Netskope Forward Proxy over IPSec/GRE with Azure AD SAML Auth - Netskope Technical Documentation
 
 ---
 ## Single Sign On with Okta
 **URL:** https://docs.netskope.com/en/sso-with-okta/
 **Last Modified:** 2025-08-31T01:38:36+00:00
-**Scraped:** 2026-11-28T15:14:30.544968+00:00
+**Scraped:** 2026-11-29T15:15:06.284108+00:00
 
+Single Sign On with Okta - Netskope Technical Documentation
 Single Sign On with Okta
 Netskope integrates with multiple third-party applications to provide a wide range of solutions. You can configure single sign-on (SSO) on the Netskope Admin Console to connect to these applications with or without authentication. Using the SSO Enabled feature in the Netskope Admin Console, you can set up forced authentication when connecting to third-party applications through Okta.
 In these instructions,
@@ -1926,14 +1928,14 @@ Save
 The integration to assign custom roles for Netskope admins via Okta is complete.
 In this Topic
 Single Sign On with Okta
-Single Sign On with Okta - Netskope Technical Documentation
 
 ---
 ## Single Sign On with Entra ID
 **URL:** https://docs.netskope.com/en/sso-with-entra-id/
 **Last Modified:** 2026-05-06T13:54:39+00:00
-**Scraped:** 2026-11-28T15:14:31.636360+00:00
+**Scraped:** 2026-11-29T15:15:07.415163+00:00
 
+Single Sign On with Entra ID - Netskope Technical Documentation
 Single Sign On with Entra ID
 Single Sign On with Microsoft Entra ID
 This document explains how to configure Microsoft Entra ID for Single Sign On (SSO) to the Netskope tenant. Netskope now offers a gallery application in Microsoft Entra ID for both admin SSO and user provisioning via SCIM.
@@ -2099,13 +2101,12 @@ Assign
 This completes the setup. You can test by logging in to your Netskope tenant and verifying that SSO works. You can also try an Azure AD initated login as both should work.
 In this Topic
 Single Sign On with Entra ID
-Single Sign On with Entra ID - Netskope Technical Documentation
 
 ---
 ## Single Sign On with ADFS
 **URL:** https://docs.netskope.com/en/netskope-sso-with-adfs/
 **Last Modified:** 2025-08-31T01:38:37+00:00
-**Scraped:** 2026-11-28T15:14:32.724470+00:00
+**Scraped:** 2026-11-29T15:15:08.527677+00:00
 
 Single Sign On with ADFS - Netskope Technical Documentation
 Single Sign On with ADFS
@@ -2125,8 +2126,9 @@ Single Sign On with ADFS
 ## Reverse Proxy for Atlassian with Azure AD SSO
 **URL:** https://docs.netskope.com/en/reverse-proxy-for-atlassian-with-azure-ad-sso/
 **Last Modified:** 2025-08-31T01:54:54+00:00
-**Scraped:** 2026-11-28T15:14:48.982460+00:00
+**Scraped:** 2026-11-29T15:15:25.442016+00:00
 
+Reverse Proxy for Atlassian with Azure AD SSO - Netskope Technical Documentation
 Reverse Proxy for Atlassian with Azure AD SSO
 Before using these instructions, go to
 Configure Azure AD with Atlassian Cloud SSO
@@ -2159,14 +2161,14 @@ Save
 Now, when accessing Atlassian with the Netskope Client Disabled (or uninstalled – otherwise we will bypass the ACS), you will see the following:
 In this Topic
 Reverse Proxy for Atlassian with Azure AD SSO
-Reverse Proxy for Atlassian with Azure AD SSO - Netskope Technical Documentation
 
 ---
 ## Reverse Proxy for ServiceNow with Azure AD SSO
 **URL:** https://docs.netskope.com/en/reverse-proxy-for-servicenow-with-azure-ad-sso/
 **Last Modified:** 2025-08-31T01:54:59+00:00
-**Scraped:** 2026-11-28T15:14:53.326758+00:00
+**Scraped:** 2026-11-29T15:15:29.878518+00:00
 
+Reverse Proxy for ServiceNow with Azure AD SSO - Netskope Technical Documentation
 Reverse Proxy for ServiceNow with Azure AD SSO
 If you don’t already have a ServiceNow instance, create one following the instructions
 here
@@ -2285,8 +2287,9 @@ Reverse Proxy for ServiceNow with Azure AD SSO
 ## SAML Proxy
 **URL:** https://docs.netskope.com/en/saml-proxy/
 **Last Modified:** 2025-08-31T01:55:39+00:00
-**Scraped:** 2026-11-28T15:14:55.468012+00:00
+**Scraped:** 2026-11-29T15:15:32.368938+00:00
 
+SAML Proxy - Netskope Technical Documentation
 SAML Proxy
 Netskope enables you to integrate with your existing proxy implementation to direct your traffic to the Netskope Cloud using these proxy integrations.
 Universal Reverse Proxy
@@ -2296,13 +2299,12 @@ Configure Forcepoint for Proxy Chaining
 Netskope Explicit Proxy for Chromebooks with Google SAML Forward Proxy
 In this Topic
 SAML Proxy
-SAML Proxy - Netskope Technical Documentation
 
 ---
 ## SSO Configuration
 **URL:** https://docs.netskope.com/en/sso-configuration/
 **Last Modified:** 2025-10-31T02:18:06+00:00
-**Scraped:** 2026-11-28T15:15:08.514920+00:00
+**Scraped:** 2026-11-29T15:15:45.896457+00:00
 
 SSO Configuration - Netskope Technical Documentation
 SSO Configuration
@@ -2358,8 +2360,9 @@ SSO Configuration
 ## SSO Access for Netskope Support
 **URL:** https://docs.netskope.com/en/sso-access-for-netskope-support/
 **Last Modified:** 2026-05-28T00:31:11+00:00
-**Scraped:** 2026-11-28T15:15:12.813082+00:00
+**Scraped:** 2026-11-29T15:15:50.336102+00:00
 
+SSO Access for Netskope Support - Netskope Technical Documentation
 SSO Access for Netskope Support
 The Cloud Exchange has recently introduced support for additional Single Sign-On (SSO) options. This new functionality allows Netskope Support to efficiently troubleshoot your environments with the new SSO options. By leveraging these SSO options, our Support engineers can access customer environments without requiring their login credentials, ensuring a more secure and streamlined troubleshooting experience.
 If Cloud Exchange is deployed on-premises, you may need to grant Support access to your instance to configure additional SSO options. This ensures a smooth configuration process, and enables Support to efficiently troubleshoot any issues. Netskope recommends that you provide detailed instructions or remote access to their instance to facilitate the configuration process.
@@ -2442,13 +2445,12 @@ Settings > Users > SSO Configurations
 If toggle is enabled, the user will be forced to re-authenticate on every login of Cloud Exchange, even if they have a valid session.
 In this Topic
 SSO Access for Netskope Support
-SSO Access for Netskope Support - Netskope Technical Documentation
 
 ---
 ## Test SSO via the IPSec or GRE Tunnel
 **URL:** https://docs.netskope.com/en/test-sso-via-the-ipsec-or-gre-tunnel/
 **Last Modified:** 2025-08-31T01:55:20+00:00
-**Scraped:** 2026-11-28T15:15:13.910742+00:00
+**Scraped:** 2026-11-29T15:15:51.436501+00:00
 
 Test SSO via the IPSec or GRE Tunnel - Netskope Technical Documentation
 Test SSO via the IPSec or GRE Tunnel
@@ -2481,8 +2483,9 @@ Test SSO via the IPSec or GRE Tunnel
 ## Enable SAML Authentication on the DPoP Appliance
 **URL:** https://docs.netskope.com/en/enable-saml-authentication-on-dpop-appliance/
 **Last Modified:** 2026-08-18T17:14:12+00:00
-**Scraped:** 2026-11-28T15:20:17.903067+00:00
+**Scraped:** 2026-11-29T15:21:11.359859+00:00
 
+Enable SAML Authentication on the DPoP Appliance - Netskope Technical Documentation
 Enable SAML Authentication on the DPoP Appliance
 You can integrate Netskope’s DPoP appliance into your existing IdP deployment. When you enable SAML authentication on an appliance configured in explicit proxy mode, the user will be required to authenticate with your IdP server before their connection is sent to the origin server, for example, www.abc.com via the DPoP appliance.
 The following diagram exhibits the flow of traffic between a user, IdP server and the origin server through the DPoP appliance.
@@ -2502,14 +2505,14 @@ You can disable SAML authentication on the appliance by setting the value to fal
 set dataplane proxy-mode explicit saml-auth enable false
 In this Topic
 Enable SAML Authentication on the DPoP Appliance
-Enable SAML Authentication on the DPoP Appliance - Netskope Technical Documentation
 
 ---
 ## Reverse Proxy for ServiceNow with Pingfed IdP
 **URL:** https://docs.netskope.com/en/reverse-proxy-for-servicenow-with-pingfed-idp/
 **Last Modified:** 2025-08-31T01:55:02+00:00
-**Scraped:** 2026-11-28T15:23:18.344903+00:00
+**Scraped:** 2026-11-29T15:24:18.147139+00:00
 
+Reverse Proxy for ServiceNow with Pingfed IdP - Netskope Technical Documentation
 Reverse Proxy for ServiceNow with Pingfed IdP
 This topic provides instructions to configure Netskope Reverse Proxy for ServiceNow with Pingfed IdP.
 Recommendation
@@ -2665,13 +2668,12 @@ Click “Activate” and “Update and Exit”
 If we need to check logs, location of logs on ServiceNow instance.
 In this Topic
 Reverse Proxy for ServiceNow with Pingfed IdP
-Reverse Proxy for ServiceNow with Pingfed IdP - Netskope Technical Documentation
 
 ---
 ## SAML Settings for Authentication
 **URL:** https://docs.netskope.com/en/saml-settings-for-authentication/
 **Last Modified:** 2026-11-10T22:12:23+00:00
-**Scraped:** 2026-11-28T15:26:04.225199+00:00
+**Scraped:** 2026-11-29T15:27:10.283704+00:00
 
 SAML Settings for Authentication
 The Enhanced SAML Authentication feature introduces granular, service-specific control over authentication policies across different Netskope services. This replaces the legacy global SAML configuration model with a flexible, standards-compliant architecture tailored to enterprise security requirements.
@@ -2979,13 +2981,12 @@ Save
 .
 In this Topic
 SAML Settings for Authentication
-SAML Settings for Authentication - Netskope Technical Documentation
 
 ---
 ## SAML Authentication with OKTA
 **URL:** https://docs.netskope.com/en/saml-authentication-with-okta/
 **Last Modified:** 2025-08-31T01:56:04+00:00
-**Scraped:** 2026-11-28T15:26:05.309472+00:00
+**Scraped:** 2026-11-29T15:27:11.380328+00:00
 
 SAML Authentication with OKTA
 The following section illustrates the steps to set up SAML authentication via OKTA. Ensure that you have completed the provisioning steps as described
@@ -3076,13 +3077,12 @@ SAVE
 .
 In this Topic
 SAML Authentication with OKTA
-SAML Authentication with OKTA - Netskope Technical Documentation
 
 ---
 ## SAML Authentication with Entra ID
 **URL:** https://docs.netskope.com/en/saml-authentication-with-entra-id/
 **Last Modified:** 2026-07-14T06:32:07+00:00
-**Scraped:** 2026-11-28T15:26:06.383456+00:00
+**Scraped:** 2026-11-29T15:27:12.489774+00:00
 
 SAML Authentication with Entra ID
 Netskope utilizes the System for Cross-domain Identity Management (SCIM) standard to automate user lifecycle management and synchronize identity data from Microsoft Entra ID to the Netskope Security Cloud Platform. This integration supports the automated creation, update, and deactivation of user accounts and group memberships, ensuring identity consistency across your security infrastructure.
@@ -3297,8 +3297,9 @@ SAML Authentication with Entra ID
 ## Configure Browser-based Access with Multiple IdPs
 **URL:** https://docs.netskope.com/en/browser-access-with-multiple-idps/
 **Last Modified:** 2026-02-27T22:15:38+00:00
-**Scraped:** 2026-11-28T15:26:49.838044+00:00
+**Scraped:** 2026-11-29T15:27:57.296150+00:00
 
+Configure Browser-based Access with Multiple IdPs - Netskope Technical Documentation
 Configure Browser-based Access with Multiple IdPs
 This document explains how to configure and test a use case for the NPA Browser-based Access Multiple IdPs feature.
 Enabling this feature allows you to configure multiple reverse proxy SAML accounts of type Private Apps. You can configure multiple reverse proxy SAML accounts (IdPs), and configure multiple email domains per SAML account configuration for criteria matching per IdP.
@@ -3470,14 +3471,14 @@ Troubleshooting
 If any issues are found, please collect a screen recording and a HAR capture of the traffic flows, and share them with the Netskope support team for further troubleshooting.
 In this Topic
 Configure Browser-based Access with Multiple IdPs
-Configure Browser-based Access with Multiple IdPs - Netskope Technical Documentation
 
 ---
 ## CrowdStrike Falcon Identity Protection Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/crowdstrike-falcon-identity-protection-v1-0-0-plugin-for-risk-exchange/
 **Last Modified:** 2026-05-28T23:08:52+00:00
-**Scraped:** 2026-11-28T15:27:06.974649+00:00
+**Scraped:** 2026-11-29T15:28:15.091851+00:00
 
+CrowdStrike Falcon Identity Protection Plugin for Risk Exchange - Netskope Technical Documentation
 CrowdStrike Falcon Identity Protection Plugin for Risk Exchange
 This document explains how to configure the CrowdStrike Falcon Identity Protection v1.0.0 plugin with the Risk Exchange module of the Netskope Cloud Exchange platform. This plugin fetches users and their respective scores from Identity Protection > Users page of CrowdStrike Falcon Identity Protection. This plugin does not support any actions to be performed on users.
 Netskope normalization score calculation = | (1 – (CrowdStrike Falcon Identity Protection Risk Score))|*1000
@@ -3782,14 +3783,14 @@ Insufficient plugin permission was provided to the Client ID and Client Secret.
 Verify the permissions required for the plugin.
 In this Topic
 CrowdStrike Falcon Identity Protection Plugin for Risk Exchange
-CrowdStrike Falcon Identity Protection Plugin for Risk Exchange - Netskope Technical Documentation
 
 ---
 ## Reverse Proxy for Workday with Entra ID SSO
 **URL:** https://docs.netskope.com/en/reverse-proxy-for-workday-with-entra-id-sso/
 **Last Modified:** 2025-08-31T01:55:04+00:00
-**Scraped:** 2026-11-28T15:28:33.846139+00:00
+**Scraped:** 2026-11-29T15:29:44.718597+00:00
 
+Reverse Proxy for Workday with Entra ID SSO - Netskope Technical Documentation
 Reverse Proxy for Workday with Entra ID SSO
 This guide provides step-by-step instructions to configure Workday Single Sign-On (SSO) with Microsoft Entra ID, using Netskope Reverse Proxy for enhanced security and authentication management.
 It is recommended to configure Workday with Microsoft EntraID without Netskope SAML Proxy before proceeding for a smoother configuration experience.
@@ -3928,14 +3929,14 @@ You can use Microsoft My Apps. When you click the Workday tile in the My Apps, y
 Once Test SSO is successful, disable the “Emergency Bypass” option in Netskope SAMLproxy settings and check the flow. Flow should be rewritten with proxy.goskope.com URL.
 In this Topic
 Reverse Proxy for Workday with Entra ID SSO
-Reverse Proxy for Workday with Entra ID SSO - Netskope Technical Documentation
 
 ---
 ## Multiple IdP Support for Netskope SSO
 **URL:** https://docs.netskope.com/en/multiple-idp-support-for-netskope-sso/
 **Last Modified:** 2025-08-31T01:38:36+00:00
-**Scraped:** 2026-11-28T15:33:03.572027+00:00
+**Scraped:** 2026-11-29T15:34:22.702886+00:00
 
+Multiple IdP Support for Netskope SSO - Netskope Technical Documentation
 Multiple IdP Support for Netskope SSO
 Multiple Identity Provider (IdP) support for Single Sign-On (SSO) is a feature that allows an organization to integrate with and use multiple identity providers for user authentication and authorization.
 Netskope integrates with any SAML 2.0 IdP to provide a wide range of solutions. Admins can configure SSO through the Netskope Admin console to connect to these applications for authentication and you can configure multiple IdPs simultaneously.
@@ -4020,14 +4021,14 @@ Audit Log
 to view information about your integration.
 In this Topic
 Multiple IdP Support for Netskope SSO
-Multiple IdP Support for Netskope SSO - Netskope Technical Documentation
 
 ---
 ## Associate the Custom AI Provider to the AIG
 **URL:** https://docs.netskope.com/en/associate-the-custom-ai-provider-to-the-aig/
 **Last Modified:** 2026-05-18T15:00:32+00:00
-**Scraped:** 2026-11-28T15:35:40.325369+00:00
+**Scraped:** 2026-11-29T15:37:04.751671+00:00
 
+Associate the Custom AI Provider to the AIG - Netskope Technical Documentation
 Associate the Custom AI Provider to the AIG
 Once you add a custom AI provider, you can associate it to an AI Gateway. To associate it to an AI Gateway, follow the steps below.
 Log in to the Netskope tenant UI and go to
@@ -4054,13 +4055,12 @@ AI Gateway
 page, you can also find the HTTPS/HTTP Base URL that your AI agent needs to use to reach an AI provider.
 In this Topic
 Associate the Custom AI Provider to the AIG
-Associate the Custom AI Provider to the AIG - Netskope Technical Documentation
 
 ---
 ## Browser-based Access with Reverse Proxy SAML
 **URL:** https://docs.netskope.com/en/browser-based-access-with-reverse-proxy-saml/
 **Last Modified:** 2026-02-28T00:38:19+00:00
-**Scraped:** 2026-11-28T15:36:57.188736+00:00
+**Scraped:** 2026-11-29T15:38:24.029278+00:00
 
 Browser-based Access with Reverse Proxy SAML - Netskope Technical Documentation
 Browser-based Access with Reverse Proxy SAML
@@ -4075,8 +4075,9 @@ Browser-based Access with Reverse Proxy SAML
 ## Zone Selection Based on User Identity
 **URL:** https://docs.netskope.com/en/zone-selection-based-on-user-identity/
 **Last Modified:** 2026-10-30T05:50:39+00:00
-**Scraped:** 2026-11-28T15:38:34.155232+00:00
+**Scraped:** 2026-11-29T15:40:06.850243+00:00
 
+Zone Selection Based on User Identity - Netskope Technical Documentation
 Zone Selection Based on User Identity
 The primary goal of Zone Selection is to enable customers to selectively provide access to specialized infrastructure, such as
 China Elite POPs
@@ -4140,14 +4141,14 @@ Netskope Client Network Configuration
 NewEdge Traffic Management Zones per NPA Tenant
 In this Topic
 Zone Selection Based on User Identity
-Zone Selection Based on User Identity - Netskope Technical Documentation
 
 ---
 ## Cloud Exchange SSO with Entra ID
 **URL:** https://docs.netskope.com/en/cloud-exchange-sso-with-entra-id/
 **Last Modified:** 2026-11-27T09:36:07+00:00
-**Scraped:** 2026-11-28T15:44:07.529610+00:00
+**Scraped:** 2026-11-29T15:45:51.915337+00:00
 
+Cloud Exchange SSO with Entra ID - Netskope Technical Documentation
 Cloud Exchange SSO with Entra ID
 This article explains how to configure Single-Sign-On (SSO) for the Netskope Cloud Exchange (CE) platform, specifically for Entra ID. This will allow you to manage administrator access to CE from within your existing Identity Provider (IdP) rather than configuring administrators within the platform manually.
 Cloud Exchange is different from the standard Netskope tenant you would have access to as a customer and facilitates the exchange of information between your various security and operations platforms.
@@ -4439,14 +4440,14 @@ netskope-ce-read
 as the attribute for the Read-Only role (CE-ReadOnly). Additionally, check that you have assigned one of these roles to your impacted user. You may also get this error if the default User role is assigned.
 In this Topic
 Cloud Exchange SSO with Entra ID
-Cloud Exchange SSO with Entra ID - Netskope Technical Documentation
 
 ---
 ## Cloud Exchange SSO with Okta
 **URL:** https://docs.netskope.com/en/cloud-exchange-sso-with-okta/
 **Last Modified:** 2026-10-27T18:39:11+00:00
-**Scraped:** 2026-11-28T15:44:08.610681+00:00
+**Scraped:** 2026-11-29T15:45:53.029295+00:00
 
+Cloud Exchange SSO with Okta - Netskope Technical Documentation
 Cloud Exchange SSO with Okta
 This article explains how to configure Single-Sign-On (SSO) for the Netskope Cloud Exchange (CE) platform, specifically for Okta. This allows you to manage administrator access to CE from within your existing Identity Provider (IdP) rather than configuring administrators within the platform manually.
 Cloud Exchange is different from the standard Netskope tenant you would have access to as a customer and facilitates the exchange of information between your various security and operations platforms.
@@ -4724,14 +4725,14 @@ as the attribute for the Read-Only role (Netskope CE Read-Only)
 Additionally, check that you have assigned one of these groups to your impacted user: You may also get this error if anything else has been entered into the role field apart from the above two accepted strings
 In this Topic
 Cloud Exchange SSO with Okta
-Cloud Exchange SSO with Okta - Netskope Technical Documentation
 
 ---
 ## SAML Just-in-Time Provisioning
 **URL:** https://docs.netskope.com/en/saml-just-in-time-provisioning/
 **Last Modified:** 2026-11-03T20:29:30+00:00
-**Scraped:** 2026-11-28T15:44:36.684704+00:00
+**Scraped:** 2026-11-29T15:46:21.906643+00:00
 
+SAML Just-in-Time Provisioning - Netskope Technical Documentation
 SAML Just-in-Time Provisioning
 Just-in-Time (JIT) provisioning allows Netskope to automatically provision users and their associated groups when they authenticate through a configured SAML Identity Provider (IdP). With JIT provisioning enabled, users do not need to be synchronized into Netskope through Directory Importer or SCIM before accessing the service.
 This feature is in Beta. Contact Netskope Support to get this feature available in your Tenant
@@ -4885,14 +4886,14 @@ Client Configuration
 Real-Time Protection Policies
 In this Topic
 SAML Just-in-Time Provisioning
-SAML Just-in-Time Provisioning - Netskope Technical Documentation
 
 ---
 ## Non-Human Identity Visibility and Real-time Policy Attribution
 **URL:** https://docs.netskope.com/en/non-human-identity-visibility-realtime-policy-attribution/
 **Last Modified:** 2026-11-26T20:43:49+00:00
-**Scraped:** 2026-11-28T15:45:03.291001+00:00
+**Scraped:** 2026-11-29T15:46:49.124189+00:00
 
+Non-Human Identity Visibility and Real-time Policy Attribution - Netskope Technical Documentation
 Non-Human Identity Visibility and Real-time Policy Attribution
 This feature is currently in Beta.
 Features in Beta are available for evaluation and may change before General Availability. Contact your Netskope account team to enable this feature in your tenant.
