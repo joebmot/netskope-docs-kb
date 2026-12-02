@@ -1,13 +1,14 @@
 # Netskope Docs — Firewall
-_Generated: 2026-11-30 19:25 UTC_
+_Generated: 2026-12-02 02:16 UTC_
 _Pages: 12_
 
 ---
 ## Check Firewall Policy
 **URL:** https://docs.netskope.com/en/check-firewall-policy
 **Last Modified:** 2026-08-05T23:04:24+00:00
-**Scraped:** 2026-11-30T18:15:22.851551+00:00
+**Scraped:** 2026-12-02T01:04:48.238165+00:00
 
+Check Firewall Policy - Netskope Technical Documentation
 Check Firewall Policy
 Soon you’ll be installing the Netskope Client (which is used to automatically forward traffic to the Netskope cloud) to user devices, and you must ensure that it is able to communicate to the Netskope Cloud.
 Ensure that the following are permitted through both any installed Endpoint firewall software (like Windows Firewall, Crowdstrike, etc.) and any on-premise network firewall (like Palo Alto, Fortinet, etc.):
@@ -36,8 +37,9 @@ Check Firewall Policy
 ## Cloud Firewall Advanced Analytics Events
 **URL:** https://docs.netskope.com/en/cloud-firewall-advanced-analytics-events
 **Last Modified:** 2026-10-01T09:06:56+00:00
-**Scraped:** 2026-11-30T18:18:55.044209+00:00
+**Scraped:** 2026-12-02T01:08:22.225252+00:00
 
+Cloud Firewall Advanced Analytics Events - Netskope Technical Documentation
 Cloud Firewall Advanced Analytics Events
 Cloud Firewall Events log all traffic that is steered to Netskope through Cloud Firewall.
 Note
@@ -83,7 +85,7 @@ Cloud Firewall Advanced Analytics Events
 ## Cloud Firewall Network Events and Alerts
 **URL:** https://docs.netskope.com/en/cloud-firewall-network-events-and-alerts
 **Last Modified:** 2026-10-01T09:06:41+00:00
-**Scraped:** 2026-11-30T18:18:59.467364+00:00
+**Scraped:** 2026-12-02T01:08:26.739925+00:00
 
 Cloud Firewall Network Events and Alerts - Netskope Technical Documentation
 Cloud Firewall Network Events and Alerts
@@ -160,9 +162,8 @@ Cloud Firewall Network Events and Alerts
 ## Configuring Cloud Firewall Steering Exceptions
 **URL:** https://docs.netskope.com/en/configuring-cloud-firewall-steering-exceptions
 **Last Modified:** 2026-10-01T09:06:17+00:00
-**Scraped:** 2026-11-30T18:19:36.409804+00:00
+**Scraped:** 2026-12-02T01:09:04.378064+00:00
 
-Configuring Cloud Firewall Steering Exceptions - Netskope Technical Documentation
 Configuring Cloud Firewall Steering Exceptions
 Navigate to
 Settings > Security Cloud Platform > Traffic Steering > Steering Configuration > Default tenant config > Exceptions
@@ -208,8 +209,9 @@ Configuring Cloud Firewall Steering Exceptions
 ## Creating a Firewall App Definition
 **URL:** https://docs.netskope.com/en/creating-a-firewall-app-definition
 **Last Modified:** 2026-10-01T09:05:53+00:00
-**Scraped:** 2026-11-30T18:20:27.927712+00:00
+**Scraped:** 2026-12-02T01:09:56.304922+00:00
 
+Creating a Firewall App Definition - Netskope Technical Documentation
 Creating a Firewall App Definition
 If you have the Cloud Firewall license, on the App Definition page, you can create new rules for firewall apps to apply to policies. You can create multiple rules for the same firewall app. For example, if you create an app called “Allow_FTP” with a certain destination IP and protocol, this same app can be reused to add more destination IPs and protocols.
 Custom apps that only have traffic-based definition rules won’t have activities detected. You cannot add Firewall apps to steering.
@@ -283,8 +285,9 @@ Creating a Firewall App Definition
 ## Creating a Firewall App Definition
 **URL:** https://docs.netskope.com/en/creating-a-firewall-app-definition-449298
 **Last Modified:** 2025-09-16T06:08:33+00:00
-**Scraped:** 2026-11-30T18:28:13.394537+00:00
+**Scraped:** 2026-12-02T01:17:47.933453+00:00
 
+Creating a Firewall App Definition - Netskope Technical Documentation
 Creating a Firewall App Definition
 If you have the Cloud Firewall license, on the App Definition page, you can create new rules for firewall apps to apply to policies. You can create multiple rules for the same firewall app. For example, if you create an app called “Allow_FTP” with a certain destination IP and protocol, this same app can be reused to add more destination IPs and protocols.
 Note
@@ -341,7 +344,7 @@ Creating a Firewall App Definition
 ## Firewall Settings for DSPM-Hosted Instances
 **URL:** https://docs.netskope.com/en/firewall-settings-for-netskope-dspm-hosted-instances
 **Last Modified:** 2026-08-21T18:10:54+00:00
-**Scraped:** 2026-11-30T18:44:50.963318+00:00
+**Scraped:** 2026-12-02T01:34:37.561629+00:00
 
 Firewall Settings for DSPM-Hosted Instances - Netskope Technical Documentation
 Firewall Settings for DSPM-Hosted Instances
@@ -440,7 +443,7 @@ Firewall Settings for DSPM-Hosted Instances
 ## CCI Cloud Firewall Apps
 **URL:** https://docs.netskope.com/en/cci-cloud-firewall-apps
 **Last Modified:** 2026-10-27T06:59:43+00:00
-**Scraped:** 2026-11-30T18:45:46.472259+00:00
+**Scraped:** 2026-12-02T01:35:33.979623+00:00
 
 CCI Cloud Firewall Apps - Netskope Technical Documentation
 CCI Cloud Firewall Apps
@@ -450,110 +453,10 @@ In this Topic
 CCI Cloud Firewall Apps
 
 ---
-## Windows Defender Firewall
-**URL:** https://docs.netskope.com/en/windows-defender-firewall
-**Last Modified:** 2026-09-01T17:03:30+00:00
-**Scraped:** 2026-11-30T18:58:53.916566+00:00
-
-Windows Defender Firewall
-Windows Defender firewall is a stateful host firewall that monitors incoming and outgoing traffic in a device using rules and policies. This document contains the best practices required in Windows Defender Firewall and Netskope Client to ensure smooth interoperability.
-Environment
-This document was created using the following components:
-Netskope Client: 141.0.0
-OS: Windows 10, Windows 11, Windows Server 2016, Windows Server 2019, and Windows Server 2022
-Interoperability Configuration Requirements
-Specific configurations in the Windows Defender firewall ensure processes or traffic from either of the applications are not blocked or directed to the Netskope Cloud.
-Configurations In Windows Defender Firewall
-The administrators mostly configure Windows Defender firewall in:
-Domain environment: This includes configuring rules for all devices in that domain  automatically using Group Policy.
-Non-domain environment: This includes configuring firewall policies for non-domain joined devices using tools such as Microsoft Intune, BMC, and so on.
-Best Practices:
-The administrators can consider certain best practices while configuring the Windows Defender firewall to optimize the security of the devices. To learn more, view
-Best Practices
-.
-Configure GPO In Windows Defender
-To open a GPO to Windows Firewall with Advanced Security:
-Open the
-Group Policy Management
-console.
-In the navigation pane, expand
-Forest (YourForestName)
->
-Domains (YourDomainName)
->
-Group Policy Objects
-.
-In the navigation pane of the
-Group Policy Management Editor
-, navigate to
-Computer Configuration
->
-Policies
->
-Windows Settings
->
-Security Settings
->
-Windows Firewall with Advanced Security
->
-Windows Firewall with Advanced Security
-.
-Set the firewall to be enabled and click
-Windows Firewall Properties
-.
-Set the following options for Domain Profile, Private Profile, and Public Profile:
-Firewall State to On.
-Inbound Connections to Block (Default)
-Outbound Connections to Allow (Default)
-Click
-OK
-.
-Configure Firewall Rules
-Go to
-Computer Configuration
->
-Policies
->
-Windows Settings
->
-Security Settings
->
-Windows Firewall with Advanced Security
->
-Windows Firewall with Advanced Security.
-Click
-Outbound Rules
->
-New Rule
-.
-In the
-New Outbound Rule Wizard
-window, perform the following:
-Rule Type: Select the rule to create.
-Protocol and Ports: Select the port the rule applies to.
-Action: Select the action to perform when a connection matches the specified conditions.
-Profile: Select the applicable profiles where you need to apply the rules.
-Name: Enter a name to identify the rule.
-After providing all outbound rules, you can see the new rule in the Group Policy Management console.
-Validate Firewall Rules
-Apply GPO to a computer OU, and view the result on the client firewall configuration or use the command
-gpupdate /force
-to manually refresh the policy and publish it to the client.
-Make sure to install and run the NS Client with Cloud Firewall mode.
-On the client machine which is already domain joined, open the RDP application and access the resource. RDP application must be restricted and it should not be steered through NSProxy.
-Verifying Interoperability
-Netskope Client Features
-Refer to the list of
-validated use cases
-to verify Client operations.
-In this Topic
-Windows Defender Firewall
-
----
 ## Mac Native Firewall
 **URL:** https://docs.netskope.com/en/mac-native-firewall
 **Last Modified:** 2026-09-01T17:04:09+00:00
-**Scraped:** 2026-11-30T18:58:56.217941+00:00
+**Scraped:** 2026-12-02T01:48:43.110429+00:00
 
 Mac Native Firewall
 Apple devices running macOS have built in firewall mechanisms to allow or block incoming or outgoing traffic. Various MDM tools allow deploying configuration policies that can enable or disable firewalls and also deploy firewall rules. This document lists the configuration requirements to ensure Netskope Client and Mac Native Firewall operate smoothly.
@@ -601,8 +504,8 @@ Mac Native Firewall
 ---
 ## Netskope Client Support in Cloud Firewall
 **URL:** https://docs.netskope.com/en/netskope-client-support-in-cloud-firewall
-**Last Modified:** 2026-10-05T17:00:29+00:00
-**Scraped:** 2026-11-30T19:00:09.082240+00:00
+**Last Modified:** 2026-12-01T15:56:14+00:00
+**Scraped:** 2026-12-02T01:49:55.008725+00:00
 
 Netskope Client Support in Cloud Firewall - Netskope Technical Documentation
 Netskope Client Support in Cloud Firewall
@@ -621,8 +524,10 @@ Netskope client (with cloud firewall) supports the following operating systems:
 Windows 10 or later
 Windows Server 2016 or later
 macOS Big Sur or later
+Linux (Beta)
 iOS 15 or later
 Android and ChromeOS
+Support for Linux is in beta from version 144.0.0
 If you have a older version of Windows or macOS, refer
 Netskope Client Dynamic Steering, Fall Back, and Fail Close Behavior
 .
@@ -797,10 +702,111 @@ In this Topic
 Netskope Client Support in Cloud Firewall
 
 ---
+## Windows Defender Firewall
+**URL:** https://docs.netskope.com/en/windows-defender-firewall
+**Last Modified:** 2026-12-01T18:00:32+00:00
+**Scraped:** 2026-12-02T01:53:06.912255+00:00
+
+Windows Defender Firewall - Netskope Technical Documentation
+Windows Defender Firewall
+Windows Defender firewall is a stateful host firewall that monitors incoming and outgoing traffic in a device using rules and policies. This document contains the best practices required in Windows Defender Firewall and Netskope Client to ensure smooth interoperability.
+Environment
+This document was created using the following components:
+Netskope Client: 144.0.0
+OS: Windows 10, Windows 11, Windows Server 2016, Windows Server 2019, and Windows Server 2022
+Interoperability Configuration Requirements
+Specific configurations in the Windows Defender firewall ensure processes or traffic from either of the applications are not blocked or directed to the Netskope Cloud.
+Configurations In Windows Defender Firewall
+The administrators mostly configure Windows Defender firewall in:
+Domain environment: This includes configuring rules for all devices in that domain  automatically using Group Policy.
+Non-domain environment: This includes configuring firewall policies for non-domain joined devices using tools such as Microsoft Intune, BMC, and so on.
+Best Practices:
+The administrators can consider certain best practices while configuring the Windows Defender firewall to optimize the security of the devices. To learn more, view
+Best Practices
+.
+Configure GPO In Windows Defender
+To open a GPO to Windows Firewall with Advanced Security:
+Open the
+Group Policy Management
+console.
+In the navigation pane, expand
+Forest (YourForestName)
+>
+Domains (YourDomainName)
+>
+Group Policy Objects
+.
+In the navigation pane of the
+Group Policy Management Editor
+, navigate to
+Computer Configuration
+>
+Policies
+>
+Windows Settings
+>
+Security Settings
+>
+Windows Firewall with Advanced Security
+>
+Windows Firewall with Advanced Security
+.
+Set the firewall to be enabled and click
+Windows Firewall Properties
+.
+Set the following options for Domain Profile, Private Profile, and Public Profile:
+Firewall State to On.
+Inbound Connections to Block (Default)
+Outbound Connections to Allow (Default)
+Click
+OK
+.
+Configure Firewall Rules
+Go to
+Computer Configuration
+>
+Policies
+>
+Windows Settings
+>
+Security Settings
+>
+Windows Firewall with Advanced Security
+>
+Windows Firewall with Advanced Security.
+Click
+Outbound Rules
+>
+New Rule
+.
+In the
+New Outbound Rule Wizard
+window, perform the following:
+Rule Type: Select the rule to create.
+Protocol and Ports: Select the port the rule applies to.
+Action: Select the action to perform when a connection matches the specified conditions.
+Profile: Select the applicable profiles where you need to apply the rules.
+Name: Enter a name to identify the rule.
+After providing all outbound rules, you can see the new rule in the Group Policy Management console.
+Validate Firewall Rules
+Apply GPO to a computer OU, and view the result on the client firewall configuration or use the command
+gpupdate /force
+to manually refresh the policy and publish it to the client.
+Make sure to install and run the NS Client with Cloud Firewall mode.
+On the client machine which is already domain joined, open the RDP application and access the resource. RDP application must be restricted and it should not be steered through NSProxy.
+Verifying Interoperability
+Netskope Client Features
+Refer to the list of
+validated use cases
+to verify Client operations.
+In this Topic
+Windows Defender Firewall
+
+---
 ## Netskope Cloud Firewall
 **URL:** https://docs.netskope.com/en/netskope-cloud-firewall
 **Last Modified:** 2026-01-12T22:43:34+00:00
-**Scraped:** 2026-11-30T19:03:11.671595+00:00
+**Scraped:** 2026-12-02T01:53:19.536400+00:00
 
 Netskope Cloud Firewall - Netskope Technical Documentation
 Netskope Cloud Firewall

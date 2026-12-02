@@ -1,14 +1,13 @@
 # Netskope Docs — Casb
-_Generated: 2026-11-30 19:25 UTC_
+_Generated: 2026-12-02 02:16 UTC_
 _Pages: 8_
 
 ---
 ## API (Observe for Managed App Activities)
 **URL:** https://docs.netskope.com/en/api-observe-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:29+00:00
-**Scraped:** 2026-11-30T18:14:58.444797+00:00
+**Scraped:** 2026-12-02T01:04:23.657688+00:00
 
-API (Observe for Managed App Activities) - Netskope Technical Documentation
 API (Observe for Managed App Activities)
 This section outlines specific use cases to observe for managed app activities. Check back because new use cases are added periodically.
 Create a list of publicly accessible documents in an API-Protected service
@@ -25,9 +24,8 @@ API (Observe for Managed App Activities)
 ## API (Monitor for Managed App Activities)
 **URL:** https://docs.netskope.com/en/api-monitor-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:29+00:00
-**Scraped:** 2026-11-30T18:14:59.550564+00:00
+**Scraped:** 2026-12-02T01:04:24.776893+00:00
 
-API (Monitor for Managed App Activities) - Netskope Technical Documentation
 API (Monitor for Managed App Activities)
 This section outlines specific use cases to monitor for managed app activities. Check back because new use cases are added periodically.
 Alert when a file is shared with large number of users (internal/external)
@@ -44,9 +42,8 @@ API (Monitor for Managed App Activities)
 ## API Connectors
 **URL:** https://docs.netskope.com/en/api-connectors
 **Last Modified:** 2025-11-04T16:57:54+00:00
-**Scraped:** 2026-11-30T18:15:00.644560+00:00
+**Scraped:** 2026-12-02T01:04:25.882707+00:00
 
-API Connectors - Netskope Technical Documentation
 API Connectors
 There are two platforms available for API Data Protection:
 API Data Protection – Classic
@@ -59,7 +56,7 @@ API Connectors
 ## CASB API Protection
 **URL:** https://docs.netskope.com/en/casb-api-protection
 **Last Modified:** 2026-01-31T05:39:42+00:00
-**Scraped:** 2026-11-30T18:15:21.748161+00:00
+**Scraped:** 2026-12-02T01:04:47.133163+00:00
 
 CASB API Protection
 What is CASB?
@@ -80,7 +77,7 @@ CASB API Protection
 ## Remove the Netskope CASB API App from the Zoom Account
 **URL:** https://docs.netskope.com/en/remove-the-netskope-casb-api-app-from-the-zoom-account
 **Last Modified:** 2025-08-31T01:42:34+00:00
-**Scraped:** 2026-11-30T18:24:55.240990+00:00
+**Scraped:** 2026-12-02T01:14:26.844273+00:00
 
 Remove the Netskope CASB API App from the Zoom Account - Netskope Technical Documentation
 Remove the Netskope CASB API App from the Zoom Account
@@ -114,7 +111,7 @@ Remove the Netskope CASB API App from the Zoom Account
 ## Uninstall the Netskope CASB API for Confluence App
 **URL:** https://docs.netskope.com/en/uninstall-the-netskope-casb-api-for-confluence-app
 **Last Modified:** 2025-08-31T01:42:14+00:00
-**Scraped:** 2026-11-30T18:40:29.803399+00:00
+**Scraped:** 2026-12-02T01:30:11.852109+00:00
 
 Uninstall the Netskope CASB API for Confluence App - Netskope Technical Documentation
 Uninstall the Netskope CASB API for Confluence App
@@ -141,7 +138,7 @@ Uninstall the Netskope CASB API for Confluence App
 ## CASB API Usage
 **URL:** https://docs.netskope.com/en/casb-api-billable-user-calculation
 **Last Modified:** 2026-06-12T07:25:57+00:00
-**Scraped:** 2026-11-30T18:54:24.758853+00:00
+**Scraped:** 2026-12-02T01:44:20.562876+00:00
 
 CASB API Usage - Netskope Technical Documentation
 CASB API Usage
@@ -394,7 +391,7 @@ CASB API Usage
 ## CASB API Product Licensing Terms
 **URL:** https://docs.netskope.com/en/casb-api-product-licensing-terms
 **Last Modified:** 2026-10-16T20:33:15+00:00
-**Scraped:** 2026-11-30T18:59:51.025187+00:00
+**Scraped:** 2026-12-02T01:49:36.737386+00:00
 
 CASB API Product Licensing Terms - Netskope Technical Documentation
 CASB API Product Licensing Terms
