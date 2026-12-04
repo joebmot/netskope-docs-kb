@@ -1,14 +1,13 @@
 # Netskope Docs — Sase
-_Generated: 2026-12-03 07:23 UTC_
+_Generated: 2026-12-04 15:33 UTC_
 _Pages: 6_
 
 ---
 ## Borderless SD-WAN
 **URL:** https://docs.netskope.com/en/borderless-sd-wan
 **Last Modified:** 2026-06-02T01:38:20+00:00
-**Scraped:** 2026-12-03T06:21:38.448513+00:00
+**Scraped:** 2026-12-04T14:30:09.761037+00:00
 
-Borderless SD-WAN - Netskope Technical Documentation
 Borderless SD-WAN
 The enterprise perimeter is expanding, with users and devices everywhere, and apps distributed across multiple clouds. While legacy WAN solutions fail to meet the modern enterprise’s requirements, Borderless SD-WAN ensures a secure, high-quality experience—anywhere and to any cloud. It simplifies the steering of traffic to the Netskope Security Cloud, so customers can more rapidly take advantage of Netskope Intelligent SSE.
 For product documentation, see
@@ -23,9 +22,8 @@ Borderless SD-WAN
 ## Netskope IPSec with Aruba EdgeConnect SD-WAN
 **URL:** https://docs.netskope.com/en/netskope-ipsec-with-aruba-edgeconnect-sd-wan
 **Last Modified:** 2025-08-31T01:55:23+00:00
-**Scraped:** 2026-12-03T06:35:58.140803+00:00
+**Scraped:** 2026-12-04T14:45:04.019709+00:00
 
-Netskope IPSec with Aruba EdgeConnect SD-WAN - Netskope Technical Documentation
 Netskope IPSec with Aruba EdgeConnect SD-WAN
 Netskope supports Internet Protocol Security (IPSec) tunnels as a traffic steering method. IPSec VPN tunnels allow you to route web traffic (port 80 and 443) to Netskope using logical tunnel interfaces that terminate to a Netskope IPSec gateway. When you create IPSec tunnels in the Netskope UI, Netskope provides parameters for configuring the tunnels on your router.
 You can integrate Netskope and Aruba EdgeConnect appliances in two ways:
@@ -344,14 +342,14 @@ up – active
 status:
 In this Topic
 Netskope IPSec with Aruba EdgeConnect SD-WAN
+Netskope IPSec with Aruba EdgeConnect SD-WAN - Netskope Technical Documentation
 
 ---
 ## Netskope Borderless WAN Tenant Plugin
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-tenant-plugin
 **Last Modified:** 2026-11-06T23:02:00+00:00
-**Scraped:** 2026-12-03T06:41:17.525944+00:00
+**Scraped:** 2026-12-04T14:50:20.252713+00:00
 
-Netskope Borderless WAN Tenant Plugin - Netskope Technical Documentation
 Netskope Borderless WAN Tenant Plugin
 Release Notes
 1.2.0 (Minimum required CE version 6.1.0)
@@ -751,7 +749,7 @@ Netskope Borderless WAN Tenant Plugin
 ## Netskope Borderless WAN Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-plugin-for-log-shipper
 **Last Modified:** 2026-11-06T23:44:21+00:00
-**Scraped:** 2026-12-03T06:41:18.667755+00:00
+**Scraped:** 2026-12-04T14:50:21.373851+00:00
 
 Netskope Borderless WAN Plugin for Log Shipper
 Release Notes
@@ -1246,13 +1244,12 @@ late breaking events
 issue.
 In this Topic
 Netskope Borderless WAN Plugin for Log Shipper
-Netskope Borderless WAN Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Netskope One SD-WAN Licensing Terms
 **URL:** https://docs.netskope.com/en/netskope-one-sd-wan-licensing-terms
 **Last Modified:** 2026-08-14T17:15:50+00:00
-**Scraped:** 2026-12-03T06:52:45.401211+00:00
+**Scraped:** 2026-12-04T15:01:34.482439+00:00
 
 Netskope One SD-WAN Licensing Terms
 To learn more:
@@ -1266,9 +1263,8 @@ Netskope One SD-WAN Licensing Terms - Netskope Technical Documentation
 ## Netskope Borderless WAN Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-plugin-for-risk-exchange
 **Last Modified:** 2026-11-06T04:24:47+00:00
-**Scraped:** 2026-12-03T06:56:54.249406+00:00
+**Scraped:** 2026-12-04T15:05:43.978083+00:00
 
-Netskope Borderless WAN Plugin for Risk Exchange - Netskope Technical Documentation
 Netskope Borderless WAN Plugin for Risk Exchange
 Release Notes
 2.0.0 (Requires minimum Cloud Exchange version 7.0.0 and minimum Netskope BWAN Tenant version 1.2.0)
@@ -3685,3 +3681,4 @@ example..com
 ), whereas the UI rejects them. The plugin is designed to stay in sync with the UI behavior, so it validates values against the UI rules and only accepts values that the BWAN tenant UI would accept. Values that the UI does not accept will be skipped by the plugin, even though the API would have allowed them.
 In this Topic
 Netskope Borderless WAN Plugin for Risk Exchange
+Netskope Borderless WAN Plugin for Risk Exchange - Netskope Technical Documentation

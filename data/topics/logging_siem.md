@@ -1,12 +1,12 @@
 # Netskope Docs — Logging Siem
-_Generated: 2026-12-03 07:23 UTC_
+_Generated: 2026-12-04 15:33 UTC_
 _Pages: 113_
 
 ---
 ## Configure a Custom Log Parser
 **URL:** https://docs.netskope.com/en/configure-a-custom-log-parser
 **Last Modified:** 2025-08-31T01:50:04+00:00
-**Scraped:** 2026-12-03T06:11:55.297290+00:00
+**Scraped:** 2026-12-04T14:20:03.849983+00:00
 
 Configure a Custom Log Parser - Netskope Technical Documentation
 Configure a Custom Log Parser
@@ -160,7 +160,7 @@ Configure a Custom Log Parser
 ## Discover Operational Technology in Device Intelligence
 **URL:** https://docs.netskope.com/en/discover-operational-technology-in-netskope-iot-security
 **Last Modified:** 2025-08-31T01:47:50+00:00
-**Scraped:** 2026-12-03T06:14:17.901789+00:00
+**Scraped:** 2026-12-04T14:22:36.215883+00:00
 
 Discover Operational Technology in Device Intelligence
 Device Intelligence supports the discovery and security of devices in the operational technology (OT) network. The solution provides visibility into various OT activities seen in the network like cold restart, write variable, etc.
@@ -179,7 +179,7 @@ Discover Operational Technology in Device Intelligence - Netskope Technical Docu
 ## How to View “Netskope Audit Log Permissions – Read and Create” in Salesforce Profiles
 **URL:** https://docs.netskope.com/en/how-to-view-netskope-audit-log-permissions-read-and-create-in-salesforce-profiles
 **Last Modified:** 2025-09-01T12:32:33+00:00
-**Scraped:** 2026-12-03T06:15:46.111537+00:00
+**Scraped:** 2026-12-04T14:24:06.366459+00:00
 
 How to View “Netskope Audit Log Permissions – Read and Create” in Salesforce Profiles
 Once you have installed the Netskope Audit Reports App, you can create a custom view in Salesforce to identify the profiles that leverage the Netskope Audit Report app. With this view, the customer can identify the profiles that will trigger an audit event in the Netskope UI.
@@ -233,9 +233,8 @@ How to View “Netskope Audit Log Permissions – Read and Create” in Salesfor
 ## How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles
 **URL:** https://docs.netskope.com/en/how-to-assign-netskope-audit-log-permissions-read-and-create-to-salesforce-profiles
 **Last Modified:** 2025-09-01T12:32:34+00:00
-**Scraped:** 2026-12-03T06:15:47.351802+00:00
+**Scraped:** 2026-12-04T14:24:07.657502+00:00
 
-How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles - Netskope Technical Documentation
 How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles
 How to Assign “Netskope Audit Log Permissions – Read and Create” to Salesforce Profiles
 Important
@@ -325,12 +324,13 @@ Save
 .
 In this Topic
 How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles
+How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles - Netskope Technical Documentation
 
 ---
 ## Key-Value Log Type
 **URL:** https://docs.netskope.com/en/key-value-log-type
 **Last Modified:** 2025-08-31T01:50:06+00:00
-**Scraped:** 2026-12-03T06:16:16.222232+00:00
+**Scraped:** 2026-12-04T14:24:37.129163+00:00
 
 Key-Value Log Type
 The key value log type has each field description within the field.
@@ -370,7 +370,7 @@ Key-Value Log Type - Netskope Technical Documentation
 ## Upload Logs from Mac or Linux using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-from-mac-or-linux-using-sftp
 **Last Modified:** 2025-08-31T01:50:04+00:00
-**Scraped:** 2026-12-03T06:20:19.223588+00:00
+**Scraped:** 2026-12-04T14:28:45.048606+00:00
 
 Upload Logs from Mac or Linux using SFTP
 Make sure your log files have the
@@ -411,7 +411,7 @@ Upload Logs from Mac or Linux using SFTP - Netskope Technical Documentation
 ## Upload Logs from Windows using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-from-windows-using-sftp
 **Last Modified:** 2025-08-31T01:50:03+00:00
-**Scraped:** 2026-12-03T06:20:21.597061+00:00
+**Scraped:** 2026-12-04T14:28:47.277883+00:00
 
 Upload Logs from Windows using SFTP
 Make sure your log files have the
@@ -470,12 +470,13 @@ mput /logs/cisco-ironport.log
 After the logs are uploaded, it will take some time for the system to parse the logs and show events in Skope IT. The larger the log files, the more time it will take.
 In this Topic
 Upload Logs from Windows using SFTP
+Upload Logs from Windows using SFTP - Netskope Technical Documentation
 
 ---
 ## Upload Logs to the Netskope Cloud
 **URL:** https://docs.netskope.com/en/upload-logs-to-the-netskope-cloud
 **Last Modified:** 2025-08-31T01:50:01+00:00
-**Scraped:** 2026-12-03T06:20:22.711126+00:00
+**Scraped:** 2026-12-04T14:28:48.936741+00:00
 
 Upload Logs to the Netskope Cloud
 You can upload the log files from your enterprise web proxy, next generation firewall, and other devices directly to your tenant instance in the Netskope cloud either from the Netskope tenant UI or using SFTP.
@@ -490,7 +491,7 @@ Upload Logs to the Netskope Cloud - Netskope Technical Documentation
 ## Action Logs
 **URL:** https://docs.netskope.com/en/user-risk-exchange-action-logs
 **Last Modified:** 2026-02-05T19:31:52+00:00
-**Scraped:** 2026-12-03T06:22:27.648230+00:00
+**Scraped:** 2026-12-04T14:31:00.516136+00:00
 
 Action Logs - Netskope Technical Documentation
 Action Logs
@@ -507,7 +508,7 @@ Action Logs
 ## AWS CloudTrail Lake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-cloudtrail-lake-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:43:40+00:00
-**Scraped:** 2026-12-03T06:22:31.084169+00:00
+**Scraped:** 2026-12-04T14:31:04.058608+00:00
 
 AWS CloudTrail Lake Plugin for Log Shipper
 This document explains how to configure the AWS Cloudtrail Lake plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows ingestion of Netskope events and alerts into your CloudTrail event data store.
@@ -696,13 +697,12 @@ Troubleshooting the AWS CloudTrail Lake Plugin
 If multiple alerts and events have the same ID, those alerts and events will not be ingested as Duplicate event IDs are not allowed in the event data stores.
 In this Topic
 AWS CloudTrail Lake Plugin for Log Shipper
-AWS CloudTrail Lake Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## AWS S3 Events and Alerts Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-s3-events-alerts-plugin-for-log-shipper
 **Last Modified:** 2026-08-26T00:55:59+00:00
-**Scraped:** 2026-12-03T06:22:36.315288+00:00
+**Scraped:** 2026-12-04T14:31:09.711712+00:00
 
 AWS S3 Events and Alerts Plugin for Log Shipper
 Release Notes
@@ -1562,12 +1562,13 @@ If the entire batch of records handed to the plugin consists of empty or falsy r
 The plugin uploads the full batch as a single S3 object per push cycle with no chunking or size splitting. Very large batches from CE core produce correspondingly large S3 objects with no built-in size ceiling.
 In this Topic
 AWS S3 Events and Alerts Plugin for Log Shipper
+AWS S3 Events and Alerts Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## AWS S3 WebTx Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-s3-webtx-plugin-for-log-shipper
 **Last Modified:** 2026-11-19T00:50:46+00:00
-**Scraped:** 2026-12-03T06:22:38.675790+00:00
+**Scraped:** 2026-12-04T14:31:12.336000+00:00
 
 AWS S3 WebTx Plugin for Log Shipper
 Release Notes
@@ -2544,8 +2545,9 @@ AWS S3 WebTx Plugin for Log Shipper - Netskope Technical Documentation
 ## Google Chronicle Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/chronicle-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:52:35+00:00
-**Scraped:** 2026-12-03T06:22:45.642745+00:00
+**Scraped:** 2026-12-04T14:31:19.456523+00:00
 
+Google Chronicle Plugin for Log Shipper - Netskope Technical Documentation
 Google Chronicle Plugin for Log Shipper
 This document explains how to configure the Chronicle v3.0.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin is used to deliver alerts (DLP, Malware, Policy, Compromised Credential, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, UBA, CTEP, Anomaly, Legal Hold) and events (Page, Application, Audit, Infrastructure, Network, Incident) data to Google Chronicle platform. The plugin supports sharing of UDM and JSON formatted data. The required API keys are linked to customers and are provided by your Google Chronicle representative.
 Prerequisites
@@ -2832,14 +2834,14 @@ Event Types
 The ingested alerts or events may not be immediately visible on the Chronicle UI, as ingestion and processing can take some time. It was observed that if we ingest data in large numbers, then it may take a few hours to reflect on the Chronicle UI.
 In this Topic
 Google Chronicle Plugin for Log Shipper
-Google Chronicle Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Configure 3rd-party Log Shipper Plugins
 **URL:** https://docs.netskope.com/en/configure-3rd-party-log-shipper-plugins
 **Last Modified:** 2026-11-24T02:19:26+00:00
-**Scraped:** 2026-12-03T06:22:51.284814+00:00
+**Scraped:** 2026-12-04T14:31:26.207204+00:00
 
+Configure 3rd-party Log Shipper Plugins - Netskope Technical Documentation
 Configure 3rd-party Log Shipper Plugins
 Only write-access users can configure Log Shipper plugins. Log Shipper comes with the library of supported plugins. Plugins can be easily configured to ingest logs into multiple 3rd-party SIEM platforms by following the applicable plugin guide.
 You can also disable, enable, or delete existing plugin configurations. Log Shipper can be configured with multiple plugins to the same system for different workflows from either the same Netskope tenant or multiple Netskope tenants.
@@ -2886,7 +2888,7 @@ Configure 3rd-party Log Shipper Plugins
 ## Configure Log Shipper Log Delivery
 **URL:** https://docs.netskope.com/en/configure-log-shipper-siem-mappings
 **Last Modified:** 2025-10-31T05:13:27+00:00
-**Scraped:** 2026-12-03T06:23:09.520200+00:00
+**Scraped:** 2026-12-04T14:31:45.950316+00:00
 
 Configure Log Shipper Log Delivery
 A write-access user can configure Log Delivery to ingest the events and alerts from a Netskope tenant into their SIEM platform. A write-access user should configure Netskope and SIEM destination plugin, and also configure a business rule if they plan to ingest only selective alerts and events.
@@ -2914,14 +2916,14 @@ Pull
 Now all the incoming alerts and events with historical data should be ingested into your destination configuration.
 In this Topic
 Configure Log Shipper Log Delivery
+Configure Log Shipper Log Delivery - Netskope Technical Documentation
 
 ---
 ## Elastic Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/elastic-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:52:10+00:00
-**Scraped:** 2026-12-03T06:23:48.443192+00:00
+**Scraped:** 2026-12-04T14:32:26.719568+00:00
 
-Elastic Plugin for Log Shipper - Netskope Technical Documentation
 Elastic Plugin for Log Shipper
 This document explains how to configure the Elastic v2.3.0 plugin in the Log Shipper module of the Netskope Cloud Exchange platform. This plugin supports ingestion of Alerts (DLP, Malware, Policy, Compromised Credential, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, UBA, CTEP) and Events (Page, Application, Audit, Infrastructure, Network, Incident, Endpoint) in ECS (Elastic Common Schema) and JSON formats to the Elastic platform. For details on Elastic Agent deployment, refer to the
 documentation
@@ -3134,14 +3136,14 @@ plugin from Netskope CE.
 Note that if you have an On-Premises setup for Elastic, make sure to provide the Listen Address as 0.0.0.0. When adding the port make sure the port is exposed.
 In this Topic
 Elastic Plugin for Log Shipper
+Elastic Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Google Cloud Storage Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/google-cloud-storage-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:54:35+00:00
-**Scraped:** 2026-12-03T06:23:57.528184+00:00
+**Scraped:** 2026-12-04T14:32:37.363374+00:00
 
-Google Cloud Storage Plugin for Log Shipper - Netskope Technical Documentation
 Google Cloud Storage Plugin for Log Shipper
 This document explains how to configure Google Cloud Storage with Log Shipper in the Netskope Cloud Exchange platform. This integration allows pushing web transactions into cloud storage.
 Prerequisites
@@ -3266,12 +3268,13 @@ Download
 option to view the content locally.
 In this Topic
 Google Cloud Storage Plugin for Log Shipper
+Google Cloud Storage Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Google Cloud SCC Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/google-cloud-scc-plugin-for-log-shipper
 **Last Modified:** 2026-05-28T22:06:32+00:00
-**Scraped:** 2026-12-03T06:23:58.670404+00:00
+**Scraped:** 2026-12-04T14:32:38.488269+00:00
 
 Google Cloud SCC Plugin for Log Shipper
 This document explains how to configure your Google Cloud SCC plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows ingestion of Netskope alerts and events into your Goggle Cloud SCC tenant in JSON format.
@@ -3674,9 +3677,8 @@ Google Cloud SCC Plugin for Log Shipper - Netskope Technical Documentation
 ## Logging
 **URL:** https://docs.netskope.com/en/logging
 **Last Modified:** 2025-10-31T01:16:14+00:00
-**Scraped:** 2026-12-03T06:24:14.654089+00:00
+**Scraped:** 2026-12-04T14:32:54.543526+00:00
 
-Logging - Netskope Technical Documentation
 Logging
 An Admin and User can view and search audit logs. Audit logs track significant events that occur during the operation of Cloud Exchange. Logs provide important information for troubleshooting if any abnormal behaviors and errors occur. Audit logs can be searched through in the Cloud Exchange UI, and you can export the logs to a local system.
 Go to
@@ -3719,8 +3721,9 @@ Logging
 ## Logs
 **URL:** https://docs.netskope.com/en/logs
 **Last Modified:** 2025-10-31T01:27:09+00:00
-**Scraped:** 2026-12-03T06:24:16.890296+00:00
+**Scraped:** 2026-12-04T14:32:57.095443+00:00
 
+Logs - Netskope Technical Documentation
 Logs
 An Admin can set the default log level that will be used.
 Click
@@ -3741,13 +3744,12 @@ Click
 Save.
 In this Topic
 Logs
-Logs - Netskope Technical Documentation
 
 ---
 ## Manage Log Shipper Business Rules
 **URL:** https://docs.netskope.com/en/manage-log-shipper-business-rules
 **Last Modified:** 2025-10-31T05:03:29+00:00
-**Scraped:** 2026-12-03T06:24:19.164096+00:00
+**Scraped:** 2026-12-04T14:32:59.481056+00:00
 
 Manage Log Shipper Business Rules - Netskope Technical Documentation
 Manage Log Shipper Business Rules
@@ -3793,7 +3795,7 @@ Manage Log Shipper Business Rules
 ## Microsoft Sentinel Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-sentinel-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:38:02+00:00
-**Scraped:** 2026-12-03T06:24:28.379540+00:00
+**Scraped:** 2026-12-04T14:33:09.593048+00:00
 
 Microsoft Sentinel Plugin for Log Shipper
 This document explains how to configure the v3.0.3 Microsoft Sentinel plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin ingests Alerts (DLP, Malware, Policy, Compromised Credential, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, CTEP, UBA), Events (Page, Application, Audit, Infrastructure, Network, Incident, Endpoint), and WebTx data (uncompressed) into the Microsoft Azure Sentinel platform. It only supports the ingestion of JSON-formatted logs. You need Log Analytics Workspace on the Microsoft Azure platform to access the plugin.
@@ -4081,13 +4083,12 @@ _CL
 in the table name while filtering the data on Sentinel, as Sentinel adds the above suffix for all the file names when data is ingested, else you won’t be able to see any ingested logs.
 In this Topic
 Microsoft Sentinel Plugin for Log Shipper
-Microsoft Sentinel Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Microsoft Azure Storage Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-storage-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:56:26+00:00
-**Scraped:** 2026-12-03T06:24:29.510384+00:00
+**Scraped:** 2026-12-04T14:33:10.697950+00:00
 
 Microsoft Azure Storage Plugin for Log Shipper
 This document explains how to configure Azure Cloud Storage with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows pushing the WebTx data and creating blobs inside the container in Azure Blob Storage.
@@ -4202,9 +4203,8 @@ Microsoft Azure Storage Plugin for Log Shipper - Netskope Technical Documentatio
 ## Microsoft Azure Monitor Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-monitor-plugin-for-log-shipper
 **Last Modified:** 2026-11-17T01:15:25+00:00
-**Scraped:** 2026-12-03T06:24:30.705538+00:00
+**Scraped:** 2026-12-04T14:33:11.829377+00:00
 
-Microsoft Azure Monitor Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Monitor Plugin for Log Shipper
 Release Notes
 2.1.0 (Requires minimum Cloud Exchange version 6.1.0)
@@ -4592,9 +4592,8 @@ Microsoft Azure Monitor Plugin for Log Shipper
 ## Microsoft Defender for Cloud Apps Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-defender-for-cloud-apps-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:56:56+00:00
-**Scraped:** 2026-12-03T06:24:34.192503+00:00
+**Scraped:** 2026-12-04T14:33:16.095234+00:00
 
-Microsoft Defender for Cloud Apps Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Defender for Cloud Apps Plugin for Log Shipper
 This document explains how to configure the Microsoft Defender for Cloud Apps v2.1.1 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin enables you to ingest Netskope Events (Page, Application) in CEF format from the Netskope Tenant to Microsoft Defender for Cloud Apps using Cloud Exchange via the Microsoft Defender for Cloud Apps plugin. The plugin doesn’t support ingesting data in JSON format.
 Prerequisites
@@ -5015,14 +5014,14 @@ data retention
 on the Microsoft Defender for Cloud Apps: If the ingested data is older than 90 days, it will show a failed status on the Governance Log page where the events are ingested.
 In this Topic
 Microsoft Defender for Cloud Apps Plugin for Log Shipper
+Microsoft Defender for Cloud Apps Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Rapid7 Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/rapid7-plugin-for-log-shipper
 **Last Modified:** 2026-11-23T23:50:38+00:00
-**Scraped:** 2026-12-03T06:25:15.685000+00:00
+**Scraped:** 2026-12-04T14:33:59.943572+00:00
 
-Rapid7 Plugin for Log Shipper - Netskope Technical Documentation
 Rapid7 Plugin for Log Shipper
 Release Notes
 3.2.0
@@ -5316,12 +5315,13 @@ Update the Rapid7 plugin to v3.2.0 or later. This version replaces ssl.wrap_sock
 After updating, check that the Rapid7 Protocol is set to TLS and a valid Rapid7 Certificate is provided, then save the configuration.
 In this Topic
 Rapid7 Plugin for Log Shipper
+Rapid7 Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## QRadar Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/qradar-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T20:37:42+00:00
-**Scraped:** 2026-12-03T06:25:16.850327+00:00
+**Scraped:** 2026-12-04T14:34:01.324545+00:00
 
 QRadar Plugin for Log Shipper
 Release Notes
@@ -5851,9 +5851,8 @@ QRadar Plugin for Log Shipper - Netskope Technical Documentation
 ## Sophos Fusion Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/sophos-fusion-plugin-for-log-shipper
 **Last Modified:** 2026-11-20T01:30:21+00:00
-**Scraped:** 2026-12-03T06:25:30.667691+00:00
+**Scraped:** 2026-12-04T14:34:16.295493+00:00
 
-Sophos Fusion Plugin for Log Shipper - Netskope Technical Documentation
 Sophos Fusion Plugin for Log Shipper
 Release Notes
 2.2.0
@@ -6297,9 +6296,8 @@ Sophos Fusion Plugin for Log Shipper
 ## Syslog Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/syslog-plugin-for-log-shipper
 **Last Modified:** 2026-11-16T23:04:46+00:00
-**Scraped:** 2026-12-03T06:25:50.464311+00:00
+**Scraped:** 2026-12-04T14:34:35.784248+00:00
 
-Syslog Plugin for Log Shipper - Netskope Technical Documentation
 Syslog Plugin for Log Shipper
 Release Notes
 4.2.0 (Minimum required Cloud Exchange version 6.1.0)
@@ -6719,21 +6717,21 @@ Syslog Plugin for Log Shipper
 ## Update Configured Log Shipper Plugins
 **URL:** https://docs.netskope.com/en/update-configured-log-shipper-plugins-2
 **Last Modified:** 2026-10-29T19:22:39+00:00
-**Scraped:** 2026-12-03T06:25:59.629991+00:00
+**Scraped:** 2026-12-04T14:34:45.567183+00:00
 
 Update Configured Log Shipper Plugins
 Only write-access users can update configured plugins.
 A write-access user can edit, disable/enable and delete the configuration using options available on created configuration by selecting the edit icon (pencil), the disable icon (circle and slash), or the delete icon (trash).
 In this Topic
 Update Configured Log Shipper Plugins
+Update Configured Log Shipper Plugins - Netskope Technical Documentation
 
 ---
 ## Get Log Upload Token
 **URL:** https://docs.netskope.com/en/get-log-upload-token
 **Last Modified:** 2025-08-31T01:39:22+00:00
-**Scraped:** 2026-12-03T06:28:17.150404+00:00
+**Scraped:** 2026-12-04T14:37:11.113357+00:00
 
-Get Log Upload Token - Netskope Technical Documentation
 Get Log Upload Token
 This endpoint returns the log upload token. Only the token parameter is needed.
 POST https://
@@ -6744,14 +6742,14 @@ POST https://
 }
 In this Topic
 Get Log Upload Token
+Get Log Upload Token - Netskope Technical Documentation
 
 ---
 ## Import and Export CSA Custom Rules
 **URL:** https://docs.netskope.com/en/import-and-export-csa-custom-rules
 **Last Modified:** 2025-08-31T01:39:40+00:00
-**Scraped:** 2026-12-03T06:28:25.029683+00:00
+**Scraped:** 2026-12-04T14:37:19.786315+00:00
 
-Import and Export CSA Custom Rules - Netskope Technical Documentation
 Import and Export CSA Custom Rules
 Use this endpoint to manage the custom rules for CSA. Custom rules are the rules defined by domain specific language (DSL) specifications. This endpoint enables you to import and export your custom rules to and from the Netskope UI for use in profiles and policies. Whenever you change a rule, be sure to click
 Apply Changes
@@ -6875,12 +6873,13 @@ GET 'https://
 /api/v1/public_cloud/rules?token=f39866cb86ab84a0208e9e1ee&op=export&severity=Critical|High&cloud_provider=aws'
 In this Topic
 Import and Export CSA Custom Rules
+Import and Export CSA Custom Rules - Netskope Technical Documentation
 
 ---
 ## Set Log In Attempts
 **URL:** https://docs.netskope.com/en/set-log-in-attempts-85093
 **Last Modified:** 2025-08-31T01:38:53+00:00
-**Scraped:** 2026-12-03T06:29:18.798692+00:00
+**Scraped:** 2026-12-04T14:38:18.505017+00:00
 
 Set Log In Attempts
 You can specify the number of log in attempts that can be allowed before the admin user is locked out of the UI. The default setting allows up to 5 failed login attempts.
@@ -6894,12 +6893,13 @@ Save
 .
 In this Topic
 Set Log In Attempts
+Set Log In Attempts - Netskope Technical Documentation
 
 ---
 ## Set Log In Attempts
 **URL:** https://docs.netskope.com/en/set-log-in-attempts
 **Last Modified:** 2025-09-01T12:45:32+00:00
-**Scraped:** 2026-12-03T06:29:21.492623+00:00
+**Scraped:** 2026-12-04T14:38:20.899030+00:00
 
 Set Log In Attempts
 You can specify the number of log in attempts that can be allowed before the admin user is locked out of the UI. The default setting allows up to 5 failed login attempts.
@@ -6919,8 +6919,9 @@ Set Log In Attempts - Netskope Technical Documentation
 ## Using the REST API v2 dataexport  Iterator Endpoints
 **URL:** https://docs.netskope.com/en/using-the-rest-api-v2-dataexport-iterator-endpoints
 **Last Modified:** 2026-05-01T16:03:26+00:00
-**Scraped:** 2026-12-03T06:29:59.313489+00:00
+**Scraped:** 2026-12-04T14:39:01.026285+00:00
 
+Using the REST API v2 dataexport Iterator Endpoints - Netskope Technical Documentation
 Using the REST API v2 dataexport  Iterator Endpoints
 The Netskope
 dataexport
@@ -7076,15 +7077,13 @@ Concurrent event fetch requests on the same iterator are not supported and will 
 Multiple consumers request event logs from the same iterator concurrently is not supported and could result in the appearance of missing data on the consumer.
 In this Topic
 Using the REST API v2 dataexport  Iterator Endpoints
-Using the REST API v2 dataexport Iterator Endpoints - Netskope Technical Documentation
 
 ---
 ## Advanced Log Upload Commands
 **URL:** https://docs.netskope.com/en/advanced-log-upload-commands-144862
 **Last Modified:** 2026-08-18T17:37:06+00:00
-**Scraped:** 2026-12-03T06:30:10.729892+00:00
+**Scraped:** 2026-12-04T14:39:12.619446+00:00
 
-Advanced Log Upload Commands - Netskope Technical Documentation
 Advanced Log Upload Commands
 Here are some additional log upload commands:
 To set the number of bits for the network location IP address:
@@ -7130,14 +7129,14 @@ set log-upload event-filter <days>
 The maximum number of days you can specify is 90.
 In this Topic
 Advanced Log Upload Commands
+Advanced Log Upload Commands - Netskope Technical Documentation
 
 ---
 ## Advanced Log Upload Commands
 **URL:** https://docs.netskope.com/en/advanced-log-upload-commands
 **Last Modified:** 2026-08-18T17:18:26+00:00
-**Scraped:** 2026-12-03T06:30:13.003693+00:00
+**Scraped:** 2026-12-04T14:39:15.012569+00:00
 
-Advanced Log Upload Commands - Netskope Technical Documentation
 Advanced Log Upload Commands
 Here are some additional log upload commands:
 To set the number of bits for the network location IP address:
@@ -7183,14 +7182,14 @@ set log-upload event-filter <days>
 The maximum number of days you can specify is 90.
 In this Topic
 Advanced Log Upload Commands
+Advanced Log Upload Commands - Netskope Technical Documentation
 
 ---
 ## Configure a Login Banner
 **URL:** https://docs.netskope.com/en/configure-a-login-banner
 **Last Modified:** 2026-08-18T17:02:48+00:00
-**Scraped:** 2026-12-03T06:30:23.497922+00:00
+**Scraped:** 2026-12-04T14:39:25.509517+00:00
 
-Configure a Login Banner - Netskope Technical Documentation
 Configure a Login Banner
 When you log into your virtual appliance, the default login banner for the Netskope Appliance is displayed in the console. You can secure the appliance by customizing the login banner to display custom instructions and warning messages for the user.
 To configure a login banner, enter the following command at the configuration prompt:
@@ -7204,14 +7203,14 @@ save
 at the configuration prompt.
 In this Topic
 Configure a Login Banner
+Configure a Login Banner - Netskope Technical Documentation
 
 ---
 ## Configure a Login Banner
 **URL:** https://docs.netskope.com/en/configure-a-login-banner-144852
 **Last Modified:** 2026-08-11T11:31:41+00:00
-**Scraped:** 2026-12-03T06:30:25.792347+00:00
+**Scraped:** 2026-12-04T14:39:27.901304+00:00
 
-Configure a Login Banner - Netskope Technical Documentation
 Configure a Login Banner
 When you log into your virtual appliance, the default login banner for the Netskope Appliance is displayed in the console. You can secure the appliance by customizing the login banner to display custom instructions and warning messages for the user.
 To configure a login banner, enter the following command at the configuration prompt:
@@ -7225,14 +7224,14 @@ save
 at the configuration prompt.
 In this Topic
 Configure a Login Banner
+Configure a Login Banner - Netskope Technical Documentation
 
 ---
 ## Configure Log Uploads
 **URL:** https://docs.netskope.com/en/configure-log-uploads-355003
 **Last Modified:** 2026-08-18T17:18:39+00:00
-**Scraped:** 2026-12-03T06:30:32.672680+00:00
+**Scraped:** 2026-12-04T14:39:35.654767+00:00
 
-Configure Log Uploads - Netskope Technical Documentation
 Configure Log Uploads
 The management plane appliance can upload logs directly through the UI, and both the management plane appliance and log parser appliances can also receive them via SFTP, SCP, and FTPS.
 Log uploads are disabled by default on new appliances. To process logs, run the command
@@ -7253,13 +7252,15 @@ Verify the Log Parser Connection
 Advanced Log Upload Commands
 In this Topic
 Configure Log Uploads
+Configure Log Uploads - Netskope Technical Documentation
 
 ---
 ## Configure Log Uploads
 **URL:** https://docs.netskope.com/en/configure-log-uploads
 **Last Modified:** 2026-08-18T17:38:16+00:00
-**Scraped:** 2026-12-03T06:30:36.044863+00:00
+**Scraped:** 2026-12-04T14:39:39.076687+00:00
 
+Configure Log Uploads - Netskope Technical Documentation
 Configure Log Uploads
 The management plane appliance can upload logs directly through the UI, and both the management plane appliance and log parser appliances can also receive them via SFTP, SCP, and FTPS.
 Log uploads are disabled by default on new appliances. To process logs, run the command
@@ -7274,13 +7275,12 @@ Upload Logs to the Netskope Tenant using HTTPS
 Configure SSH Keys for Log Uploads
 In this Topic
 Configure Log Uploads
-Configure Log Uploads - Netskope Technical Documentation
 
 ---
 ## Configure NFS on the Log Parser Appliance
 **URL:** https://docs.netskope.com/en/configure-nfs-on-the-log-parser-appliance
 **Last Modified:** 2026-08-18T17:18:27+00:00
-**Scraped:** 2026-12-03T06:30:37.183153+00:00
+**Scraped:** 2026-12-04T14:39:40.195260+00:00
 
 Configure NFS on the Log Parser Appliance - Netskope Technical Documentation
 Configure NFS on the Log Parser Appliance
@@ -7359,9 +7359,8 @@ Configure NFS on the Log Parser Appliance
 ## Configure SSH Keys for Log Uploads
 **URL:** https://docs.netskope.com/en/configure-ssh-keys-for-log-uploads-144858
 **Last Modified:** 2026-08-18T17:04:04+00:00
-**Scraped:** 2026-12-03T06:30:44.394501+00:00
+**Scraped:** 2026-12-04T14:39:47.212265+00:00
 
-Configure SSH Keys for Log Uploads - Netskope Technical Documentation
 Configure SSH Keys for Log Uploads
 You can configure your SSH key pairs to automatically upload logs to the appliance.
 To use your own SSH key pairs:
@@ -7410,12 +7409,13 @@ exit
 to leave the nsshell and exit the appliance console.
 In this Topic
 Configure SSH Keys for Log Uploads
+Configure SSH Keys for Log Uploads - Netskope Technical Documentation
 
 ---
 ## Configure Syslog on the Appliance
 **URL:** https://docs.netskope.com/en/configure-syslog-on-the-appliance
 **Last Modified:** 2026-08-18T17:03:58+00:00
-**Scraped:** 2026-12-03T06:30:45.566898+00:00
+**Scraped:** 2026-12-04T14:39:48.461464+00:00
 
 Configure Syslog on the Appliance
 You can configure syslog on the appliance to stream syslog messages directly from the enterprise firewall or proxy servers.
@@ -7535,7 +7535,7 @@ Configure Syslog on the Appliance
 ## Configure SSH Keys for Log Uploads
 **URL:** https://docs.netskope.com/en/configure-ssh-keys-for-log-uploads
 **Last Modified:** 2026-08-18T17:04:00+00:00
-**Scraped:** 2026-12-03T06:30:46.718387+00:00
+**Scraped:** 2026-12-04T14:39:49.583510+00:00
 
 Configure SSH Keys for Log Uploads - Netskope Technical Documentation
 Configure SSH Keys for Log Uploads
@@ -7591,7 +7591,7 @@ Configure SSH Keys for Log Uploads
 ## Configure Syslog on the OPLP
 **URL:** https://docs.netskope.com/en/configure-syslog-on-the-oplp
 **Last Modified:** 2026-08-18T17:04:02+00:00
-**Scraped:** 2026-12-03T06:30:49.341495+00:00
+**Scraped:** 2026-12-04T14:39:52.011078+00:00
 
 Configure Syslog on the OPLP
 You can configure syslog on the OPLP to stream syslog messages directly from the enterprise firewall or proxy servers.
@@ -7725,8 +7725,9 @@ Configure Syslog on the OPLP - Netskope Technical Documentation
 ## Configure the Log Parser Appliance on the Management Plane
 **URL:** https://docs.netskope.com/en/configure-the-log-parser-appliance-on-the-management-plane
 **Last Modified:** 2026-08-18T17:38:12+00:00
-**Scraped:** 2026-12-03T06:30:54.937525+00:00
+**Scraped:** 2026-12-04T14:39:57.549213+00:00
 
+Configure the Log Parser Appliance on the Management Plane - Netskope Technical Documentation
 Configure the Log Parser Appliance on the Management Plane
 You can use dedicated log parsing appliances to scale performance.
 To configure an appliance for log parsing:
@@ -7799,15 +7800,13 @@ save
 .
 In this Topic
 Configure the Log Parser Appliance on the Management Plane
-Configure the Log Parser Appliance on the Management Plane - Netskope Technical Documentation
 
 ---
 ## Enable Hashing and Redaction of Log Fields
 **URL:** https://docs.netskope.com/en/enable-hashing-and-redaction-of-log-fields
 **Last Modified:** 2026-08-18T17:22:10+00:00
-**Scraped:** 2026-12-03T06:31:07.294395+00:00
+**Scraped:** 2026-12-04T14:40:09.782208+00:00
 
-Enable Hashing and Redaction of Log Fields - Netskope Technical Documentation
 Enable Hashing and Redaction of Log Fields
 The OPLP supports hashing or redaction of certain sensitive fields from the log file to give you enhanced privacy and control over your log data. The parser computes a hash for specified values and inserts that into the JSON object sent to the Netskope cloud.
 The hash function is irreversible and the original key value cannot be recovered by anyone with access to the Netskope cloud. However, the hash function is repeatable on the OPLP to match certain key values to the hash, for forensics purposes.
@@ -7833,12 +7832,13 @@ log-upload gethash key
 This runs the hash function on the key value to obtain the hash value and helps correlate specific key values against the entries in the Netskope cloud.
 In this Topic
 Enable Hashing and Redaction of Log Fields
+Enable Hashing and Redaction of Log Fields - Netskope Technical Documentation
 
 ---
 ## Export or Import Configurations
 **URL:** https://docs.netskope.com/en/export-or-import-configurations
 **Last Modified:** 2026-08-18T17:37:11+00:00
-**Scraped:** 2026-12-03T06:31:17.628694+00:00
+**Scraped:** 2026-12-04T14:40:20.107970+00:00
 
 Export or Import Configurations - Netskope Technical Documentation
 Export or Import Configurations
@@ -7852,7 +7852,7 @@ Export or Import Configurations
 ## Exporting Configurations
 **URL:** https://docs.netskope.com/en/exporting-configurations
 **Last Modified:** 2026-08-18T17:14:13+00:00
-**Scraped:** 2026-12-03T06:31:19.885623+00:00
+**Scraped:** 2026-12-04T14:40:22.322266+00:00
 
 Exporting Configurations - Netskope Technical Documentation
 Exporting Configurations
@@ -7884,8 +7884,9 @@ Exporting Configurations
 ## Log in to the Appliance
 **URL:** https://docs.netskope.com/en/log-in-to-the-appliance
 **Last Modified:** 2026-08-18T17:18:40+00:00
-**Scraped:** 2026-12-03T06:31:36.733349+00:00
+**Scraped:** 2026-12-04T14:40:39.860358+00:00
 
+Log in to the Appliance - Netskope Technical Documentation
 Log in to the Appliance
 The appliance has two different command prompts:
 <hostname>
@@ -7981,13 +7982,12 @@ nsappliance(config)# save
 You can now log in to the appliance as this user with the SSH key.
 In this Topic
 Log in to the Appliance
-Log in to the Appliance - Netskope Technical Documentation
 
 ---
 ## Monitor Log Processing Status using a Command Line Interface
 **URL:** https://docs.netskope.com/en/monitor-log-processing-status-using-a-command-line-interface
 **Last Modified:** 2026-08-18T17:15:08+00:00
-**Scraped:** 2026-12-03T06:31:46.110964+00:00
+**Scraped:** 2026-12-04T14:40:50.000175+00:00
 
 Monitor Log Processing Status using a Command Line Interface
 Monitor the status of a single log file by using the following commands:
@@ -8049,7 +8049,7 @@ Monitor Log Processing Status using a Command Line Interface - Netskope Technica
 ## Upload Logs from an Amazon S3 Bucket
 **URL:** https://docs.netskope.com/en/upload-logs-from-an-amazon-s3-bucket
 **Last Modified:** 2026-08-18T17:37:05+00:00
-**Scraped:** 2026-12-03T06:32:11.520019+00:00
+**Scraped:** 2026-12-04T14:41:18.289013+00:00
 
 Upload Logs from an Amazon S3 Bucket
 This section explains how to get unprocessed log files stored in Amazon S3 buckets into the parser directories for log processing. For example, you can retrieve Scansafe logs, but any S3 protocol compatible store, including native AWS S3, can be processed.
@@ -8086,9 +8086,8 @@ Upload Logs from an Amazon S3 Bucket - Netskope Technical Documentation
 ## Upload Logs using FTPS
 **URL:** https://docs.netskope.com/en/upload-logs-using-ftps
 **Last Modified:** 2026-08-18T17:18:25+00:00
-**Scraped:** 2026-12-03T06:32:12.661568+00:00
+**Scraped:** 2026-12-04T14:41:19.568066+00:00
 
-Upload Logs using FTPS - Netskope Technical Documentation
 Upload Logs using FTPS
 If your network allows file transfers using FTPS instead of SFTP or SCP, you can upload log files by enabling FTPS on the appliance.  To do this, you must first generate and install an SSL certificate. Server side certificates are required to enable SSL inspection. You can use either a self-signed certificate or a CA certificate preferably signed by the enterprise’s Root or intermediate CA.
 Make sure that the server certificate of the appliance uses a fully-qualified domain name as the common name.
@@ -8136,14 +8135,14 @@ Enter
 to save the configuration.
 In this Topic
 Upload Logs using FTPS
+Upload Logs using FTPS - Netskope Technical Documentation
 
 ---
 ## Upload Logs using FTPS
 **URL:** https://docs.netskope.com/en/upload-logs-using-ftps-158321
 **Last Modified:** 2026-08-18T17:37:04+00:00
-**Scraped:** 2026-12-03T06:32:14.946633+00:00
+**Scraped:** 2026-12-04T14:41:21.963974+00:00
 
-Upload Logs using FTPS - Netskope Technical Documentation
 Upload Logs using FTPS
 If your network allows file transfers using FTPS instead of SFTP or SCP, you can upload log files by enabling FTPS on the appliance.  To do this, you must first generate and install an SSL certificate. Server side certificates are required to enable SSL inspection. You can use either a self-signed certificate or a CA certificate preferably signed by the enterprise’s Root or intermediate CA.
 Make sure that the server certificate uses a fully-qualified domain name as the common name.
@@ -8191,12 +8190,13 @@ Enter
 to save the configuration.
 In this Topic
 Upload Logs using FTPS
+Upload Logs using FTPS - Netskope Technical Documentation
 
 ---
 ## Upload Logs using SCP
 **URL:** https://docs.netskope.com/en/upload-logs-using-scp-158320
 **Last Modified:** 2026-08-18T17:37:03+00:00
-**Scraped:** 2026-12-03T06:32:16.086527+00:00
+**Scraped:** 2026-12-04T14:41:23.239974+00:00
 
 Upload Logs using SCP
 Setting up non-interactive file transfers using SCP instead of SFTP is very useful for continuous log uploads.
@@ -8223,14 +8223,14 @@ nstransfer@
 <parser-name>
 In this Topic
 Upload Logs using SCP
+Upload Logs using SCP - Netskope Technical Documentation
 
 ---
 ## Upload Logs using SCP
 **URL:** https://docs.netskope.com/en/upload-logs-using-scp
 **Last Modified:** 2026-08-18T17:18:26+00:00
-**Scraped:** 2026-12-03T06:32:17.217596+00:00
+**Scraped:** 2026-12-04T14:41:24.519413+00:00
 
-Upload Logs using SCP - Netskope Technical Documentation
 Upload Logs using SCP
 Setting up non-interactive file transfers using SCP instead of SFTP is very useful for continuous log uploads.
 Use Password-based Authentication
@@ -8256,14 +8256,14 @@ nstransfer@
 <parser-name>
 In this Topic
 Upload Logs using SCP
+Upload Logs using SCP - Netskope Technical Documentation
 
 ---
 ## Upload Logs using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-using-sftp-144860
 **Last Modified:** 2026-08-18T17:04:06+00:00
-**Scraped:** 2026-12-03T06:32:18.336534+00:00
+**Scraped:** 2026-12-04T14:41:25.640870+00:00
 
-Upload Logs using SFTP - Netskope Technical Documentation
 Upload Logs using SFTP
 SFTP is an interactive way to upload log files, which helps you get familiarized with the overall process before automating it using SCP.
 Upload Logs with Windows using SFTP
@@ -8354,13 +8354,15 @@ mput /logs/cisco-ironport.log
 After the logs are uploaded, it will take some time for the system to parse the logs and show events in Skope IT. The larger the log files, the more time it will take.
 In this Topic
 Upload Logs using SFTP
+Upload Logs using SFTP - Netskope Technical Documentation
 
 ---
 ## Upload Logs using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-using-sftp
 **Last Modified:** 2026-08-18T17:18:24+00:00
-**Scraped:** 2026-12-03T06:32:20.939950+00:00
+**Scraped:** 2026-12-04T14:41:27.867641+00:00
 
+Upload Logs using SFTP - Netskope Technical Documentation
 Upload Logs using SFTP
 SFTP is an interactive way to upload log files, which helps you get familiarized with the overall process before automating it using SCP.
 Upload Logs with Windows using SFTP
@@ -8451,13 +8453,12 @@ mput /logs/cisco-ironport.log
 After the logs are uploaded, it will take some time for the system to parse the logs and show events in Skope IT. The larger the log files, the more time it will take.
 In this Topic
 Upload Logs using SFTP
-Upload Logs using SFTP - Netskope Technical Documentation
 
 ---
 ## Verify the Log Parser Connection
 **URL:** https://docs.netskope.com/en/verify-the-log-parser-connection
 **Last Modified:** 2026-08-18T17:37:06+00:00
-**Scraped:** 2026-12-03T06:32:23.507630+00:00
+**Scraped:** 2026-12-04T14:41:30.375240+00:00
 
 Verify the Log Parser Connection
 To verify the OPLP successfully connected to the Netskope cloud, go to
@@ -8473,7 +8474,7 @@ Verify the Log Parser Connection - Netskope Technical Documentation
 ## AWS Security Lake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/amazon-security-lake-plugin-for-log-shipper
 **Last Modified:** 2026-10-31T00:51:02+00:00
-**Scraped:** 2026-12-03T06:32:36.429490+00:00
+**Scraped:** 2026-12-04T14:41:44.072512+00:00
 
 AWS Security Lake Plugin for Log Shipper
 Release Notes
@@ -9717,7 +9718,7 @@ AWS Security Lake Plugin for Log Shipper - Netskope Technical Documentation
 ## App Catalog
 **URL:** https://docs.netskope.com/en/app-catalog
 **Last Modified:** 2026-10-27T06:59:47+00:00
-**Scraped:** 2026-12-03T06:32:37.568471+00:00
+**Scraped:** 2026-12-04T14:41:45.170065+00:00
 
 App Catalog
 After you click Search the results display in the App Catalog page. This lists all the apps that meet your search criteria. You can change your search criteria from this page to further refine your search or click Clear to start over.
@@ -9747,13 +9748,15 @@ Save
 .
 In this Topic
 App Catalog
+App Catalog - Netskope Technical Documentation
 
 ---
 ## 3rd Party App Risk Assessment Catalog
 **URL:** https://docs.netskope.com/en/3rd-party-app-risk-assessment-catalog
 **Last Modified:** 2026-10-27T06:59:46+00:00
-**Scraped:** 2026-12-03T06:32:57.462943+00:00
+**Scraped:** 2026-12-04T14:42:06.035014+00:00
 
+3rd Party App Risk Assessment Catalog - Netskope Technical Documentation
 3rd Party App Risk Assessment Catalog
 Click
 CCI
@@ -9772,8 +9775,9 @@ In this Topic
 ## Kafka Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/kafka-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T01:59:24+00:00
-**Scraped:** 2026-12-03T06:33:10.570895+00:00
+**Scraped:** 2026-12-04T14:42:19.145112+00:00
 
+Kafka Plugin for Log Shipper - Netskope Technical Documentation
 Kafka Plugin for Log Shipper
 Release Notes
 1.1.1 (Required minimum CE version for this is 7.0.0)
@@ -10031,15 +10035,13 @@ Plugins that bundle the same library share one copy
 If the Kafka plugin and another plugin, such as the Microsoft Azure Event Hubs plugin, each bundle their own copy of the kafka library v2.2.3, Cloud Exchange uses only the copy from the plugin that loads first. Both plugins then use that copy.
 In this Topic
 Kafka Plugin for Log Shipper
-Kafka Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## CrowdStrike LogScale Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/crowdstrike-logscale-plugin-for-log-shipper
 **Last Modified:** 2026-05-28T03:46:17+00:00
-**Scraped:** 2026-12-03T06:33:12.905200+00:00
+**Scraped:** 2026-12-04T14:42:21.601885+00:00
 
-CrowdStrike LogScale Plugin for Log Shipper - Netskope Technical Documentation
 CrowdStrike LogScale Plugin for Log Shipper
 This document explains how to ingest Netskope Alerts, Events, and Web transaction logs in JSON format from your Netskope tenant to the CrowdStrike LogScale  using Cloud Exchange with the CLS CrowdStrike LogScale plugin. The plugin transforms and ingests the alerts, events, and WebTX logs into the CrowdStrike LogScale HTTP Event Collector.
 Prerequisites
@@ -10220,14 +10222,14 @@ Settings > Data retention
 Update the data retention time. If you do not have access to update the data retention time, contact your CrowdStrike LogScale administration team.
 In this Topic
 CrowdStrike LogScale Plugin for Log Shipper
+CrowdStrike LogScale Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Bitsight ThirdPartyTrust Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/bitsight-thirdpartytrust-plugin-for-log-shipper
 **Last Modified:** 2026-05-28T22:51:59+00:00
-**Scraped:** 2026-12-03T06:33:26.006343+00:00
+**Scraped:** 2026-12-04T14:42:34.781861+00:00
 
-Bitsight ThirdPartyTrust Plugin for Log Shipper - Netskope Technical Documentation
 Bitsight ThirdPartyTrust Plugin for Log Shipper
 This document explains how to configure the ThirdPartyTrust plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows pushing alerts and events from Netskope to the ThirdPartyTrust platform.
 Prerequisites
@@ -10310,14 +10312,14 @@ The information will be processed by ThirdPartyTrust daily, at night.
 The Discovered Vendors tab will appear in the ThirdPartyTrust application after the first set of data is processed, so you should be able to see it the day after you configured the plugin.
 In this Topic
 Bitsight ThirdPartyTrust Plugin for Log Shipper
+Bitsight ThirdPartyTrust Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Datadog Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/datadog-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:19:30+00:00
-**Scraped:** 2026-12-03T06:35:23.265725+00:00
+**Scraped:** 2026-12-04T14:44:28.665652+00:00
 
-Datadog Plugin for Log Shipper - Netskope Technical Documentation
 Datadog Plugin for Log Shipper
 This document explains how to configure the Datadog v1.1.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin supports the ingestion of Alerts (DLP, Malware, Policy, Compromised Credential, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, UBA, and CTEP), Events (Page, Application, Audit, Infrastructure, Network, Incident, and Endpoint),
 WebTx(via Netskope LogStreaming
@@ -10543,14 +10545,14 @@ What to do
 : Edit the Plugin and change the JSON to CEF format by enabling the transform logs option, so it will share the Historical Data.
 In this Topic
 Datadog Plugin for Log Shipper
+Datadog Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Local Export Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/local-export-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:22:44+00:00
-**Scraped:** 2026-12-03T06:35:24.550624+00:00
+**Scraped:** 2026-12-04T14:44:29.974575+00:00
 
-Local Export Plugin for Log Shipper - Netskope Technical Documentation
 Local Export Plugin for Log Shipper
 This document explains how to configure the Local Export with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin is used to deliver web transactions data to a designated location in your local storage.
 Prerequisites
@@ -10721,12 +10723,13 @@ file will differ for each deployment. Refer to the respective deployment guides 
 As this plugin stores the WebTx data locally, it would consume an outrageous amount of storage space and can cause storage issues.
 In this Topic
 Local Export Plugin for Log Shipper
+Local Export Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## AWS SQS Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-sqs-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:45:18+00:00
-**Scraped:** 2026-12-03T06:35:53.626193+00:00
+**Scraped:** 2026-12-04T14:44:59.160811+00:00
 
 AWS SQS Plugin for Log Shipper
 This document explains how to configure the AWS SQS plugin for the Log Shipper module of the Netskope Cloud Exchange platform.This plugin supports ingestion of Alerts (DLP, Malware, Policy, Compromised Credential, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, CTEP, UBA) data to the AWS SQS platform. To access the plugin, you would need the credentials of AWS. Note: This plugin supports ingestion in JSON format on the AWS SQS Queue.
@@ -11313,13 +11316,12 @@ Select your queue from the list and click on the Edit button.
 In Configuration, update Message retention period as per your requirement.
 In this Topic
 AWS SQS Plugin for Log Shipper
-AWS SQS Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Topologies
 **URL:** https://docs.netskope.com/en/topologies-sites
 **Last Modified:** 2026-09-24T01:28:22+00:00
-**Scraped:** 2026-12-03T06:36:54.507535+00:00
+**Scraped:** 2026-12-04T14:46:01.646662+00:00
 
 Topologies
 The topologies section of the “Settings” page provides data on Sites and Gateways.
@@ -11425,12 +11427,13 @@ Import/Export
 Select either Gateways or Sites, under the Export section, click on the Export button based on the format of your choice. Exports in CSV, JSON, and YAML formats are supported.
 In this Topic
 Topologies
+Topologies - Netskope Technical Documentation
 
 ---
 ## Export 3rd Party App Data
 **URL:** https://docs.netskope.com/en/export-3rd-party-app-data
 **Last Modified:** 2025-08-31T01:47:01+00:00
-**Scraped:** 2026-12-03T06:37:43.687677+00:00
+**Scraped:** 2026-12-04T14:46:51.545657+00:00
 
 Export 3rd Party App Data - Netskope Technical Documentation
 Export 3rd Party App Data
@@ -11463,7 +11466,7 @@ Export 3rd Party App Data
 ## Log Shipper Plugin
 **URL:** https://docs.netskope.com/en/log-shipper-plugin
 **Last Modified:** 2026-07-17T00:52:06+00:00
-**Scraped:** 2026-12-03T06:38:05.775994+00:00
+**Scraped:** 2026-12-04T14:47:14.054746+00:00
 
 Log Shipper Plugin - Netskope Technical Documentation
 Log Shipper Plugin
@@ -14696,7 +14699,7 @@ Log Shipper Plugin
 ## Cloud Exchange Logs Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/cloud-exchange-logs-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:46:33+00:00
-**Scraped:** 2026-12-03T06:38:11.794548+00:00
+**Scraped:** 2026-12-04T14:47:19.910321+00:00
 
 Cloud Exchange Logs Plugin for Log Shipper - Netskope Technical Documentation
 Cloud Exchange Logs Plugin for Log Shipper
@@ -14800,7 +14803,7 @@ Cloud Exchange Logs Plugin for Log Shipper
 ## Export DSPM Logs to Amazon S3
 **URL:** https://docs.netskope.com/en/publishing-dspm-activity-logs-to-s3
 **Last Modified:** 2026-06-20T01:07:48+00:00
-**Scraped:** 2026-12-03T06:39:03.323210+00:00
+**Scraped:** 2026-12-04T14:48:09.628841+00:00
 
 Export DSPM Logs to Amazon S3 - Netskope Technical Documentation
 Export DSPM Logs to Amazon S3
@@ -14994,8 +14997,9 @@ Export DSPM Logs to Amazon S3
 ## FortiSIEM Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/fortisiem-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:34:15+00:00
-**Scraped:** 2026-12-03T06:39:10.521762+00:00
+**Scraped:** 2026-12-04T14:48:16.410194+00:00
 
+FortiSIEM Plugin for Log Shipper - Netskope Technical Documentation
 FortiSIEM Plugin for Log Shipper
 This document explains how to configure the FortiSIEM v1.0.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin supports ingestion of Alerts (Compromised Credential, Policy, Malsite, Malware, DLP, Security Assessment, Quarantine, Remediation, UBA, Watchlist, CTEP), Events (Page, Application, Audit, Infrastructure, Network, Incident, Endpoint), Web Transaction data, and CE logs (Debug, Information, Error, Warning) to FortiSIEM in JSON format.
 Prerequisites
@@ -15152,7 +15156,7 @@ FortiSIEM Plugin for Log Shipper
 ## Scality Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/scality-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T01:53:08+00:00
-**Scraped:** 2026-12-03T06:39:46.567092+00:00
+**Scraped:** 2026-12-04T14:48:51.849201+00:00
 
 Scality Plugin for Log Shipper - Netskope Technical Documentation
 Scality Plugin for Log Shipper
@@ -15395,7 +15399,7 @@ Scality Plugin for Log Shipper
 ## Microsoft Azure Event Hubs Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-event-hubs-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:37:08+00:00
-**Scraped:** 2026-12-03T06:39:51.336165+00:00
+**Scraped:** 2026-12-04T14:48:56.298573+00:00
 
 Microsoft Azure Event Hubs Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Event Hubs Plugin for Log Shipper
@@ -15725,7 +15729,7 @@ Microsoft Azure Event Hubs Plugin for Log Shipper
 ## Stream Logs to Amazon S3
 **URL:** https://docs.netskope.com/en/stream-logs-to-amazon-s3
 **Last Modified:** 2026-06-15T23:14:22+00:00
-**Scraped:** 2026-12-03T06:40:12.854136+00:00
+**Scraped:** 2026-12-04T14:49:17.335739+00:00
 
 Stream Logs to Amazon S3
 Netskope Log Streaming supports sending log files to Amazon S3. Provide details for the selected destination type. Destinations supported might offer different features and capabilities. The fields to fill in differ depending on the destination type the user selects.
@@ -15825,7 +15829,7 @@ Stream Logs to Amazon S3
 ## Stream Logs to Azure Blob
 **URL:** https://docs.netskope.com/en/stream-logs-to-azure-blob
 **Last Modified:** 2026-06-15T23:15:33+00:00
-**Scraped:** 2026-12-03T06:40:13.966688+00:00
+**Scraped:** 2026-12-04T14:49:18.431779+00:00
 
 Stream Logs to Azure Blob
 Netskope Log Streaming supports sending log files to Azure Blob. Provide details for the selected destination type. Destinations supported might offer different features and capabilities. The fields to fill in differ depending on the destination type the user selects.
@@ -15848,13 +15852,15 @@ Authorization
 in Azure.
 In this Topic
 Stream Logs to Azure Blob
+Stream Logs to Azure Blob - Netskope Technical Documentation
 
 ---
 ## Stream Logs to GCP Cloud Storage
 **URL:** https://docs.netskope.com/en/stream-logs-to-gcp-cloud-storage
 **Last Modified:** 2026-06-15T23:24:32+00:00
-**Scraped:** 2026-12-03T06:40:15.080662+00:00
+**Scraped:** 2026-12-04T14:49:19.528463+00:00
 
+Stream Logs to GCP Cloud Storage - Netskope Technical Documentation
 Stream Logs to GCP Cloud Storage
 Netskope Log Streaming supports sending log files to GCP Cloud Storage. Provide details for the selected destination type. Destinations supported might offer different features and capabilities. The fields to fill in differ depending on the destination type the user selects.
 For the GCP Cloud Storage destination field, fill in the following fields:
@@ -15896,13 +15902,12 @@ netskope-test-file.txt
 extension) under the configured path prefix.
 In this Topic
 Stream Logs to GCP Cloud Storage
-Stream Logs to GCP Cloud Storage - Netskope Technical Documentation
 
 ---
 ## Publisher Logs for Troubleshooting
 **URL:** https://docs.netskope.com/en/publisher-logs-for-troubleshooting
 **Last Modified:** 2026-03-03T02:05:27+00:00
-**Scraped:** 2026-12-03T06:41:10.455479+00:00
+**Scraped:** 2026-12-04T14:50:13.586855+00:00
 
 Publisher Logs for Troubleshooting - Netskope Technical Documentation
 Publisher Logs for Troubleshooting
@@ -15962,8 +15967,9 @@ Publisher Logs for Troubleshooting
 ## Publisher Filtering and Exporting Options
 **URL:** https://docs.netskope.com/en/publisher-filtering-and-exporting-options
 **Last Modified:** 2026-03-03T02:06:50+00:00
-**Scraped:** 2026-12-03T06:41:15.275908+00:00
+**Scraped:** 2026-12-04T14:50:18.022517+00:00
 
+Publisher Filtering and Exporting Options - Netskope Technical Documentation
 Publisher Filtering and Exporting Options
 To use these features, go to
 Settings > Security Cloud Platform > Publishers
@@ -15989,13 +15995,12 @@ Export
 .
 In this Topic
 Publisher Filtering and Exporting Options
-Publisher Filtering and Exporting Options - Netskope Technical Documentation
 
 ---
 ## Understanding Supported Audit Log Events
 **URL:** https://docs.netskope.com/en/understanding-supported-audit-log-events
 **Last Modified:** 2026-01-16T07:49:39+00:00
-**Scraped:** 2026-12-03T06:41:24.568157+00:00
+**Scraped:** 2026-12-04T14:50:27.372380+00:00
 
 Understanding Supported Audit Log Events - Netskope Technical Documentation
 Understanding Supported Audit Log Events
@@ -16043,8 +16048,9 @@ Understanding Supported Audit Log Events
 ## CrowdStrike Next-Gen SIEM Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/crowdstrike-next-gen-siem-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:47:08+00:00
-**Scraped:** 2026-12-03T06:41:46.859401+00:00
+**Scraped:** 2026-12-04T14:50:48.911382+00:00
 
+CrowdStrike Next-Gen SIEM Plugin for Log Shipper - Netskope Technical Documentation
 CrowdStrike Next-Gen SIEM Plugin for Log Shipper
 This document explains how to configure the CrowdStrike Next-Gen SIEM v1.0.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin supports the ingestion of Alerts (DLP, Malware, Policy, Compromised Credential, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, UBA, and CTEP) and Events (Page, Application, Audit, Infrastructure, Network, Incident, and Endpoint) to HEC / HTTP Event Connector on CrowdStrike Next-Gen SIEM platform. This plugin only supports sharing raw JSON data to CrowdStrike Next-Gen SIEM.
 Prerequisites
@@ -16244,14 +16250,14 @@ Save
 .
 In this Topic
 CrowdStrike Next-Gen SIEM Plugin for Log Shipper
-CrowdStrike Next-Gen SIEM Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Stream Logs to Splunk
 **URL:** https://docs.netskope.com/en/stream-logs-to-splunk
 **Last Modified:** 2026-05-28T02:28:42+00:00
-**Scraped:** 2026-12-03T06:42:15.787214+00:00
+**Scraped:** 2026-12-04T14:51:17.054669+00:00
 
+Stream Logs to Splunk - Netskope Technical Documentation
 Stream Logs to Splunk
 Netskope provides support for the following Splunk integrations to stream NLS logs.
 Stream Logs to Splunk with AWS
@@ -16672,13 +16678,12 @@ Updating Field Extraction Configuration for a Sourcetype Using Splunk Web
 Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
 In this Topic
 Stream Logs to Splunk
-Stream Logs to Splunk - Netskope Technical Documentation
 
 ---
 ## Log Streaming Integrations
 **URL:** https://docs.netskope.com/en/log-streaming-integrations
 **Last Modified:** 2026-02-11T21:38:48+00:00
-**Scraped:** 2026-12-03T06:42:16.903954+00:00
+**Scraped:** 2026-12-04T14:51:18.150104+00:00
 
 Log Streaming Integrations
 Stream Logs to Crowdstrike
@@ -16688,13 +16693,12 @@ Stream Logs to Cribl
 Stream Logs to Elastic
 In this Topic
 Log Streaming Integrations
-Log Streaming Integrations - Netskope Technical Documentation
 
 ---
 ## AWS LogStreaming Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-logstreaming-plugin-for-log-shipper
 **Last Modified:** 2026-11-04T21:57:41+00:00
-**Scraped:** 2026-12-03T06:42:23.723746+00:00
+**Scraped:** 2026-12-04T14:51:24.826041+00:00
 
 AWS LogStreaming Plugin for Log Shipper
 Release Notes
@@ -17380,15 +17384,13 @@ If you have RBACv3 enabled in your Netskope tenant, you will not be able to use 
 If you restart Netskope Cloud Exchange, or due to some reason your Netskope Cloud Exchange restarts automatically, while the AWS NLS plugin is running, then the pull task may get stuck in progress. To fix this, you can reconfigure the Log Delivery configuration to start the pulling again.
 In this Topic
 AWS LogStreaming Plugin for Log Shipper
-AWS LogStreaming Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Azure Netskope Log Streaming Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/azure-logstreaming-plugin-for-log-shipper
 **Last Modified:** 2026-11-04T23:41:15+00:00
-**Scraped:** 2026-12-03T06:42:49.920952+00:00
+**Scraped:** 2026-12-04T14:51:49.993633+00:00
 
-Azure Netskope Log Streaming Plugin for Log Shipper - Netskope Technical Documentation
 Azure Netskope Log Streaming Plugin for Log Shipper
 Release Notes
 1.1.0 (Minimum required CE version 7.0.0)
@@ -17667,12 +17669,13 @@ Limitation
 This plugin is only supported on Cloud Exchange deployed on a Cloud instance.
 In this Topic
 Azure Netskope Log Streaming Plugin for Log Shipper
+Azure Netskope Log Streaming Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Review Custom Query Logs in DSPM
 **URL:** https://docs.netskope.com/en/review-custom-query-logs-in-dspm
 **Last Modified:** 2026-03-01T00:02:46+00:00
-**Scraped:** 2026-12-03T06:43:01.785215+00:00
+**Scraped:** 2026-12-04T14:52:01.461349+00:00
 
 Review Custom Query Logs in DSPM
 Overview
@@ -17815,7 +17818,7 @@ Review Custom Query Logs in DSPM - Netskope Technical Documentation
 ## View DSPM Activity Logs
 **URL:** https://docs.netskope.com/en/view-dspm-activity-logs
 **Last Modified:** 2026-02-05T19:41:07+00:00
-**Scraped:** 2026-12-03T06:43:43.775180+00:00
+**Scraped:** 2026-12-04T14:52:41.988736+00:00
 
 View DSPM Activity Logs
 Overview
@@ -17933,14 +17936,14 @@ CSV Export icon
 to generate a comma-separated values (CSV) file, which you can then research within separate tools such as Microsoft Excel and Google Sheets.
 In this Topic
 View DSPM Activity Logs
+View DSPM Activity Logs - Netskope Technical Documentation
 
 ---
 ## Audit Log
 **URL:** https://docs.netskope.com/en/audit-log-1
 **Last Modified:** 2025-08-31T01:38:34+00:00
-**Scraped:** 2026-12-03T06:44:23.680848+00:00
+**Scraped:** 2026-12-04T14:53:20.929387+00:00
 
-Audit Log - Netskope Technical Documentation
 Audit Log
 Home
 >
@@ -18127,8 +18130,9 @@ Audit Log
 ## Stream Logs to IBM QRadar
 **URL:** https://docs.netskope.com/en/stream-logs-to-ibm-qradar
 **Last Modified:** 2025-08-31T01:49:51+00:00
-**Scraped:** 2026-12-03T06:44:49.942620+00:00
+**Scraped:** 2026-12-04T14:53:46.877128+00:00
 
+Stream Logs to IBM QRadar - Netskope Technical Documentation
 Stream Logs to IBM QRadar
 This topic helps you configure AWS S3 protocol connector for IBM QRadar. You must create a Log Source using the Amazon AWS S3 REST API protocol to collect compressed CSV data from the S3 bucket.
 To ingest data using the Amazon AWS S3 REST API protocol, you must have QRadar version 7.5.0 UP4 or later.
@@ -18176,15 +18180,13 @@ Advanced
 dropdown.
 In this Topic
 Stream Logs to IBM QRadar
-Stream Logs to IBM QRadar - Netskope Technical Documentation
 
 ---
 ## Stream Logs to Crowdstrike
 **URL:** https://docs.netskope.com/en/stream-logs-to-crowdstrike
 **Last Modified:** 2026-06-02T17:58:08+00:00
-**Scraped:** 2026-12-03T06:44:51.064437+00:00
+**Scraped:** 2026-12-04T14:53:48.011214+00:00
 
-Stream Logs to Crowdstrike - Netskope Technical Documentation
 Stream Logs to Crowdstrike
 This document explains how to configure the AWS S3 bucket with the CrowdStrike S3 Data connector. The main purpose of this configuration is to stream the Web Transactions logs from an S3 bucket to the CrowdStrike NG-SIEM via their S3 Data connector.
 Prerequisites
@@ -18342,7 +18344,7 @@ Stream Logs to Crowdstrike
 ## Stream Logs to Cribl
 **URL:** https://docs.netskope.com/en/stream-logs-to-cribl
 **Last Modified:** 2025-08-31T01:49:51+00:00
-**Scraped:** 2026-12-03T06:44:55.579334+00:00
+**Scraped:** 2026-12-04T14:53:52.456050+00:00
 
 Stream Logs to Cribl - Netskope Technical Documentation
 Stream Logs to Cribl
@@ -18365,7 +18367,7 @@ Stream Logs to Cribl
 ## Stream Logs to Elastic
 **URL:** https://docs.netskope.com/en/stream-logs-to-elastic
 **Last Modified:** 2025-10-14T23:25:04+00:00
-**Scraped:** 2026-12-03T06:45:58.544285+00:00
+**Scraped:** 2026-12-04T14:54:54.850919+00:00
 
 Stream Logs to Elastic - Netskope Technical Documentation
 Stream Logs to Elastic
@@ -18440,7 +18442,7 @@ Stream Logs to Elastic
 ## Action Logs
 **URL:** https://docs.netskope.com/en/action-logs
 **Last Modified:** 2025-10-31T23:04:54+00:00
-**Scraped:** 2026-12-03T06:46:18.850775+00:00
+**Scraped:** 2026-12-04T14:55:14.893426+00:00
 
 Action Logs
 Action logs provide a detailed record of actions performed on users or hosts. On the Action Logs page, you can view, filter, and manage these logs to track system activities and ensure accountability.
@@ -18505,7 +18507,7 @@ Action Logs - Netskope Technical Documentation
 ## Importing and Exporting Dashboards
 **URL:** https://docs.netskope.com/en/importing-and-exporting-dashboards
 **Last Modified:** 2026-02-02T06:38:13+00:00
-**Scraped:** 2026-12-03T06:47:13.989423+00:00
+**Scraped:** 2026-12-04T14:56:08.462377+00:00
 
 Importing and Exporting Dashboards - Netskope Technical Documentation
 Importing and Exporting Dashboards
@@ -18586,7 +18588,7 @@ Importing and Exporting Dashboards
 ## Darktrace Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/darktrace-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:41:50+00:00
-**Scraped:** 2026-12-03T06:48:17.248023+00:00
+**Scraped:** 2026-12-04T14:57:09.910474+00:00
 
 Darktrace Plugin for Log Shipper - Netskope Technical Documentation
 Darktrace Plugin for Log Shipper
@@ -18765,8 +18767,9 @@ Darktrace Plugin for Log Shipper
 ## App Catalog and Risk Assessment
 **URL:** https://docs.netskope.com/en/app-catalog-and-risk-assessment
 **Last Modified:** 2026-11-18T05:44:10+00:00
-**Scraped:** 2026-12-03T06:48:45.589726+00:00
+**Scraped:** 2026-12-04T14:57:37.886619+00:00
 
+App Catalog and Risk Assessment - Netskope Technical Documentation
 App Catalog and Risk Assessment
 The
 MCP Servers Catalog
@@ -18870,8 +18873,9 @@ App Catalog and Risk Assessment
 ## Manage Logs
 **URL:** https://docs.netskope.com/en/manage-logs
 **Last Modified:** 2026-05-18T15:01:10+00:00
-**Scraped:** 2026-12-03T06:49:30.697230+00:00
+**Scraped:** 2026-12-04T14:58:22.317416+00:00
 
+Manage Logs - Netskope Technical Documentation
 Manage Logs
 To provide with a comprehensive view of your environment, perform the follow the steps below to generate and retrieve a diagnostic bundle.
 Access the
@@ -18923,15 +18927,13 @@ ns-debug.zip
 bundle and its corresponding decryption password to the Netskope support portal to facilitate log analysis by the engineering team.
 In this Topic
 Manage Logs
-Manage Logs - Netskope Technical Documentation
 
 ---
 ## Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
 **URL:** https://docs.netskope.com/en/optimizing-splunk-ingestion-for-netskope-log-streaming-web-transaction-logs
 **Last Modified:** 2026-04-02T21:46:19+00:00
-**Scraped:** 2026-12-03T06:49:55.138476+00:00
+**Scraped:** 2026-12-04T14:58:46.121717+00:00
 
-Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs - Netskope Technical Documentation
 Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
 Overview
 With Netskope Log Streaming integrated via Splunk Cloud Add-ons (such as AWS TA, MSCS TA, etc.), web transaction logs are ingested in JSON format. This allows Splunk to automatically extract fields using key-value pairs, improving searchability and ease of use.
@@ -19023,14 +19025,14 @@ Field order.
 Any future changes in Netskope Log Streaming configuration.
 In this Topic
 Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
+Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs - Netskope Technical Documentation
 
 ---
 ## Log Shipper Syslog Mapping
 **URL:** https://docs.netskope.com/en/log-shipper-syslog-mapping
 **Last Modified:** 2026-04-28T07:06:12+00:00
-**Scraped:** 2026-12-03T06:50:20.365183+00:00
+**Scraped:** 2026-12-04T14:59:11.284627+00:00
 
-Log Shipper Syslog Mapping - Netskope Technical Documentation
 Log Shipper Syslog Mapping
 Cloud Exchange uses a mapping file to translate Netskope field names to third party field names. For example, Netskope has a label
 Source IP
@@ -19052,12 +19054,13 @@ After you give this new mapping file a name, edit the fields you would like to.
 The Netskope Field selector lists all available fields coming from Netskope for Alerts, Events and WebTx logs. The Target Field is what it will be translated to.
 In this Topic
 Log Shipper Syslog Mapping
+Log Shipper Syslog Mapping - Netskope Technical Documentation
 
 ---
 ## Microsoft Azure Log Analytics Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-log-analytics-plugin-for-log-shipper
-**Last Modified:** 2026-11-18T01:57:53+00:00
-**Scraped:** 2026-12-03T06:51:29.556608+00:00
+**Last Modified:** 2026-12-03T09:37:57+00:00
+**Scraped:** 2026-12-04T15:00:19.591080+00:00
 
 Microsoft Azure Log Analytics Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Log Analytics Plugin for Log Shipper
@@ -19321,9 +19324,9 @@ Alerts:
   "alert_name": "",
   "alert_source": "",
   "alert_type": "",
-  "all_policy_matches": "",
+  "all_policy_matches": [],
   "anomaly_type": "",
-  "anomalyData": "",
+  "anomalyData": {},
   "app": "",
   "app_activity": "",
   "app_category": "",
@@ -19335,15 +19338,15 @@ Alerts:
   "appact": "",
   "appcategory": "",
   "appsuite": "",
-  "archive_subfiles": "",
+  "archive_subfiles": [],
   "asset_id": "",
   "asset_object_id": "",
   "audit_category": "",
   "audit_type": "",
   "bcc": "",
-  "bin_timestamp": "",
+  "bin_timestamp": 9999999999,
   "block_reason": "",
-  "breach_date": "",
+  "breach_date": 9999999999,
   "breach_description": "",
   "breach_id": "",
   "breach_media_references": "",
@@ -19355,28 +19358,28 @@ Alerts:
   "bypass_traffic": "",
   "category": "",
   "cc": "",
-  "cci": "",
+  "cci": 0,
   "ccl": "",
   "channel": "",
   "classification_name": "",
-  "client_bytes": "",
-  "client_packets": "",
+  "client_bytes": 9999999999,
+  "client_packets": 9999999999,
   "cloud_provider": "",
   "co": "",
   "collaborated": "",
   "company": "",
-  "compliance_standards": "",
+  "compliance_standards": [],
   "computer_name": "",
-  "conn_duration": "",
-  "conn_endtime": "",
-  "conn_starttime": "",
+  "conn_duration": 0,
+  "conn_endtime": 9999999999,
+  "conn_starttime": 9999999999,
   "connection_id": "",
   "connection_type": "",
   "CononicalName": "",
-  "count": "",
-  "created_date": "",
+  "count": 0,
+  "created_date": 9999999999,
   "createdTime": "",
-  "custom_attr": "",
+  "custom_attr": {},
   "custom_connector": "",
   "data_type": "",
   "department": "",
@@ -19388,7 +19391,7 @@ Alerts:
   "detection_type": "",
   "device": "",
   "device_classification": "",
-  "deviceClassification": "",
+  "deviceClassification": [],
   "dinsid": "",
   "displayName": "",
   "distinguishedName": "",
@@ -19397,39 +19400,39 @@ Alerts:
   "dlp_file": "",
   "dlp_fingerprint_classification": "",
   "dlp_fingerprint_match": "",
-  "dlp_fingerprint_score": "",
+  "dlp_fingerprint_score": 0,
   "dlp_incident_id": "",
   "dlp_is_unique_count": "",
   "dlp_mail_parent_id": "",
   "dlp_parent_id": "",
   "dlp_profile": "",
   "dlp_rule": "",
-  "dlp_rule_count": "",
-  "dlp_rule_score": "",
+  "dlp_rule_count": 0,
+  "dlp_rule_score": 0,
   "dlp_rule_severity": "",
   "dlp_scan_failed": "",
-  "dlp_unique_count": "",
+  "dlp_unique_count": 0,
   "dns_profile": "",
   "domain": "",
   "domain_ip": "",
   "download_app": "",
   "driver": "",
   "dst_country": "",
-  "dst_geoip_src": "",
-  "dst_latitude": "",
+  "dst_geoip_src": 0,
+  "dst_latitude": 0.5,
   "dst_location": "",
-  "dst_longitude": "",
+  "dst_longitude": 0.5,
   "dst_region": "",
   "dst_timezone": "",
   "dst_zipcode": "",
   "dsthost": "",
   "dstip": "",
-  "dstport": "",
+  "dstport": 0,
   "dynamic_classification": "",
   "edr_app": "",
   "eeml": "",
   "email_from_user": "",
-  "email_modified": "",
+  "email_modified": 9999999999,
   "email_source": "",
   "email_title": "",
   "email_user": "",
@@ -19437,7 +19440,7 @@ Alerts:
   "encrypt_failure": "",
   "encryption_status": "",
   "end_time": "",
-  "endpoint_count": "",
+  "endpoint_count": 0,
   "endpoints": "",
   "enterprise": "",
   "enterprise_id": "",
@@ -19445,12 +19448,12 @@ Alerts:
   "event_uuid": "",
   "evt_src_chnl": "",
   "exposure": "",
-  "ext_labels": "",
-  "external_collaborator_count": "",
-  "external_email": "",
+  "ext_labels": [],
+  "external_collaborator_count": 0,
+  "external_email": 0,
   "fastscan_results": "",
   "file_category": "",
-  "file_cls_encrypted": "",
+  "file_cls_encrypted": false,
   "file_exposure": "",
   "file_id": "",
   "file_lang": "",
@@ -19459,7 +19462,7 @@ Alerts:
   "file_owner": "",
   "file_password_protected": "",
   "file_path": "",
-  "file_size": "",
+  "file_size": 9999999999,
   "file_type": "",
   "filename": "",
   "filepath": "",
@@ -19472,24 +19475,24 @@ Alerts:
   "from_user_category": "",
   "fromlogs": "",
   "gateway": "",
-  "gid": "",
+  "gid": 0,
   "group": "",
   "home_pop": "",
   "hostname": "",
   "http_method": "",
-  "http_port": "",
+  "http_port": 0,
   "http_status": "",
-  "http_transaction_count": "",
-  "iaas_asset_tags": "",
+  "http_transaction_count": 0,
+  "iaas_asset_tags": [],
   "iaas_remediated": "",
   "iaas_remediated_by": "",
-  "iaas_remediated_on": "",
+  "iaas_remediated_on": 9999999999,
   "iaas_remediation_action": "",
   "incident_id": "",
   "instance": "",
   "instance_id": "",
   "instance_name": "",
-  "internal_collaborator_count": "",
+  "internal_collaborator_count": 0,
   "ip_protocol": "",
   "ja3": "",
   "ja3s": "",
@@ -19501,7 +19504,7 @@ Alerts:
   "last_location": "",
   "last_name": "",
   "last_region": "",
-  "last_timestamp": "",
+  "last_timestamp": 9999999999,
   "legal_hold_profile_name": "",
   "lh_custodian_email": "",
   "lh_custodian_name": "",
@@ -19529,17 +19532,17 @@ Alerts:
   "mal_type": "",
   "malicious": "",
   "malsite_active": "",
-  "malsite_category": "",
-  "malsite_confidence": "",
+  "malsite_category": [],
+  "malsite_confidence": 0,
   "malsite_consecutive": "",
   "malsite_country": "",
-  "malsite_first_seen": "",
+  "malsite_first_seen": 9999999999,
   "malsite_hostility": "",
   "malsite_id": "",
   "malsite_ip_host": "",
-  "malsite_last_seen": "",
-  "malsite_latitude": "",
-  "malsite_longitude": "",
+  "malsite_last_seen": 9999999999,
+  "malsite_latitude": 0.5,
+  "malsite_longitude": 0.5,
   "malsite_region": "",
   "malsite_reputation": "",
   "malware_id": "",
@@ -19551,15 +19554,30 @@ Alerts:
   "managementID": "",
   "manager": "",
   "matched_username": "",
+  "mcp_activity": "",
+  "mcp_client_capabilities": "",
+  "mcp_client_name": "",
+  "mcp_client_protocol_version": "",
+  "mcp_method": "",
+  "mcp_prompt_list": "",
+  "mcp_prompt_name": "",
+  "mcp_protocol_version": "",
+  "mcp_resource_list": "",
+  "mcp_resource_url": "",
+  "mcp_server_capabilities": "",
+  "mcp_server_name": "",
+  "mcp_server_protocol_version": "",
+  "mcp_tool_list": "",
+  "mcp_tool_name": "",
   "md5": "",
   "memberOf": "",
   "message_id": "",
-  "message_size": "",
-  "metadata": "",
+  "message_size": 9999999999,
+  "metadata": {},
   "mime_type": "",
   "ml_detection": "",
-  "modified": "",
-  "modified_date": "",
+  "modified": 9999999999,
+  "modified_date": 9999999999,
   "netskope_activity": "",
   "netskope_pop": "",
   "network": "",
@@ -19567,11 +19585,11 @@ Alerts:
   "notify_template": "",
   "ns_activity": "",
   "nsdeviceuid": "",
-  "num_sessions": "",
-  "num_users": "",
-  "numbytes": "",
+  "num_sessions": 0,
+  "num_users": 9999999999,
+  "numbytes": 9999999999,
   "object": "",
-  "object_count": "",
+  "object_count": 0,
   "object_id": "",
   "object_type": "",
   "org": "",
@@ -19583,18 +19601,19 @@ Alerts:
   "os_family": "",
   "os_user_name": "",
   "os_version": "",
-  "other_categories": "",
-  "outer_doc_type": "",
+  "other_categories": [],
+  "outer_doc_type": 0,
   "owner": "",
   "owner_pdl": "",
   "page": "",
   "page_site": "",
   "parent_id": "",
+  "parent_process_name": "",
   "password_type": "",
   "pid": "",
   "policy": "",
   "policy_action": "",
-  "policy_actions": "",
+  "policy_actions": [],
   "policy_id": "",
   "policy_name": "",
   "policy_name_enforced": "",
@@ -19602,8 +19621,8 @@ Alerts:
   "process_cert_subject": "",
   "process_name": "",
   "process_path": "",
-  "profile_emails": "",
-  "profile_hits": "",
+  "profile_emails": [],
+  "profile_hits": [],
   "profile_id": "",
   "protocol": "",
   "protocol_port": "",
@@ -19632,18 +19651,18 @@ Alerts:
   "related_malware": "",
   "remediation_profile": "",
   "req": "",
-  "req_cnt": "",
+  "req_cnt": 9999999999,
   "request_id": "",
   "request_type": "",
   "resource_category": "",
   "resource_group": "",
   "resp": "",
-  "resp_cnt": "",
+  "resp_cnt": 9999999999,
   "retro_scan_name": "",
   "risk_level": "",
-  "risk_level_id": "",
-  "risk_score": "",
-  "sa_profile_id": "",
+  "risk_level_id": 0,
+  "risk_score": 0,
+  "sa_profile_id": 9999999999,
   "sa_profile_name": "",
   "sa_rule_compliance": "",
   "sa_rule_id": "",
@@ -19652,23 +19671,23 @@ Alerts:
   "sAMAccountName": "",
   "sAMAccountType": "",
   "sanctioned_instance": "",
-  "scan_time": "",
+  "scan_time": 9999999999,
   "scan_type": "",
   "scanner_result": "",
-  "scopes": "",
+  "scopes": [],
   "score": "",
   "sender": "",
   "serial": "",
-  "server_bytes": "",
-  "server_packets": "",
+  "server_bytes": 9999999999,
+  "server_packets": 9999999999,
   "serverity": "",
-  "session_duration": "",
-  "session_number_unique": "",
+  "session_duration": 9999999999,
+  "session_number_unique": 9999999999,
   "sessionid": "",
   "severity": "",
-  "severity_id": "",
+  "severity_id": 0,
   "severity_level": "",
-  "severity_level_id": "",
+  "severity_level_id": 0,
   "sfwder": "",
   "sha1": "",
   "sha256": "",
@@ -19682,54 +19701,54 @@ Alerts:
   "site": "",
   "smtp_client_domain": "",
   "smtp_status": "",
-  "smtp_to": "",
-  "spet": "",
-  "spst": "",
+  "smtp_to": [],
+  "spet": 9999999999,
+  "spst": 9999999999,
   "src_country": "",
-  "src_geoip_src": "",
-  "src_latitude": "",
+  "src_geoip_src": 0,
+  "src_latitude": 0.5,
   "src_location": "",
-  "src_longitude": "",
+  "src_longitude": 0.5,
   "src_network": "",
   "src_region": "",
   "src_time": "",
   "src_timezone": "",
   "src_zipcode": "",
   "srcip": "",
-  "srcport": "",
+  "srcport": 0,
   "start_time": "",
   "sub_type": "",
   "subject": "",
   "subtype_field": "",
   "suppression_count": "",
-  "suppression_end_time": "",
+  "suppression_end_time": 9999999999,
   "suppression_key": "",
-  "suppression_start_time": "",
+  "suppression_start_time": 9999999999,
   "surhn": "",
   "tags": "",
   "telemetry_app": "",
   "thr": "",
   "threat_match_field": "",
   "threat_match_value": "",
-  "threat_source_id": "",
+  "threat_source_id": 9999999999,
   "threat_type": "",
-  "threshold": "",
-  "threshold_time": "",
-  "timestamp": "",
+  "threshold": 0,
+  "threshold_time": 9999999999,
+  "timestamp": 9999999999,
   "TitleField": "",
   "title_field": "",
   "to_object": "",
   "to_storage": "",
   "to_user": "",
   "to_user_category": "",
-  "total_collaborator_count": "",
-  "total_packets": "",
+  "total_collaborator_count": 0,
+  "total_packets": 9999999999,
   "traffic_type": "",
   "transaction_id": "",
   "true_filetype": "",
   "true_obj_category": "",
   "true_obj_type": "",
-  "true_type_id": "",
+  "true_type_id": 9999999999,
   "trust_computer_checked": "",
   "tss_fail_reason": "",
   "tss_license": "",
@@ -19738,7 +19757,7 @@ Alerts:
   "tss_scan_failed": "",
   "tunnel_id": "",
   "tunnel_type": "",
-  "tunnel_up_time": "",
+  "tunnel_up_time": 9999999999,
   "tur": "",
   "two_factor_auth": "",
   "type_field": "",
@@ -19753,12 +19772,12 @@ Alerts:
   "usb_device_name": "",
   "usb_device_sn": "",
   "usb_device_type": "",
-  "usb_is_encrypted": "",
+  "usb_is_encrypted": false,
   "usb_product_id": "",
   "usb_vendor_id": "",
   "user": "",
   "user_category": "",
-  "user_confidence_index": "",
+  "user_confidence_index": 0,
   "user_confidence_level": "",
   "user_generated": "",
   "user_id": "",
@@ -19790,7 +19809,7 @@ Alerts:
   "watchlist_name": "",
   "web_universal_connector": "",
   "web_url": "",
-  "windowId": "",
+  "windowId": 9999999999,
   "workspace": "",
   "workspace_id": "",
   "zip_password": ""
@@ -19809,7 +19828,7 @@ Events:
   "activity_type": "",
   "alert": "",
   "alert_detection_stage": "",
-  "alert_generated": "",
+  "alert_generated": false,
   "alert_name": "",
   "alert_type": "",
   "app": "",
@@ -19820,6 +19839,8 @@ Events:
   "appact": "",
   "appcategory": "",
   "appsuite": "",
+  "created": 9999999999,
+  "endpoint_policy_match": [],
   "event_as": "",
   "asn": "",
   "assignee": "",
@@ -19835,29 +19856,29 @@ Events:
   "bypass_traffic": "",
   "category": "",
   "cc": "",
-  "cci": "",
+  "cci": 0,
   "ccl": "",
   "channel": "",
   "channel_id": "",
   "city": "",
   "classification": "",
-  "client_bytes": "",
-  "client_install_time": "",
-  "client_packets": "",
+  "client_bytes": 9999999999,
+  "client_install_time": 9999999999,
+  "client_packets": 9999999999,
   "client_version": "",
   "cloud_provider": "",
   "computer_name": "",
-  "conn_duration": "",
-  "conn_endtime": "",
-  "conn_starttime": "",
+  "conn_duration": 0,
+  "conn_endtime": 9999999999,
+  "conn_starttime": 9999999999,
   "connection_id": "",
   "connection_type": "",
   "CononicalName": "",
   "continent": "",
-  "count": "",
-  "count_metric_value": "",
+  "count": 0,
+  "count_metric_value": 9999999999,
   "country": "",
-  "custom_attr": "",
+  "custom_attr": {},
   "custom_connector": "",
   "data_center": "",
   "data_type": "",
@@ -19867,7 +19888,7 @@ Events:
   "destination_file_path": "",
   "destination_instance_id": "",
   "destination_site": "",
-  "details": "",
+  "details": [],
   "device": "",
   "device_classification": "",
   "device_hash": "",
@@ -19881,51 +19902,51 @@ Events:
   "dlp_incident_id": "",
   "dlp_is_unique_count": "",
   "dlp_mail_parent_id": "",
-  "dlp_match_info": "",
+  "dlp_match_info": [],
   "dlp_parent_id": "",
   "dlp_profile": "",
   "dlp_profile_name": "",
   "dlp_rule": "",
-  "dlp_rule_count": "",
+  "dlp_rule_count": 0,
   "dlp_rule_severity": "",
   "dlp_scan_failed": "",
-  "dlp_unique_count": "",
+  "dlp_unique_count": 0,
   "dns_profile": "",
   "dom": "",
   "domain": "",
   "domain_ip": "",
   "driver": "",
   "dst_country": "",
-  "dst_geoip_src": "",
-  "dst_latitude": "",
+  "dst_geoip_src": 0,
+  "dst_latitude": 0.5,
   "dst_location": "",
-  "dst_longitude": "",
+  "dst_longitude": 0.5,
   "dst_region": "",
   "dst_timezone": "",
   "dst_zipcode": "",
   "dsthost": "",
   "dstip": "",
-  "dstport": "",
+  "dstport": 0,
   "dynamic_classification": "",
   "eeml": "",
   "email_from_user": "",
-  "email_modified": "",
+  "email_modified": 9999999999,
   "email_user": "",
   "encryption_status": "",
   "end_time": "",
-  "endpoint_policy_match_desired_action": "",
-  "enriched": "",
-  "event_recovered": "",
+  "endpoint_policy_match_desired_action": [],
+  "enriched": false,
+  "event_recovered": false,
   "executable_hash": "",
-  "executable_signed": "",
+  "executable_signed": false,
   "exposure": "",
-  "ext_labels": "",
+  "ext_labels": [],
   "file_lang": "",
   "file_md5": "",
   "file_origin": "",
   "file_owner": "",
   "file_path": "",
-  "file_size": "",
+  "file_size": 9999999999,
   "file_type": "",
   "filepath": "",
   "fllg": "",
@@ -19937,27 +19958,27 @@ Events:
   "from_user_category": "",
   "fromlogs": "",
   "guid": "",
-  "heart_beat": "",
+  "heart_beat": false,
   "host_info_client_version": "",
   "host_info_device_make": "",
   "host_info_device_model": "",
   "host_info_hostname": "",
-  "host_info_last_update_timestamp": "",
+  "host_info_last_update_timestamp": 9999999999,
   "host_info_mac_addresses": "",
   "host_info_managementID": "",
   "host_info_nsdeviceuid": "",
   "host_info_old_nsdeviceuid": "",
-  "host_info_os": "",
+  "host_info_os": 0,
   "host_info_os_version": "",
   "host_info_serial_number": "",
   "host_info_steering_config": "",
   "hostname": "",
-  "http_transaction_count": "",
+  "http_transaction_count": 0,
   "incident_id": "",
-  "inline_dlp_match_info": "",
+  "inline_dlp_match_info": [],
   "instance": "",
   "instance_id": "",
-  "internal_collaborator_count": "",
+  "internal_collaborator_count": 0,
   "ip_protocol": "",
   "isp": "",
   "ja3": "",
@@ -19967,17 +19988,17 @@ Events:
   "justification_type": "",
   "last_connected_from_private_ip": "",
   "last_connected_from_public_ip": "",
-  "last_event_timestamp": "",
-  "last_seen_device_event_actor": "",
-  "last_seen_device_event_event": "",
+  "last_event_timestamp": 9999999999,
+  "last_seen_device_event_actor": 0,
+  "last_seen_device_event_event": 0,
   "last_seen_device_event_event_details": "",
-  "last_seen_device_event_npa_status": "",
+  "last_seen_device_event_npa_status": 0,
   "last_seen_device_event_service_name": "",
-  "last_seen_device_event_status": "",
-  "last_seen_device_event_status_v2": "",
-  "last_seen_device_event_timestamp": "",
+  "last_seen_device_event_status": 0,
+  "last_seen_device_event_status_v2": 0,
+  "last_seen_device_event_timestamp": 9999999999,
   "latest_incident_id": "",
-  "latitude": "",
+  "latitude": 0.5,
   "legal_hold_profile_name": "",
   "lh_custodian_email": "",
   "lh_custodian_name": "",
@@ -19995,17 +20016,32 @@ Events:
   "log_file_name": "",
   "logintype": "",
   "loginurl": "",
-  "longitude": "",
+  "longitude": 0.5,
   "mal_sev": "",
   "managed_app": "",
   "managementID": "",
+  "mcp_activity": "",
+  "mcp_client_capabilities": "",
+  "mcp_client_name": "",
+  "mcp_client_protocol_version": "",
+  "mcp_method": "",
+  "mcp_prompt_list": "",
+  "mcp_prompt_name": "",
+  "mcp_protocol_version": "",
+  "mcp_resource_list": "",
+  "mcp_resource_url": "",
+  "mcp_server_capabilities": "",
+  "mcp_server_name": "",
+  "mcp_server_protocol_version": "",
+  "mcp_tool_list": "",
+  "mcp_tool_name": "",
   "md5": "",
   "metric_name": "",
   "metric_true_count": "",
   "metric_type": "",
   "metric_value": "",
   "mime_type": "",
-  "modified": "",
+  "modified": 9999999999,
   "netskope_activity": "",
   "netskope_pop": "",
   "network": "",
@@ -20013,9 +20049,9 @@ Events:
   "notify_template": "",
   "ns_activity": "",
   "nsdeviceuid": "",
-  "num_sessions": "",
-  "num_users": "",
-  "numbytes": "",
+  "num_sessions": 0,
+  "num_users": 9999999999,
+  "numbytes": 9999999999,
   "oauth": "",
   "object": "",
   "object_id": "",
@@ -20030,13 +20066,14 @@ Events:
   "os_family": "",
   "os_user_name": "",
   "os_version": "",
-  "other_categories": "",
+  "other_categories": [],
   "owner": "",
   "owner_pdl": "",
   "package_version": "",
   "page": "",
   "page_site": "",
   "parent_id": "",
+  "parent_process_name": "",
   "pid": "",
   "policy": "",
   "policy_action": "",
@@ -20060,7 +20097,7 @@ Events:
   "publisher_ip": "",
   "publisher_name": "",
   "publisher_pop": "",
-  "publisher_port": "",
+  "publisher_port": 0,
   "q_shared_with": "",
   "qdomain": "",
   "qtype": "",
@@ -20070,26 +20107,26 @@ Events:
   "referer": "",
   "region": "",
   "req": "",
-  "req_cnt": "",
+  "req_cnt": 9999999999,
   "request_id": "",
   "resp": "",
-  "resp_cnt": "",
-  "resp_content_len": "",
+  "resp_cnt": 9999999999,
+  "resp_content_len": 9999999999,
   "resp_content_type": "",
-  "response_time": "",
+  "response_time": 9999999999,
   "retro_scan_name": "",
-  "risk_score": "",
+  "risk_score": 0,
   "sa_rule_compliance": "",
   "sAMAccountName": "",
-  "sampled_text_size": "",
+  "sampled_text_size": 9999999999,
   "sanctioned_instance": "",
   "scan_type": "",
   "serial": "",
-  "server_bytes": "",
-  "server_packets": "",
+  "server_bytes": 9999999999,
+  "server_packets": 9999999999,
   "serverity": "",
-  "session_duration": "",
-  "session_number_unique": "",
+  "session_duration": 9999999999,
+  "session_number_unique": 9999999999,
   "sessionid": "",
   "severity": "",
   "severity_level": "",
@@ -20098,42 +20135,42 @@ Events:
   "site": "",
   "smtp_block_reason": "",
   "smtp_client_domain": "",
-  "smtp_to": "",
+  "smtp_to": [],
   "source_file_directory": "",
   "source_file_name": "",
   "source_file_path": "",
-  "spet": "",
-  "spst": "",
+  "spet": 9999999999,
+  "spst": 9999999999,
   "src_country": "",
-  "src_geoip_src": "",
-  "src_latitude": "",
+  "src_geoip_src": 0,
+  "src_latitude": 0.5,
   "src_location": "",
-  "src_longitude": "",
+  "src_longitude": 0.5,
   "src_network": "",
   "src_region": "",
   "src_time": "",
   "src_timezone": "",
   "src_zipcode": "",
   "srcip": "",
-  "srcport": "",
+  "srcport": 0,
   "ssl_decrypt_policy": "",
   "start_time": "",
   "status": "",
   "sub_type": "",
   "subtype_field": "",
-  "supporting_data": "",
-  "suppression_end_time": "",
+  "supporting_data": {},
+  "suppression_end_time": 9999999999,
   "suppression_key": "",
-  "suppression_start_time": "",
+  "suppression_start_time": 9999999999,
   "tags": "",
   "telemetry_app": "",
   "thr": "",
   "threat_type": "",
-  "timestamp": "",
+  "timestamp": 9999999999,
   "title_field": "",
   "to_user": "",
-  "total_collaborator_count": "",
-  "total_packets": "",
+  "total_collaborator_count": 0,
+  "total_packets": 9999999999,
   "traffic_type": "",
   "transaction_id": "",
   "true_obj_category": "",
@@ -20143,7 +20180,7 @@ Events:
   "tss_scan_failed": "",
   "tunnel_id": "",
   "tunnel_type": "",
-  "tunnel_up_time": "",
+  "tunnel_up_time": 9999999999,
   "tur": "",
   "type_field": "",
   "unc_path": "",
@@ -20153,11 +20190,11 @@ Events:
   "usb_device": "",
   "user": "",
   "user_category": "",
-  "user_confidence_index": "",
+  "user_confidence_index": 0,
   "user_confidence_level": "",
   "user_generated": "",
   "user_id": "",
-  "user_info_device_classification_status": "",
+  "user_info_device_classification_status": 0,
   "user_info_orgkey": "",
   "user_info_userkey": "",
   "user_info_username": "",
@@ -20180,51 +20217,51 @@ WebTx:
   "DataType": "",
   "SubType": "",
   "TimeGenerated": "2022-11-01 12:00:00.576165",
-  "bytes": "",
+  "bytes": 9999999999,
   "c_ip": "",
-  "cs_bytes": "",
+  "cs_bytes": 9999999999,
   "cs_content_type": "",
   "cs_dns": "",
   "cs_host": "",
   "cs_method": "",
   "cs_referer": "",
   "cs_uri": "",
-  "cs_uri_port": "",
+  "cs_uri_port": 0,
   "cs_uri_query": "",
   "cs_uri_scheme": "",
   "cs_user_agent": "",
   "cs_username": "",
   "date_field": "",
-  "rs_bytes": "",
-  "rs_status": "",
+  "rs_bytes": 9999999999,
+  "rs_status": 9999999999,
   "s_ip": "",
-  "sc_bytes": "",
+  "sc_bytes": 9999999999,
   "sc_content_type": "",
-  "sc_status": "",
-  "sr_bytes": "",
+  "sc_status": 0,
+  "sr_bytes": 9999999999,
   "time_field": "",
-  "time_taken": "",
+  "time_taken": 9999999999,
   "x_action": "",
   "x_action_reason": "",
   "x_c_authn_source": "",
   "x_c_authn_surrogate": "",
   "x_c_authn_surrogate_status": "",
   "x_c_authn_user": "",
-  "x_c_authz_groups": "",
+  "x_c_authz_groups": [],
   "x_c_authz_ou": "",
   "x_c_authz_source": "",
   "x_c_browser": "",
-  "x_c_browser_version": "",
+  "x_c_browser_version": 0,
   "x_c_country": "",
   "x_c_device": "",
   "x_c_device_classification": "",
   "x_c_device_uid": "",
   "x_c_hostname": "",
-  "x_c_latitude": "",
+  "x_c_latitude": 0.5,
   "x_c_local_time": "",
-  "x_c_local_timestamp": "",
+  "x_c_local_timestamp": 9999999999,
   "x_c_location": "",
-  "x_c_longitude": "",
+  "x_c_longitude": 0.5,
   "x_c_nsclient_client_profile": "",
   "x_c_nsclient_steering_profile": "",
   "x_c_nsclient_version": "",
@@ -20233,51 +20270,51 @@ WebTx:
   "x_c_os_version": "",
   "x_c_region": "",
   "x_c_timezone": "",
-  "x_c_user_confidence_index": "",
-  "x_c_zipcode": "",
+  "x_c_user_confidence_index": 0,
+  "x_c_zipcode": 0,
   "x_category": "",
-  "x_category_id": "",
+  "x_category_id": 0,
   "x_client_ssl_err": "",
   "x_cs_access_method": "",
-  "x_cs_access_proxy": "",
+  "x_cs_access_proxy": [],
   "x_cs_app": "",
   "x_cs_app_activity": "",
   "x_cs_app_category": "",
-  "x_cs_app_cci": "",
+  "x_cs_app_cci": 0,
   "x_cs_app_ccl": "",
   "x_cs_app_from_user": "",
   "x_cs_app_instance_id": "",
   "x_cs_app_instance_name": "",
   "x_cs_app_instance_tag": "",
-  "x_cs_app_instance_tags": "",
+  "x_cs_app_instance_tags": [],
   "x_cs_app_object_id": "",
   "x_cs_app_object_name": "",
   "x_cs_app_object_type": "",
   "x_cs_app_suite": "",
-  "x_cs_app_tags": "",
+  "x_cs_app_tags": [],
   "x_cs_app_to_user": "",
   "x_cs_connect_host": "",
-  "x_cs_connect_port": "",
+  "x_cs_connect_port": 0,
   "x_cs_connect_user_agent": "",
   "x_cs_connect_xau": "",
   "x_cs_domain_fronted_sni": "",
   "x_cs_dst_ip": "",
-  "x_cs_dst_port": "",
+  "x_cs_dst_port": 0,
   "x_cs_http_version": "",
   "x_cs_ip_connect_xff": "",
   "x_cs_ip_xff": "",
   "x_cs_nsclient_tunnel_type": "",
-  "x_cs_page_id": "",
+  "x_cs_page_id": 9999999999,
   "x_cs_parent_process": "",
-  "x_cs_pid": "",
-  "x_cs_ppid": "",
+  "x_cs_pid": 9999999999,
+  "x_cs_ppid": 9999999999,
   "x_cs_process": "",
-  "x_cs_session_id": "",
+  "x_cs_session_id": 9999999999,
   "x_cs_site": "",
   "x_cs_sni": "",
   "x_cs_src_ip": "",
   "x_cs_src_ip_egress": "",
-  "x_cs_src_port": "",
+  "x_cs_src_port": 0,
   "x_cs_ssl_cipher": "",
   "x_cs_ssl_engine_action": "",
   "x_cs_ssl_engine_action_reason": "",
@@ -20286,7 +20323,7 @@ WebTx:
   "x_cs_ssl_ja3": "",
   "x_cs_ssl_malformed_ssl": "",
   "x_cs_ssl_version": "",
-  "x_cs_timestamp": "",
+  "x_cs_timestamp": 9999999999,
   "x_cs_traffic_type": "",
   "x_cs_tunnel_id": "",
   "x_cs_uri_path": "",
@@ -20296,10 +20333,10 @@ WebTx:
   "x_eip_policy_footprint": "",
   "x_eip_policy_name": "",
   "x_error": "",
-  "x_other_category": "",
-  "x_other_category_id": "",
+  "x_other_category": [],
+  "x_other_category_id": 0,
   "x_policy_action": "",
-  "x_policy_categories": "",
+  "x_policy_categories": [],
   "x_policy_dst_host": "",
   "x_policy_dst_host_source": "",
   "x_policy_dst_ip": "",
@@ -20307,7 +20344,7 @@ WebTx:
   "x_policy_justification_type": "",
   "x_policy_name": "",
   "x_policy_src_ip": "",
-  "x_r_cert_end": "",
+  "x_r_cert_end": 9999999999,
   "x_r_cert_enddate": "",
   "x_r_cert_expired": "",
   "x_r_cert_incomplete_chain": "",
@@ -20316,41 +20353,41 @@ WebTx:
   "x_r_cert_revocation_check": "",
   "x_r_cert_revoked": "",
   "x_r_cert_self_signed": "",
-  "x_r_cert_start": "",
+  "x_r_cert_start": 9999999999,
   "x_r_cert_startdate": "",
   "x_r_cert_subject_cn": "",
   "x_r_cert_untrusted_root": "",
   "x_r_cert_valid": "",
   "x_r_country": "",
-  "x_r_latitude": "",
+  "x_r_latitude": 0.5,
   "x_r_location": "",
-  "x_r_longitude": "",
+  "x_r_longitude": 0.5,
   "x_r_region": "",
   "x_r_zipcode": "",
-  "x_request_id": "",
+  "x_request_id": 9999999999,
   "x_rs_file_category": "",
   "x_rs_file_language": "",
   "x_rs_file_md5": "",
   "x_rs_file_sha256": "",
-  "x_rs_file_size": "",
+  "x_rs_file_size": 9999999999,
   "x_rs_file_type": "",
   "x_s_country": "",
   "x_s_custom_signing_ca_error": "",
   "x_s_dp_name": "",
-  "x_s_latitude": "",
+  "x_s_latitude": 0.5,
   "x_s_location": "",
-  "x_s_longitude": "",
+  "x_s_longitude": 0.5,
   "x_s_region": "",
-  "x_s_zipcode": "",
+  "x_s_zipcode": 0,
   "x_sc_notification_name": "",
   "x_server_ssl_err": "",
   "x_sr_dst_ip": "",
-  "x_sr_dst_port": "",
+  "x_sr_dst_port": 0,
   "x_sr_forward_dest": "",
   "x_sr_headers_name": "",
   "x_sr_headers_value": "",
   "x_sr_src_ip": "",
-  "x_sr_src_port": "",
+  "x_sr_src_port": 0,
   "x_sr_ssl_cipher": "",
   "x_sr_ssl_client_certificate_error": "",
   "x_sr_ssl_engine_action": "",
@@ -20370,12 +20407,12 @@ WebTx:
   "x_ssl_policy_name": "",
   "x_ssl_policy_src_ip": "",
   "x_support": "",
-  "x_tenant_id": "",
-  "x_tp_engine": "",
-  "x_tp_malware_name": "",
-  "x_tp_result": "",
-  "x_tp_severity": "",
-  "x_transaction_id": "",
+  "x_tenant_id": 0,
+  "x_tp_engine": [],
+  "x_tp_malware_name": [],
+  "x_tp_result": [],
+  "x_tp_severity": [],
+  "x_transaction_id": 9999999999,
   "x_type": ""
 }
 On the Azure home tab, go to
@@ -20670,8 +20707,9 @@ Microsoft Azure Log Analytics Plugin for Log Shipper
 ## Databricks Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/databricks-plugin-for-log-shipper
 **Last Modified:** 2026-10-08T21:51:55+00:00
-**Scraped:** 2026-12-03T06:51:54.261351+00:00
+**Scraped:** 2026-12-04T15:00:43.713603+00:00
 
+Databricks Plugin for Log Shipper - Netskope Technical Documentation
 Databricks Plugin for Log Shipper
 Release Notes
 1.0.0 (Minimum required CE version 6.0.0)
@@ -21339,13 +21377,12 @@ rolesanywhere.{region}.amazonaws.com
 The Cloud Exchange SSL Validation setting is applied only to Databricks API calls. IAM Roles Anywhere credential requests and AWS S3 (boto3) calls always use the library default SSL verification and are not affected by the Cloud Exchange SSL validation setting.
 In this Topic
 Databricks Plugin for Log Shipper
-Databricks Plugin for Log Shipper - Netskope Technical Documentation
 
 ---
 ## Configure Azure Log Analytics Workspace
 **URL:** https://docs.netskope.com/en/configure-azure-log-analytics-workspace
 **Last Modified:** 2026-07-13T05:09:33+00:00
-**Scraped:** 2026-12-03T06:52:10.211798+00:00
+**Scraped:** 2026-12-04T15:00:59.433643+00:00
 
 Configure Azure Log Analytics Workspace - Netskope Technical Documentation
 Configure Azure Log Analytics Workspace
@@ -21466,8 +21503,8 @@ Configure Azure Log Analytics Workspace
 ---
 ## New MCP Servers added to MCP Servers Catalog
 **URL:** https://docs.netskope.com/en/non-cataloged-mcp-servers
-**Last Modified:** 2026-11-18T05:06:36+00:00
-**Scraped:** 2026-12-03T06:52:32.877844+00:00
+**Last Modified:** 2026-12-03T05:01:43+00:00
+**Scraped:** 2026-12-04T15:01:22.286477+00:00
 
 New MCP Servers added to MCP Servers Catalog
 MCP servers listed on this page are supported for Real-time Protection (RTP) policy creation. You can select these servers directly from the
@@ -21482,7 +21519,7 @@ and
 Any MCP Server Traffic
 policies.
 For configuration steps, see
-Configuring Agentic Access Policies
+Real-time Protection Policies for MCP Security
 .
 Adobe AEM MCP
 Adobe Experience Manager MCP
@@ -21733,12 +21770,13 @@ Miro
 Heroku
 In this Topic
 New MCP Servers added to MCP Servers Catalog
+New MCP Servers added to MCP Servers Catalog - Netskope Technical Documentation
 
 ---
 ## Collect Logs from a Publisher
 **URL:** https://docs.netskope.com/en/collect-logs-from-a-publisher
 **Last Modified:** 2026-11-10T15:22:16+00:00
-**Scraped:** 2026-12-03T06:52:56.829399+00:00
+**Scraped:** 2026-12-04T15:01:45.731757+00:00
 
 Collect Logs from a Publisher - Netskope Technical Documentation
 Collect Logs from a Publisher
@@ -21975,9 +22013,10 @@ Collect Logs from a Publisher
 ---
 ## AI Asset billing methodology
 **URL:** https://docs.netskope.com/en/ai-asset-billing-methodology
-**Last Modified:** 2026-10-08T09:56:02+00:00
-**Scraped:** 2026-12-03T06:53:32.198435+00:00
+**Last Modified:** 2026-12-04T09:42:35+00:00
+**Scraped:** 2026-12-04T15:02:21.693953+00:00
 
+AI Asset billing methodology - Netskope Technical Documentation
 AI Asset billing methodology
 Overview
 This article explains how Netskope counts AI Assets for billing purposes under the AI Command Center (AICC) subscription.
@@ -22046,7 +22085,7 @@ A Filesystem MCP server installed on two endpoints counts as two AI assets, rega
 Scenario 2:
 Two MCP servers installed on the same endpoint count as two AI assets.
 Models
-Each installed instance of a model is counted as one AI asset, whether on the same endpoint or across endpoints. An instance is a distinct model variant (example,
+Each installed instance of a model is counted as one AI asset. An instance is a distinct model variant (example,
 llama3.2:3b
 and
 llama3.2:1b
@@ -22115,9 +22154,8 @@ AI Asset billing methodology
 ## Log Shipper Module
 **URL:** https://docs.netskope.com/en/log-shipper-module
 **Last Modified:** 2026-11-24T20:55:13+00:00
-**Scraped:** 2026-12-03T06:55:37.216910+00:00
+**Scraped:** 2026-12-04T15:04:28.831336+00:00
 
-Log Shipper Module - Netskope Technical Documentation
 Log Shipper Module
 Log Shipper is a logging service that pulls all or a subset of customer tenant events and alerts logs and sends them in a customized, customer-selected format to its SIEM and datalake(s) using either the mapping wizard or the raw editor. Use either tool to add or remove fields, change mappings, change field headers, transform field extended attributes, or insert static placeholders to meet your specific log requirements.
 To enable the
@@ -22196,12 +22234,13 @@ Log Shipper Syslog Mapping
 Log Shipper Custom Plugin Developers Guide
 In this Topic
 Log Shipper Module
+Log Shipper Module - Netskope Technical Documentation
 
 ---
 ## AWS CloudWatch Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-cloudwatch-plugin-for-log-shipper
 **Last Modified:** 2026-10-29T02:54:29+00:00
-**Scraped:** 2026-12-03T06:56:27.824255+00:00
+**Scraped:** 2026-12-04T15:05:18.272296+00:00
 
 AWS CloudWatch Plugin for Log Shipper - Netskope Technical Documentation
 AWS CloudWatch Plugin for Log Shipper
@@ -23102,7 +23141,7 @@ AWS CloudWatch Plugin for Log Shipper
 ## Snowflake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/snowflake-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T01:55:51+00:00
-**Scraped:** 2026-12-03T06:57:08.635249+00:00
+**Scraped:** 2026-12-04T15:05:58.115877+00:00
 
 Snowflake Plugin for Log Shipper - Netskope Technical Documentation
 Snowflake Plugin for Log Shipper
@@ -24673,7 +24712,7 @@ Snowflake Plugin for Log Shipper
 ## SentinelOne Singularity Data Lake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/sentinelone-singularity-data-lake-plugin-for-log-shipper
 **Last Modified:** 2026-11-24T01:36:43+00:00
-**Scraped:** 2026-12-03T06:57:17.838301+00:00
+**Scraped:** 2026-12-04T15:06:07.174096+00:00
 
 SentinelOne Singularity Data Lake Plugin for Log Shipper - Netskope Technical Documentation
 SentinelOne Singularity Data Lake Plugin for Log Shipper
@@ -25061,9 +25100,8 @@ SentinelOne Singularity Data Lake Plugin for Log Shipper
 ## Log Streaming
 **URL:** https://docs.netskope.com/en/log-streaming
 **Last Modified:** 2026-04-27T21:31:56+00:00
-**Scraped:** 2026-12-03T06:58:27.710518+00:00
+**Scraped:** 2026-12-04T15:07:18.815005+00:00
 
-Log Streaming - Netskope Technical Documentation
 Log Streaming
 Log Streaming requires additional licensing. Contact your Netskope account team to enable it in your account.
 Log Streaming Overview
