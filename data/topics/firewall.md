@@ -1,14 +1,13 @@
 # Netskope Docs — Firewall
-_Generated: 2026-12-05 16:15 UTC_
+_Generated: 2026-12-06 16:17 UTC_
 _Pages: 12_
 
 ---
 ## Check Firewall Policy
 **URL:** https://docs.netskope.com/en/check-firewall-policy
 **Last Modified:** 2026-08-05T23:04:24+00:00
-**Scraped:** 2026-12-05T15:09:16.294174+00:00
+**Scraped:** 2026-12-06T15:09:35.826321+00:00
 
-Check Firewall Policy - Netskope Technical Documentation
 Check Firewall Policy
 Soon you’ll be installing the Netskope Client (which is used to automatically forward traffic to the Netskope cloud) to user devices, and you must ensure that it is able to communicate to the Netskope Cloud.
 Ensure that the following are permitted through both any installed Endpoint firewall software (like Windows Firewall, Crowdstrike, etc.) and any on-premise network firewall (like Palo Alto, Fortinet, etc.):
@@ -37,9 +36,8 @@ Check Firewall Policy
 ## Cloud Firewall Advanced Analytics Events
 **URL:** https://docs.netskope.com/en/cloud-firewall-advanced-analytics-events
 **Last Modified:** 2026-10-01T09:06:56+00:00
-**Scraped:** 2026-12-05T15:12:34.982069+00:00
+**Scraped:** 2026-12-06T15:12:59.250016+00:00
 
-Cloud Firewall Advanced Analytics Events - Netskope Technical Documentation
 Cloud Firewall Advanced Analytics Events
 Cloud Firewall Events log all traffic that is steered to Netskope through Cloud Firewall.
 Note
@@ -85,9 +83,8 @@ Cloud Firewall Advanced Analytics Events
 ## Cloud Firewall Network Events and Alerts
 **URL:** https://docs.netskope.com/en/cloud-firewall-network-events-and-alerts
 **Last Modified:** 2026-10-01T09:06:41+00:00
-**Scraped:** 2026-12-05T15:12:39.161999+00:00
+**Scraped:** 2026-12-06T15:13:03.537926+00:00
 
-Cloud Firewall Network Events and Alerts - Netskope Technical Documentation
 Cloud Firewall Network Events and Alerts
 Network Events log all traffic that is steered to Netskope at the connection level.
 To view Network events, go to
@@ -162,9 +159,8 @@ Cloud Firewall Network Events and Alerts
 ## Configuring Cloud Firewall Steering Exceptions
 **URL:** https://docs.netskope.com/en/configuring-cloud-firewall-steering-exceptions
 **Last Modified:** 2026-10-01T09:06:17+00:00
-**Scraped:** 2026-12-05T15:13:13.872169+00:00
+**Scraped:** 2026-12-06T15:13:38.849890+00:00
 
-Configuring Cloud Firewall Steering Exceptions - Netskope Technical Documentation
 Configuring Cloud Firewall Steering Exceptions
 Navigate to
 Settings > Security Cloud Platform > Traffic Steering > Steering Configuration > Default tenant config > Exceptions
@@ -210,7 +206,7 @@ Configuring Cloud Firewall Steering Exceptions
 ## Creating a Firewall App Definition
 **URL:** https://docs.netskope.com/en/creating-a-firewall-app-definition
 **Last Modified:** 2026-10-01T09:05:53+00:00
-**Scraped:** 2026-12-05T15:14:02.252882+00:00
+**Scraped:** 2026-12-06T15:14:28.081445+00:00
 
 Creating a Firewall App Definition - Netskope Technical Documentation
 Creating a Firewall App Definition
@@ -286,7 +282,7 @@ Creating a Firewall App Definition
 ## Creating a Firewall App Definition
 **URL:** https://docs.netskope.com/en/creating-a-firewall-app-definition-449298
 **Last Modified:** 2025-09-16T06:08:33+00:00
-**Scraped:** 2026-12-05T15:21:20.421595+00:00
+**Scraped:** 2026-12-06T15:21:55.312779+00:00
 
 Creating a Firewall App Definition - Netskope Technical Documentation
 Creating a Firewall App Definition
@@ -345,7 +341,7 @@ Creating a Firewall App Definition
 ## Firewall Settings for DSPM-Hosted Instances
 **URL:** https://docs.netskope.com/en/firewall-settings-for-netskope-dspm-hosted-instances
 **Last Modified:** 2026-08-21T18:10:54+00:00
-**Scraped:** 2026-12-05T15:36:52.687043+00:00
+**Scraped:** 2026-12-06T15:37:47.996230+00:00
 
 Firewall Settings for DSPM-Hosted Instances - Netskope Technical Documentation
 Firewall Settings for DSPM-Hosted Instances
@@ -444,9 +440,8 @@ Firewall Settings for DSPM-Hosted Instances
 ## CCI Cloud Firewall Apps
 **URL:** https://docs.netskope.com/en/cci-cloud-firewall-apps
 **Last Modified:** 2026-10-27T06:59:43+00:00
-**Scraped:** 2026-12-05T15:37:44.538674+00:00
+**Scraped:** 2026-12-06T15:38:40.853262+00:00
 
-CCI Cloud Firewall Apps - Netskope Technical Documentation
 CCI Cloud Firewall Apps
 Admins can look up Cloud Firewall apps and identify if the app is a firewall only app (L3/L4) or Hybrid app (L3/L4 and L7). This page is dynamic and apps are continually added, removed, and updated.
 Users can filter by CCL, app type, or search by app name.
@@ -457,7 +452,7 @@ CCI Cloud Firewall Apps
 ## Mac Native Firewall
 **URL:** https://docs.netskope.com/en/mac-native-firewall
 **Last Modified:** 2026-09-01T17:04:09+00:00
-**Scraped:** 2026-12-05T15:49:52.741587+00:00
+**Scraped:** 2026-12-06T15:51:05.062534+00:00
 
 Mac Native Firewall - Netskope Technical Documentation
 Mac Native Firewall
@@ -507,9 +502,8 @@ Mac Native Firewall
 ## Netskope Client Support in Cloud Firewall
 **URL:** https://docs.netskope.com/en/netskope-client-support-in-cloud-firewall
 **Last Modified:** 2026-12-01T15:56:14+00:00
-**Scraped:** 2026-12-05T15:50:59.053290+00:00
+**Scraped:** 2026-12-06T15:52:12.742189+00:00
 
-Netskope Client Support in Cloud Firewall - Netskope Technical Documentation
 Netskope Client Support in Cloud Firewall
 Netskope client is an agent-based deployment method where a lightweight non-intrusive agent is installed on the endpoint. The Netskope client provides the most comprehensive coverage as they can be installed on managed devices to provide visibility and policy enforcement for devices that are both on-premises and remote (off network).
 The Netskope client steers the traffic from the users’ device to the Netskope cloud based on certain rules and policies. HTTP(S) and non-HTTP(S) traffic is sent to Netskope gateway and based on traffic type, HTTP(S) traffic is forwarded to Netskope Proxy and non-HTTP(S) traffic is forwarded to Netskope Cloud Firewall. Netskope cloud performs policy enforcement, and the activity is displayed on the Netskope console in the cloud.
@@ -707,7 +701,7 @@ Netskope Client Support in Cloud Firewall
 ## Windows Defender Firewall
 **URL:** https://docs.netskope.com/en/windows-defender-firewall
 **Last Modified:** 2026-12-01T18:00:32+00:00
-**Scraped:** 2026-12-05T15:53:58.144448+00:00
+**Scraped:** 2026-12-06T15:55:16.004142+00:00
 
 Windows Defender Firewall
 Windows Defender firewall is a stateful host firewall that monitors incoming and outgoing traffic in a device using rules and policies. This document contains the best practices required in Windows Defender Firewall and Netskope Client to ensure smooth interoperability.
@@ -807,7 +801,7 @@ Windows Defender Firewall
 ## Netskope Cloud Firewall
 **URL:** https://docs.netskope.com/en/netskope-cloud-firewall
 **Last Modified:** 2026-01-12T22:43:34+00:00
-**Scraped:** 2026-12-05T15:54:18.043609+00:00
+**Scraped:** 2026-12-06T15:55:37.533352+00:00
 
 Netskope Cloud Firewall
 Note
