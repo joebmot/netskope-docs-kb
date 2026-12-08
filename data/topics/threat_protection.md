@@ -1,12 +1,12 @@
 # Netskope Docs — Threat Protection
-_Generated: 2026-12-07 19:28 UTC_
+_Generated: 2026-12-08 18:46 UTC_
 _Pages: 90_
 
 ---
 ## Advanced Threat Protection
 **URL:** https://docs.netskope.com/en/advanced-threat-protection
 **Last Modified:** 2025-08-31T01:51:23+00:00
-**Scraped:** 2026-12-07T18:19:48.874473+00:00
+**Scraped:** 2026-12-08T17:35:31.761639+00:00
 
 Advanced Threat Protection - Netskope Technical Documentation
 Advanced Threat Protection
@@ -26,7 +26,7 @@ Advanced Threat Protection
 ## Identify Malware in data repositories and action per defined policy
 **URL:** https://docs.netskope.com/en/identify-malware-in-data-repositories-and-action-per-defined-policy
 **Last Modified:** 2025-09-01T12:59:19+00:00
-**Scraped:** 2026-12-07T18:21:08.127652+00:00
+**Scraped:** 2026-12-08T17:36:57.640391+00:00
 
 Identify Malware in data repositories and action per defined policy - Netskope Technical Documentation
 Identify Malware in data repositories and action per defined policy
@@ -52,8 +52,9 @@ Identify Malware in data repositories and action per defined policy
 ## Protect against unknown web threats
 **URL:** https://docs.netskope.com/en/protect-against-unknown-web-threats
 **Last Modified:** 2025-08-31T01:51:24+00:00
-**Scraped:** 2026-12-07T18:21:32.337691+00:00
+**Scraped:** 2026-12-08T17:37:22.764805+00:00
 
+Protect against unknown web threats - Netskope Technical Documentation
 Protect against unknown web threats
 Netskope Remote Browser Isolation (RBI) isolates uncategorized and risky websites as an option for Netskope Secure Web Gateway (SWG) solutions. Known safe sites are allowed, known bad sites are blocked, and
 risky websites are isolated for safe viewing
@@ -72,9 +73,8 @@ Protect against unknown web threats
 ## Protection against Insider threats
 **URL:** https://docs.netskope.com/en/protection-against-insider-threats
 **Last Modified:** 2025-08-31T01:51:25+00:00
-**Scraped:** 2026-12-07T18:21:35.502927+00:00
+**Scraped:** 2026-12-08T17:37:26.029621+00:00
 
-Protection against Insider threats - Netskope Technical Documentation
 Protection against Insider threats
 Insider threats refer to security risks caused by malicious users within a corporate network. In the case of a malicious insider, the user typically is acting with intent and likely knows that they are breaking policy and potentially the law.
 User and Entity Behavior Analytics (UEBA) products focus on monitoring both suspicious user behavior as well as other entities such as device, cloud application, data activity, and malicious threats across time and peer group.
@@ -98,9 +98,8 @@ Protection against Insider threats
 ## Threat Protection – Protect state for Managed App Activities
 **URL:** https://docs.netskope.com/en/threat-protection-protect-state-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:31+00:00
-**Scraped:** 2026-12-07T18:21:49.473325+00:00
+**Scraped:** 2026-12-08T17:37:40.388696+00:00
 
-Threat Protection – Protect state for Managed App Activities - Netskope Technical Documentation
 Threat Protection – Protect state for Managed App Activities
 Identify Malware in data repositories and action per defined policy
 In this Topic
@@ -110,7 +109,7 @@ Threat Protection – Protect state for Managed App Activities
 ## Threat scan on IaaS Storage
 **URL:** https://docs.netskope.com/en/threat-scan-on-iaas-storage
 **Last Modified:** 2025-08-31T01:51:11+00:00
-**Scraped:** 2026-12-07T18:21:50.537719+00:00
+**Scraped:** 2026-12-08T17:37:41.470384+00:00
 
 Threat scan on IaaS Storage - Netskope Technical Documentation
 Threat scan on IaaS Storage
@@ -131,7 +130,7 @@ Threat scan on IaaS Storage
 ## Threat Protection Features
 **URL:** https://docs.netskope.com/en/threat-protection-features
 **Last Modified:** 2025-08-31T01:51:01+00:00
-**Scraped:** 2026-12-07T18:21:51.588262+00:00
+**Scraped:** 2026-12-08T17:37:42.552368+00:00
 
 Threat Protection Features - Netskope Technical Documentation
 Threat Protection Features
@@ -152,7 +151,7 @@ Threat Protection Features
 ## Advanced Threat Protection
 **URL:** https://docs.netskope.com/en/advanced-threat-protection-86194
 **Last Modified:** 2025-09-03T18:23:15+00:00
-**Scraped:** 2026-12-07T18:22:43.360277+00:00
+**Scraped:** 2026-12-08T17:38:36.552322+00:00
 
 Advanced Threat Protection - Netskope Technical Documentation
 Advanced Threat Protection
@@ -270,9 +269,8 @@ Advanced Threat Protection
 ## Creating a Malware Detection Profile
 **URL:** https://docs.netskope.com/en/creating-a-malware-detection-profile
 **Last Modified:** 2025-09-03T18:23:18+00:00
-**Scraped:** 2026-12-07T18:25:14.878441+00:00
+**Scraped:** 2026-12-08T17:41:14.219713+00:00
 
-Creating a Malware Detection Profile - Netskope Technical Documentation
 Creating a Malware Detection Profile
 You can extend the default Netskope malware scan by creating custom malware detection profiles. In the malware detection profile, you can select the
 file profile
@@ -328,8 +326,9 @@ Creating a Malware Detection Profile
 ## Creating a Threat Protection Policy for API Data Protection
 **URL:** https://docs.netskope.com/en/creating-a-threat-protection-policy-for-api-data-protection
 **Last Modified:** 2025-09-03T18:23:17+00:00
-**Scraped:** 2026-12-07T18:25:15.937004+00:00
+**Scraped:** 2026-12-08T17:41:15.306430+00:00
 
+Creating a Threat Protection Policy for API Data Protection - Netskope Technical Documentation
 Creating a Threat Protection Policy for API Data Protection
 Netskope can scan files stored in your cloud storage applications for malware. To do this, you must configure the API Data Protection settings and enable malware scanning for your application instances.
 API Data Protection now supports scanning files up to 128 MB for DLP and threat protection. The default file size is 32 MB. Contact Netskope support or your sales representative to configure a larger file size for your tenant. A few points to consider before enabling this enhancement:
@@ -450,7 +449,7 @@ Creating a Threat Protection Policy for API Data Protection
 ## Creating a Threat Protection Policy for Patient Zero
 **URL:** https://docs.netskope.com/en/creating-a-threat-protection-policy-for-patient-zero
 **Last Modified:** 2026-09-29T17:16:39+00:00
-**Scraped:** 2026-12-07T18:25:18.044171+00:00
+**Scraped:** 2026-12-08T17:41:17.481739+00:00
 
 Creating a Threat Protection Policy for Patient Zero - Netskope Technical Documentation
 Creating a Threat Protection Policy for Patient Zero
@@ -576,7 +575,7 @@ Creating a Threat Protection Policy for Patient Zero
 ## Improved Reporting on Malware Files in API Data Protection
 **URL:** https://docs.netskope.com/en/improved-reporting-on-malware-files-in-api-data-protection
 **Last Modified:** 2025-09-04T01:12:02+00:00
-**Scraped:** 2026-12-07T18:27:22.443701+00:00
+**Scraped:** 2026-12-08T17:43:26.234215+00:00
 
 Improved Reporting on Malware Files in API Data Protection - Netskope Technical Documentation
 Improved Reporting on Malware Files in API Data Protection
@@ -643,9 +642,8 @@ Improved Reporting on Malware Files in API Data Protection
 ## Malware and Malicious Sites Pages
 **URL:** https://docs.netskope.com/en/malware-and-malicious-sites-pages
 **Last Modified:** 2025-09-03T18:23:21+00:00
-**Scraped:** 2026-12-07T18:27:45.691978+00:00
+**Scraped:** 2026-12-08T17:43:50.558559+00:00
 
-Malware and Malicious Sites Pages - Netskope Technical Documentation
 Malware and Malicious Sites Pages
 The malware and malicious sites pages help you manage threats to your network.
 Malware
@@ -658,7 +656,7 @@ Malware and Malicious Sites Pages
 ## API Source Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/api-source-plugin-for-threat-exchange
 **Last Modified:** 2025-08-31T01:53:26+00:00
-**Scraped:** 2026-12-07T18:33:25.303136+00:00
+**Scraped:** 2026-12-08T17:49:39.094633+00:00
 
 API Source Plugin for Threat Exchange - Netskope Technical Documentation
 API Source Plugin for Threat Exchange
@@ -838,7 +836,7 @@ API Source Plugin for Threat Exchange
 ## AWS GuardDuty Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/aws-guardduty-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:39:24+00:00
-**Scraped:** 2026-12-07T18:33:26.396155+00:00
+**Scraped:** 2026-12-08T17:49:40.243440+00:00
 
 AWS GuardDuty Plugin for Threat Exchange - Netskope Technical Documentation
 AWS GuardDuty Plugin for Threat Exchange
@@ -1487,7 +1485,7 @@ AWS GuardDuty Plugin for Threat Exchange
 ## Carbon Black Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/carbon-black-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:39:33+00:00
-**Scraped:** 2026-12-07T18:33:35.093356+00:00
+**Scraped:** 2026-12-08T17:49:49.427215+00:00
 
 Carbon Black Plugin for Threat Exchange - Netskope Technical Documentation
 Carbon Black Plugin for Threat Exchange
@@ -2187,8 +2185,9 @@ Carbon Black Plugin for Threat Exchange
 ## Configure 3rd-party Threat Exchange Plugins
 **URL:** https://docs.netskope.com/en/configure-3rd-party-threat-exchange-plugins
 **Last Modified:** 2025-10-31T23:24:01+00:00
-**Scraped:** 2026-12-07T18:33:44.688033+00:00
+**Scraped:** 2026-12-08T17:49:59.361342+00:00
 
+Configure 3rd-party Threat Exchange Plugins - Netskope Technical Documentation
 Configure 3rd-party Threat Exchange Plugins
 Only admins and write-access users can configure 3rd-party Threat Exchange plugins. Threat Exchange comes with a library of supported plugins. Plugins can be easily configured to collect and share indicators related to file hashes of malicious software (malware) used in a Netskope DLP policy by following the plugin guide. Refer to the
 Threat Exchange Custom Plugin Developers Guide
@@ -2254,9 +2253,8 @@ Configure 3rd-party Threat Exchange Plugins
 ## Configure Threat Exchange Sharing with your Netskope Tenant
 **URL:** https://docs.netskope.com/en/configure-threat-exchange-sharing-with-your-netskope-tenant
 **Last Modified:** 2025-11-01T00:39:40+00:00
-**Scraped:** 2026-12-07T18:34:12.484654+00:00
+**Scraped:** 2026-12-08T17:50:27.922762+00:00
 
-Configure Threat Exchange Sharing with your Netskope Tenant - Netskope Technical Documentation
 Configure Threat Exchange Sharing with your Netskope Tenant
 You need to get the sharing information from Threat Exchange to use later when setting up a profile in the Netskope tenant. This informationis in the Threat Exchange module when you created a file hash share with a Netskope tenant as the Destination Configuration. You must have a Threat Exchange plugin and a sharing rule in order to push file hash information (or URL/IP addresses) to your Netskope tenant.
 If you haven’t already done so, create Threat Exchange sharing to use in your Netskope tenant. The Sharing configuration settings needed are:
@@ -2276,7 +2274,7 @@ Configure Threat Exchange Sharing with your Netskope Tenant
 ## Configure your Netskope Tenant for Threat Exchange File Hash Sharing
 **URL:** https://docs.netskope.com/en/configure-your-netskope-tenant-for-cloud-threat-exchange-file-hash-sharing
 **Last Modified:** 2025-11-01T00:37:21+00:00
-**Scraped:** 2026-12-07T18:34:16.722883+00:00
+**Scraped:** 2026-12-08T17:50:32.284650+00:00
 
 Configure your Netskope Tenant for Threat Exchange File Hash Sharing - Netskope Technical Documentation
 Configure your Netskope Tenant for Threat Exchange File Hash Sharing
@@ -2293,7 +2291,7 @@ Configure your Netskope Tenant for Threat Exchange File Hash Sharing
 ## Create a Malware Detection Profile in Your Netskope Tenant to use Threat Exchange File Hashes
 **URL:** https://docs.netskope.com/en/create-a-malware-detection-profile-in-your-netskope-tenant-to-use-threat-exchange-file-hash-es
 **Last Modified:** 2026-03-21T02:25:14+00:00
-**Scraped:** 2026-12-07T18:34:19.895849+00:00
+**Scraped:** 2026-12-08T17:50:35.627252+00:00
 
 Create a Malware Detection Profile in Your Netskope Tenant to use Threat Exchange File Hashes - Netskope Technical Documentation
 Create a Malware Detection Profile in Your Netskope Tenant to use Threat Exchange File Hashes
@@ -2318,7 +2316,7 @@ Create a Malware Detection Profile in Your Netskope Tenant to use Threat Exchang
 ## Digital Shadow Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/digital-shadow-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:40:58+00:00
-**Scraped:** 2026-12-07T18:34:31.565922+00:00
+**Scraped:** 2026-12-08T17:50:47.987782+00:00
 
 Digital Shadow Plugin for Threat Exchange - Netskope Technical Documentation
 Digital Shadow Plugin for Threat Exchange
@@ -2542,7 +2540,7 @@ Digital Shadow Plugin for Threat Exchange
 ## GitHub Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/github-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:41:57+00:00
-**Scraped:** 2026-12-07T18:34:40.044226+00:00
+**Scraped:** 2026-12-08T17:50:56.735068+00:00
 
 GitHub Plugin for Threat Exchange - Netskope Technical Documentation
 GitHub Plugin for Threat Exchange
@@ -2680,7 +2678,7 @@ GitHub Plugin for Threat Exchange
 ## Manage Threat Exchange Business Rules and IoC Sharing
 **URL:** https://docs.netskope.com/en/manage-threat-exchange-business-rules-and-ioc-sharing
 **Last Modified:** 2026-03-21T02:21:37+00:00
-**Scraped:** 2026-12-07T18:35:06.767595+00:00
+**Scraped:** 2026-12-08T17:51:24.361981+00:00
 
 Manage Threat Exchange Business Rules and IoC Sharing - Netskope Technical Documentation
 Manage Threat Exchange Business Rules and IoC Sharing
@@ -2699,7 +2697,7 @@ Manage Threat Exchange Business Rules and IoC Sharing
 ## Mandiant Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/mandiant-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:45:30+00:00
-**Scraped:** 2026-12-07T18:35:08.944936+00:00
+**Scraped:** 2026-12-08T17:51:26.609473+00:00
 
 Mandiant Plugin for Threat Exchange - Netskope Technical Documentation
 Mandiant Plugin for Threat Exchange
@@ -3157,7 +3155,7 @@ Mandiant Plugin for Threat Exchange
 ## Map a Threat Exchange Business Rule to a Target
 **URL:** https://docs.netskope.com/en/map-a-threat-exchange-business-rule-to-a-target
 **Last Modified:** 2025-10-31T23:46:43+00:00
-**Scraped:** 2026-12-07T18:35:10.008998+00:00
+**Scraped:** 2026-12-08T17:51:27.705265+00:00
 
 Map a Threat Exchange Business Rule to a Target - Netskope Technical Documentation
 Map a Threat Exchange Business Rule to a Target
@@ -3186,7 +3184,7 @@ Map a Threat Exchange Business Rule to a Target
 ## Microsoft Defender for Endpoint Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/microsoft-defender-for-endpoint-plugin-for-threat-exchange
 **Last Modified:** 2026-06-11T02:10:36+00:00
-**Scraped:** 2026-12-07T18:35:15.379418+00:00
+**Scraped:** 2026-12-08T17:51:33.279707+00:00
 
 Microsoft Defender for Endpoint Plugin for Threat Exchange - Netskope Technical Documentation
 Microsoft Defender for Endpoint Plugin for Threat Exchange
@@ -3882,9 +3880,8 @@ Microsoft Defender for Endpoint Plugin for Threat Exchange
 ## Microsoft Defender for Cloud Apps Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/microsoft-defender-for-cloud-apps-plugin-for-threat-exchange
 **Last Modified:** 2026-07-18T00:43:44+00:00
-**Scraped:** 2026-12-07T18:35:16.477122+00:00
+**Scraped:** 2026-12-08T17:51:34.472123+00:00
 
-Microsoft Defender for Cloud Apps Plugin for Threat Exchange - Netskope Technical Documentation
 Microsoft Defender for Cloud Apps Plugin for Threat Exchange
 Release Notes
 1.1.0
@@ -4198,8 +4195,9 @@ Microsoft Defender for Cloud Apps Plugin for Threat Exchange
 ## Microsoft Office 365 Endpoints Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/microsoft-office-365-endpoints-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:46:26+00:00
-**Scraped:** 2026-12-07T18:35:18.634437+00:00
+**Scraped:** 2026-12-08T17:51:36.781389+00:00
 
+Microsoft Office 365 Endpoints Plugin for Threat Exchange - Netskope Technical Documentation
 Microsoft Office 365 Endpoints Plugin for Threat Exchange
 This document provides instructions to configure the Microsoft Office 365 Endpoints integration with the Threat Exchange module of the Netskope Cloud Exchange platform. Use this plugin to fetch URLs from Microsoft Office 365 Endpoints. This plugin does not support sharing of indicators to Microsoft Office 365 Endpoints.
 Microsoft provides dynamic information regarding Office 365, specifically what URLs and IPs each O365 service is under.
@@ -4270,7 +4268,7 @@ Microsoft Office 365 Endpoints Plugin for Threat Exchange
 ## Mimecast Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/mimecast-plugin-for-threat-exchange
 **Last Modified:** 2026-03-25T00:02:28+00:00
-**Scraped:** 2026-12-07T18:35:20.816591+00:00
+**Scraped:** 2026-12-08T17:51:39.004736+00:00
 
 Mimecast Plugin for Threat Exchange - Netskope Technical Documentation
 Mimecast Plugin for Threat Exchange
@@ -5154,9 +5152,8 @@ Mimecast Plugin for Threat Exchange
 ## MISP Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/misp-plugin-for-threat-exchange
 **Last Modified:** 2026-11-03T01:40:09+00:00
-**Scraped:** 2026-12-07T18:35:23.032252+00:00
+**Scraped:** 2026-12-08T17:51:41.364942+00:00
 
-MISP Plugin for Threat Exchange - Netskope Technical Documentation
 MISP Plugin for Threat Exchange
 Release Notes
 1.5.2 (Required minimum CE version for this is 7.0.0)
@@ -6379,7 +6376,7 @@ MISP Plugin for Threat Exchange
 ## Palo Alto Networks Panorama Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/palo-alto-networks-panorama-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:47:42+00:00
-**Scraped:** 2026-12-07T18:35:46.368279+00:00
+**Scraped:** 2026-12-08T17:52:05.726209+00:00
 
 Palo Alto Networks Panorama Plugin for Threat Exchange
 This document explains how to configure the Palo Alto Networks Panorama v1.0.0 plugin with the Threat Exchange module of the Netskope Cloud Exchange platform. The Palo Alto Networks Panorama plugin fetches information about domains, IP addresses, file hashes (SHA256) from Wildfire logs, and URLs from URL Filtering logs.
@@ -6649,7 +6646,7 @@ Palo Alto Networks Panorama Plugin for Threat Exchange
 ## Proofpoint Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/proofpoint-plugin-for-threat-exchange
 **Last Modified:** 2026-06-11T00:57:36+00:00
-**Scraped:** 2026-12-07T18:35:51.752022+00:00
+**Scraped:** 2026-12-08T17:52:11.325317+00:00
 
 Proofpoint Plugin for Threat Exchange - Netskope Technical Documentation
 Proofpoint Plugin for Threat Exchange
@@ -6955,7 +6952,7 @@ Proofpoint Plugin for Threat Exchange
 ## SentinelOne Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/sentinelone-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:49:26+00:00
-**Scraped:** 2026-12-07T18:36:11.307538+00:00
+**Scraped:** 2026-12-08T17:52:31.403008+00:00
 
 SentinelOne Plugin for Threat Exchange
 This document explains how to configure the SentinelOne v1.4.0 plugin with the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches IoCs of type SHA256 and MD5 file hash from the
@@ -7771,7 +7768,7 @@ SentinelOne Plugin for Threat Exchange
 ## ServiceNow Threat Intelligence Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/servicenow-plugin-for-threat-exchange
 **Last Modified:** 2026-08-27T00:27:44+00:00
-**Scraped:** 2026-12-07T18:36:14.542739+00:00
+**Scraped:** 2026-12-08T17:52:34.796320+00:00
 
 ServiceNow Threat Intelligence Plugin for Threat Exchange - Netskope Technical Documentation
 ServiceNow Threat Intelligence Plugin for Threat Exchange
@@ -8175,7 +8172,7 @@ ServiceNow Threat Intelligence Plugin for Threat Exchange
 ## Skyhigh Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/skyhigh-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:49:58+00:00
-**Scraped:** 2026-12-07T18:36:15.624773+00:00
+**Scraped:** 2026-12-08T17:52:35.885768+00:00
 
 Skyhigh Plugin for Threat Exchange - Netskope Technical Documentation
 Skyhigh Plugin for Threat Exchange
@@ -8241,9 +8238,8 @@ Skyhigh Plugin for Threat Exchange
 ## Sophos Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/sophos-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:50:33+00:00
-**Scraped:** 2026-12-07T18:36:19.961329+00:00
+**Scraped:** 2026-12-08T17:52:40.512050+00:00
 
-Sophos Plugin for Threat Exchange - Netskope Technical Documentation
 Sophos Plugin for Threat Exchange
 This document explains how to configure the Sophos integration with the Cloud Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches the SHA256 type of threat indicator from Threat Graphs under Threat Analysis Center in the Sophos platform. This plugin does not support sharing of indicators to the Sophos platform.
 Prerequisites
@@ -8325,7 +8321,7 @@ Sophos Plugin for Threat Exchange
 ## STIX/TAXII Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/stix-taxii-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:50:09+00:00
-**Scraped:** 2026-12-07T18:36:21.059792+00:00
+**Scraped:** 2026-12-08T17:52:41.642365+00:00
 
 STIX/TAXII Plugin for Threat Exchange - Netskope Technical Documentation
 STIX/TAXII Plugin for Threat Exchange
@@ -8670,7 +8666,7 @@ STIX/TAXII Plugin for Threat Exchange
 ## ThreatConnect Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/threatconnect-plugin-for-threat-exchange
 **Last Modified:** 2026-05-28T00:23:08+00:00
-**Scraped:** 2026-12-07T18:36:29.695412+00:00
+**Scraped:** 2026-12-08T17:52:50.476332+00:00
 
 ThreatConnect Plugin for Threat Exchange - Netskope Technical Documentation
 ThreatConnect Plugin for Threat Exchange
@@ -9641,7 +9637,7 @@ ThreatConnect Plugin for Threat Exchange
 ## Threat Exchange Custom Plugin Developers Guide
 **URL:** https://docs.netskope.com/en/threat-exchange-custom-plugin-developers-guide
 **Last Modified:** 2026-03-21T02:27:56+00:00
-**Scraped:** 2026-12-07T18:36:30.798217+00:00
+**Scraped:** 2026-12-08T17:52:51.611047+00:00
 
 Threat Exchange Custom Plugin Developers Guide - Netskope Technical Documentation
 Threat Exchange Custom Plugin Developers Guide
@@ -10826,7 +10822,7 @@ Threat Exchange Custom Plugin Developers Guide
 ## ThreatQ Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/threatq-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:54:47+00:00
-**Scraped:** 2026-12-07T18:36:31.866226+00:00
+**Scraped:** 2026-12-08T17:52:52.734506+00:00
 
 ThreatQ Plugin for Threat Exchange - Netskope Technical Documentation
 ThreatQ Plugin for Threat Exchange
@@ -11092,8 +11088,9 @@ ThreatQ Plugin for Threat Exchange
 ## TrendAI Vision One Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/trend-ai-vision-one-plugin-for-threat-exchange
 **Last Modified:** 2026-11-04T02:31:22+00:00
-**Scraped:** 2026-12-07T18:36:34.039288+00:00
+**Scraped:** 2026-12-08T17:52:54.986999+00:00
 
+TrendAI Vision One Plugin for Threat Exchange - Netskope Technical Documentation
 TrendAI Vision One Plugin for Threat Exchange
 Release Notes
 2.0.0 (Required minimum CE version for this is 6.1.0)
@@ -11621,7 +11618,7 @@ TrendAI Vision One Plugin for Threat Exchange
 ## Update Configured Threat Exchange Plugins
 **URL:** https://docs.netskope.com/en/update-configured-threat-exchange-plugins
 **Last Modified:** 2025-10-31T23:29:26+00:00
-**Scraped:** 2026-12-07T18:36:36.167031+00:00
+**Scraped:** 2026-12-08T17:52:57.153308+00:00
 
 Update Configured Threat Exchange Plugins - Netskope Technical Documentation
 Update Configured Threat Exchange Plugins
@@ -11637,9 +11634,8 @@ Update Configured Threat Exchange Plugins
 ## View Configured Threat Exchange Plugins
 **URL:** https://docs.netskope.com/en/view-configured-threat-exchange-plugins
 **Last Modified:** 2025-10-31T23:25:57+00:00
-**Scraped:** 2026-12-07T18:36:48.860274+00:00
+**Scraped:** 2026-12-08T17:53:10.318552+00:00
 
-View Configured Threat Exchange Plugins - Netskope Technical Documentation
 View Configured Threat Exchange Plugins
 Write-access users can view the list of configured plugins and the status.
 Go to
@@ -11663,7 +11659,7 @@ View Configured Threat Exchange Plugins
 ## View Threat Exchange Business Rules
 **URL:** https://docs.netskope.com/en/view-threat-exchange-business-rules
 **Last Modified:** 2025-10-31T23:49:11+00:00
-**Scraped:** 2026-12-07T18:36:50.981846+00:00
+**Scraped:** 2026-12-08T17:53:12.576865+00:00
 
 View Threat Exchange Business Rules - Netskope Technical Documentation
 View Threat Exchange Business Rules
@@ -11679,7 +11675,7 @@ View Threat Exchange Business Rules
 ## Schedule Auto-Upgrade for the Content and Threat Feed Packages
 **URL:** https://docs.netskope.com/en/schedule-auto-upgrade-for-the-content-and-threat-feed-packages
 **Last Modified:** 2026-08-18T17:15:14+00:00
-**Scraped:** 2026-12-07T18:42:07.799996+00:00
+**Scraped:** 2026-12-08T17:58:40.569736+00:00
 
 Schedule Auto-Upgrade for the Content and Threat Feed Packages - Netskope Technical Documentation
 Schedule Auto-Upgrade for the Content and Threat Feed Packages
@@ -11706,7 +11702,7 @@ Schedule Auto-Upgrade for the Content and Threat Feed Packages
 ## Threat Protection
 **URL:** https://docs.netskope.com/en/threat-protection-115996
 **Last Modified:** 2026-08-18T17:37:09+00:00
-**Scraped:** 2026-12-07T18:42:11.996825+00:00
+**Scraped:** 2026-12-08T17:58:44.892398+00:00
 
 Threat Protection - Netskope Technical Documentation
 Threat Protection
@@ -11725,9 +11721,8 @@ Threat Protection
 ## Cybereason Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/cybereason-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:40:32+00:00
-**Scraped:** 2026-12-07T18:42:40.684886+00:00
+**Scraped:** 2026-12-08T17:59:14.455834+00:00
 
-Cybereason Plugin for Threat Exchange - Netskope Technical Documentation
 Cybereason Plugin for Threat Exchange
 This document explains how to configure the v1.1.0 Cybereason plugin with the Threat Exchange module of the Netskope Cloud Exchange platform. The Cybereason plugin is designed to fetch the IoCs (Domain, IPv4, IPv6, MD5, and SHA256) from the
 Security Profile > Reputations
@@ -12094,7 +12089,7 @@ Cybereason Plugin for Threat Exchange
 ## Illumio Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/illumio-plugin-for-threat-exchange
 **Last Modified:** 2026-06-02T02:58:09+00:00
-**Scraped:** 2026-12-07T18:43:08.804384+00:00
+**Scraped:** 2026-12-08T17:59:43.319155+00:00
 
 Illumio Plugin for Threat Exchange - Netskope Technical Documentation
 Illumio Plugin for Threat Exchange
@@ -12109,9 +12104,8 @@ Illumio Plugin for Threat Exchange
 ## Feedly Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/feedly-v1-0-0-plugin-for-threat-exchange
 **Last Modified:** 2026-12-02T19:30:45+00:00
-**Scraped:** 2026-12-07T18:43:14.340211+00:00
+**Scraped:** 2026-12-08T17:59:49.054022+00:00
 
-Feedly Plugin for Threat Exchange - Netskope Technical Documentation
 Feedly Plugin for Threat Exchange
 This document explains how to configure the CTE Feedly v1.0.0 plugin with the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches SHA256 hashes, MD5 hashes, URLs, domains, and IP addresses from Feedly Stream. This plugin also fetches IoCs in MISP format from Feedly Stream.
 Prerequisites
@@ -12236,8 +12230,9 @@ Feedly Plugin for Threat Exchange
 ## Threat and Data Protection for RBI
 **URL:** https://docs.netskope.com/en/threat-and-data-protection-for-rbi
 **Last Modified:** 2025-08-31T01:46:40+00:00
-**Scraped:** 2026-12-07T18:43:21.872802+00:00
+**Scraped:** 2026-12-08T17:59:56.694844+00:00
 
+Threat and Data Protection for RBI - Netskope Technical Documentation
 Threat and Data Protection for RBI
 This feature provides support for DLP and Threat Protection policies for file upload and download traffic through RBI. Admins can safely enable uploads and downloads in isolated browsing sessions, creating additional real-time protection policies to scan files for Threat Protection and DLP.
 The integration of RBI with Netskope Threat Protection and Data Protection Microservices allows NG-SWG to process all traffic generated in isolation and brings additional benefits such as:
@@ -12467,7 +12462,7 @@ Threat and Data Protection for RBI
 ## SecurityScorecard Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/securityscorecard-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:48:51+00:00
-**Scraped:** 2026-12-07T18:43:29.306736+00:00
+**Scraped:** 2026-12-08T18:00:04.663389+00:00
 
 SecurityScorecard Plugin for Threat Exchange - Netskope Technical Documentation
 SecurityScorecard Plugin for Threat Exchange
@@ -12627,9 +12622,8 @@ SecurityScorecard Plugin for Threat Exchange
 ## CrowdStrike Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/crowdstrike-plugin-for-threat-exchange-2
 **Last Modified:** 2026-05-27T23:40:14+00:00
-**Scraped:** 2026-12-07T18:43:30.423411+00:00
+**Scraped:** 2026-12-08T18:00:05.827630+00:00
 
-CrowdStrike Plugin for Threat Exchange - Netskope Technical Documentation
 CrowdStrike Plugin for Threat Exchange
 This document explains how to configure the CrowdStrike v2.3.0 plugin with the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches Threat IoCs of type Hash (MD5 and SHA256), Domains, IPv4, IPv6 from CrowdStrike’s Endpoint detections and the IoC management page.
 This plugin supports sharing the Threat IoCs to CrowdStrike’s IoC management page and can perform Isolate/Remediate actions for hosts. Only file hash IoCs activate prevention; Domain, IPv4, IPv6 don’t trigger prevention in CrowdStrike. Sharing URL information from Netskope Cloud Exchange to CrowdStrike is not recommended, as CrowdStrike currently only supports ingesting SHA256, MD5, Domain, IPv4, and IPv6.
@@ -13982,7 +13976,7 @@ CrowdStrike Plugin for Threat Exchange
 ## HarfangLab Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/harfanglab-plugin-for-threat-exchange
 **Last Modified:** 2026-07-18T00:49:34+00:00
-**Scraped:** 2026-12-07T18:43:47.632381+00:00
+**Scraped:** 2026-12-08T18:00:23.756021+00:00
 
 HarfangLab Plugin for Threat Exchange - Netskope Technical Documentation
 HarfangLab Plugin for Threat Exchange
@@ -14670,7 +14664,7 @@ HarfangLab Plugin for Threat Exchange
 ## ExtraHop Reveal(x) 360 Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/extrahop-revealx-360-plugin-for-threat-exchange
 **Last Modified:** 2026-01-30T01:06:15+00:00
-**Scraped:** 2026-12-07T18:44:11.348727+00:00
+**Scraped:** 2026-12-08T18:00:48.201885+00:00
 
 ExtraHop Reveal(x) 360 Plugin for Threat Exchange - Netskope Technical Documentation
 ExtraHop Reveal(x) 360 Plugin for Threat Exchange
@@ -14995,7 +14989,7 @@ ExtraHop Reveal(x) 360 Plugin for Threat Exchange
 ## Commvault Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/commvault-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:39:58+00:00
-**Scraped:** 2026-12-07T18:44:32.550431+00:00
+**Scraped:** 2026-12-08T18:01:10.130261+00:00
 
 Commvault Plugin for Threat Exchange - Netskope Technical Documentation
 Commvault Plugin for Threat Exchange
@@ -15379,7 +15373,7 @@ Commvault Plugin for Threat Exchange
 ## Palo Alto Networks Cortex XDR Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/palo-alto-networks-cortex-xdr-plugin-for-threat-exchange
 **Last Modified:** 2026-10-08T21:24:42+00:00
-**Scraped:** 2026-12-07T18:44:33.652719+00:00
+**Scraped:** 2026-12-08T18:01:11.231397+00:00
 
 Palo Alto Networks Cortex XDR Plugin for Threat Exchange
 This document will provide the technical documentation required to configure the Palo Alto Networks Cortex XDR integration with the Threat Exchange module of the Netskope Cloud Exchange platform.
@@ -15886,7 +15880,7 @@ Palo Alto Networks Cortex XDR Plugin for Threat Exchange
 ## Anomali ThreatStream XDR Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/anomali-threatstream-xdr-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:38:52+00:00
-**Scraped:** 2026-12-07T18:44:35.878763+00:00
+**Scraped:** 2026-12-08T18:01:13.542488+00:00
 
 Anomali ThreatStream XDR Plugin for Threat Exchange - Netskope Technical Documentation
 Anomali ThreatStream XDR Plugin for Threat Exchange
@@ -16399,9 +16393,8 @@ Anomali ThreatStream XDR Plugin for Threat Exchange
 ## Trellix Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/trellix-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:55:19+00:00
-**Scraped:** 2026-12-07T18:45:17.858600+00:00
+**Scraped:** 2026-12-08T18:01:56.520577+00:00
 
-Trellix Plugin for Threat Exchange - Netskope Technical Documentation
 Trellix Plugin for Threat Exchange
 This document explains how to configure the Trellix plugin for the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches MD5, SHA256, URL (Domain, IP (IPv4, IPv6), URL) from Trellix EPO. This plugin does not support pushing data to the Trellix platform.
 Prerequisites
@@ -16699,9 +16692,8 @@ Trellix Plugin for Threat Exchange
 ## Malware
 **URL:** https://docs.netskope.com/en/about-malware
 **Last Modified:** 2026-07-06T19:52:34+00:00
-**Scraped:** 2026-12-07T18:46:25.959687+00:00
+**Scraped:** 2026-12-08T18:03:07.232596+00:00
 
-Malware - Netskope Technical Documentation
 Malware
 To view files affected by malware in your organization, go to
 Incidents
@@ -16916,7 +16908,7 @@ Malware
 ## Secureworks Taegis Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/secureworks-taegis-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T22:57:55+00:00
-**Scraped:** 2026-12-07T18:46:31.329333+00:00
+**Scraped:** 2026-12-08T18:03:12.757945+00:00
 
 Secureworks Taegis Plugin for Threat Exchange - Netskope Technical Documentation
 Secureworks Taegis Plugin for Threat Exchange
@@ -17194,7 +17186,7 @@ Secureworks Taegis Plugin for Threat Exchange
 ## Web Page IoC Scraper Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/web-page-ioc-scraper-plugin-for-threat-exchange
 **Last Modified:** 2026-07-20T19:16:10+00:00
-**Scraped:** 2026-12-07T18:46:32.418870+00:00
+**Scraped:** 2026-12-08T18:03:13.906191+00:00
 
 Web Page IoC Scraper Plugin for Threat Exchange - Netskope Technical Documentation
 Web Page IoC Scraper Plugin for Threat Exchange
@@ -17502,7 +17494,7 @@ Web Page IoC Scraper Plugin for Threat Exchange
 ## Rubrik Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/rubrik-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:48:06+00:00
-**Scraped:** 2026-12-07T18:46:41.971352+00:00
+**Scraped:** 2026-12-08T18:03:23.906189+00:00
 
 Rubrik Plugin for Threat Exchange - Netskope Technical Documentation
 Rubrik Plugin for Threat Exchange
@@ -18348,7 +18340,7 @@ Rubrik Plugin for Threat Exchange
 ## Setting Up an Application Instance for Malware Retention
 **URL:** https://docs.netskope.com/en/setting-up-an-application-instance-for-malware-retention
 **Last Modified:** 2025-08-31T01:47:32+00:00
-**Scraped:** 2026-12-07T18:46:57.952354+00:00
+**Scraped:** 2026-12-08T18:03:40.476003+00:00
 
 Setting Up an Application Instance for Malware Retention
 The
@@ -18498,7 +18490,7 @@ Setting Up an Application Instance for Malware Retention
 ## Creating a Malware Retention Profile
 **URL:** https://docs.netskope.com/en/creating-a-malware-retention-profile
 **Last Modified:** 2025-08-31T01:47:32+00:00
-**Scraped:** 2026-12-07T18:46:59.270836+00:00
+**Scraped:** 2026-12-08T18:03:41.559295+00:00
 
 Creating a Malware Retention Profile - Netskope Technical Documentation
 Creating a Malware Retention Profile
@@ -18547,7 +18539,7 @@ Creating a Malware Retention Profile
 ## Threat Exchange Plugin
 **URL:** https://docs.netskope.com/en/threat-exchange-plugin
 **Last Modified:** 2026-09-10T01:48:19+00:00
-**Scraped:** 2026-12-07T18:47:46.284308+00:00
+**Scraped:** 2026-12-08T18:04:30.435116+00:00
 
 Threat Exchange Plugin
 Release Notes
@@ -20788,7 +20780,7 @@ Threat Exchange Plugin
 ## About Malware Retention
 **URL:** https://docs.netskope.com/en/about-malware-retention
 **Last Modified:** 2025-08-31T01:47:31+00:00
-**Scraped:** 2026-12-07T18:48:52.036446+00:00
+**Scraped:** 2026-12-08T18:05:38.826680+00:00
 
 About Malware Retention - Netskope Technical Documentation
 About Malware Retention
@@ -20851,7 +20843,7 @@ About Malware Retention
 ## Maltiverse Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/maltiverse-plugin-for-threat-exchange
 **Last Modified:** 2026-09-01T17:40:08+00:00
-**Scraped:** 2026-12-07T18:49:15.196148+00:00
+**Scraped:** 2026-12-08T18:06:02.600452+00:00
 
 Maltiverse Plugin for Threat Exchange - Netskope Technical Documentation
 Maltiverse Plugin for Threat Exchange
@@ -21139,7 +21131,7 @@ Maltiverse Plugin for Threat Exchange
 ## Malware Severity Levels and Detection Types
 **URL:** https://docs.netskope.com/en/malware-severity-levels-and-detection-types
 **Last Modified:** 2025-12-08T22:36:38+00:00
-**Scraped:** 2026-12-07T18:50:54.386231+00:00
+**Scraped:** 2026-12-08T18:07:46.136116+00:00
 
 Malware Severity Levels and Detection Types - Netskope Technical Documentation
 Malware Severity Levels and Detection Types
@@ -21270,7 +21262,7 @@ Malware Severity Levels and Detection Types
 ## Vectra AI Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/vectra-ai-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:56:02+00:00
-**Scraped:** 2026-12-07T18:51:11.952792+00:00
+**Scraped:** 2026-12-08T18:08:03.822715+00:00
 
 Vectra AI Plugin for Threat Exchange - Netskope Technical Documentation
 Vectra AI Plugin for Threat Exchange
@@ -21719,9 +21711,8 @@ Vectra AI Plugin for Threat Exchange
 ## SecLytics Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/seclytics-v1-0-0-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:48:26+00:00
-**Scraped:** 2026-12-07T18:51:13.029235+00:00
+**Scraped:** 2026-12-08T18:08:04.908899+00:00
 
-SecLytics Plugin for Threat Exchange - Netskope Technical Documentation
 SecLytics Plugin for Threat Exchange
 This document explains how to configure the SecLytics 1.0.0 plugin with the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches URL, IP, and CIDR indicators from the SecLytics Bulk API.
 Fetched Indicator Types
@@ -21809,8 +21800,9 @@ SecLytics Plugin for Threat Exchange
 ## OpenCTI Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/opencti-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:47:01+00:00
-**Scraped:** 2026-12-07T18:51:18.333289+00:00
+**Scraped:** 2026-12-08T18:08:10.531770+00:00
 
+OpenCTI Plugin for Threat Exchange - Netskope Technical Documentation
 OpenCTI Plugin for Threat Exchange
 This document explains how to configure the OpenCTI v1.0.0 plugin for the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin fetches the indicators of type URL, IPv4, Domain, IPv6, SHA256 and MD5 from the Observables on OpenCTI. This plugin supports sharing MD5, SHA256, URL, Domain, IPv4 and IPv6 to Observables on the OpenCTI platform using the
 Add Indicators
@@ -22447,9 +22439,8 @@ OpenCTI Plugin for Threat Exchange
 ## Infoblox Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/infoblox-tide-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:43:16+00:00
-**Scraped:** 2026-12-07T18:51:33.335867+00:00
+**Scraped:** 2026-12-08T18:08:26.098237+00:00
 
-Infoblox Plugin for Threat Exchange - Netskope Technical Documentation
 Infoblox Plugin for Threat Exchange
 This document explains how to configure the Infoblox v2.0.0 plugin for the Threat Exchange module of the Netskope Cloud Exchange platform. This plugin is used to fetch the indicators of type Host, IPv4, IPv6, URL and Hash (MD5 and SHA256) from the
 Active Indicators
@@ -23404,8 +23395,9 @@ Infoblox Plugin for Threat Exchange
 ## Tanium Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/tanium-plugin-for-threat-exchange
 **Last Modified:** 2026-05-27T23:50:43+00:00
-**Scraped:** 2026-12-07T18:54:36.404600+00:00
+**Scraped:** 2026-12-08T18:11:36.024126+00:00
 
+Tanium Plugin for Threat Exchange - Netskope Technical Documentation
 Tanium Plugin for Threat Exchange
 This document explains how to configure the Tanium v1.0.0 plugin in the Cloud Exchange platform. This plugin is used to fetch the indicators of type Hash (MD5 and SHA256) from the
 Modules > Threat Response > Alerts
@@ -23807,9 +23799,8 @@ Tanium Plugin for Threat Exchange
 ## Abnormal Security Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/abnormal-security-plugin-for-threat-exchange
 **Last Modified:** 2026-06-11T03:59:33+00:00
-**Scraped:** 2026-12-07T18:55:11.847205+00:00
+**Scraped:** 2026-12-08T18:12:12.527509+00:00
 
-Abnormal Security Plugin for Threat Exchange - Netskope Technical Documentation
 Abnormal Security Plugin for Threat Exchange
 Release Notes
 1.1.1
@@ -24243,7 +24234,7 @@ Abnormal Security Plugin for Threat Exchange
 ## Thales Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/thales-plugin-for-threat-exchange
 **Last Modified:** 2026-11-09T22:49:41+00:00
-**Scraped:** 2026-12-07T18:57:12.027223+00:00
+**Scraped:** 2026-12-08T18:14:17.186032+00:00
 
 Thales Plugin for Threat Exchange - Netskope Technical Documentation
 Thales Plugin for Threat Exchange
@@ -24576,7 +24567,7 @@ Thales Plugin for Threat Exchange
 ## Creating a Threat Protection Policy for Blocking DNS over HTTPS
 **URL:** https://docs.netskope.com/en/creating-a-threat-protection-policy-for-blocking-dns-over-https
 **Last Modified:** 2026-02-11T19:38:47+00:00
-**Scraped:** 2026-12-07T18:57:21.643769+00:00
+**Scraped:** 2026-12-08T18:14:27.108268+00:00
 
 Creating a Threat Protection Policy for Blocking DNS over HTTPS - Netskope Technical Documentation
 Creating a Threat Protection Policy for Blocking DNS over HTTPS
@@ -24641,7 +24632,7 @@ Creating a Threat Protection Policy for Blocking DNS over HTTPS
 ## Darktrace Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/darktrace-plugin-for-threat-exchange
 **Last Modified:** 2026-04-10T00:26:25+00:00
-**Scraped:** 2026-12-07T18:58:52.938198+00:00
+**Scraped:** 2026-12-08T18:15:59.566167+00:00
 
 Darktrace Plugin for Threat Exchange - Netskope Technical Documentation
 Darktrace Plugin for Threat Exchange
@@ -25138,9 +25129,8 @@ Darktrace Plugin for Threat Exchange
 ## Threat Hunting
 **URL:** https://docs.netskope.com/en/threat-hunting
 **Last Modified:** 2026-07-06T18:51:59+00:00
-**Scraped:** 2026-12-07T19:00:32.844084+00:00
+**Scraped:** 2026-12-08T18:17:47.488328+00:00
 
-Threat Hunting - Netskope Technical Documentation
 Threat Hunting
 Threat hunting makes additional detections available that Netskope hasn’t or won’t deploy yet for network threat blocking because the detection is likely to alert on non-malicious traffic. These detections are a source of insight into network traffic to investigate suspicious behavior, which supports threat hunting and response and investigation use cases.
 You can view the available threat hunting detections based on your enabled traffic types. Click
@@ -25222,7 +25212,7 @@ Threat Hunting
 ## VMRay Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/vmray-plugin-for-threat-exchange
 **Last Modified:** 2026-07-06T21:45:48+00:00
-**Scraped:** 2026-12-07T19:00:33.960016+00:00
+**Scraped:** 2026-12-08T18:17:48.606719+00:00
 
 VMRay Plugin for Threat Exchange - Netskope Technical Documentation
 VMRay Plugin for Threat Exchange
@@ -26137,9 +26127,8 @@ VMRay Plugin for Threat Exchange
 ## GreyNoise Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/greynoise-plugin-for-threat-exchange
 **Last Modified:** 2026-08-27T01:06:57+00:00
-**Scraped:** 2026-12-07T19:01:37.328533+00:00
+**Scraped:** 2026-12-08T18:18:54.127579+00:00
 
-GreyNoise Plugin for Threat Exchange - Netskope Technical Documentation
 GreyNoise Plugin for Threat Exchange
 Release Notes
 1.0.0 (Required minimum CE version for this is 6.0.0)
@@ -26536,8 +26525,9 @@ GreyNoise Plugin for Threat Exchange
 ## Threat Protection with TSS Fast Scan
 **URL:** https://docs.netskope.com/en/threat-protection-with-tss-fast-scan
 **Last Modified:** 2026-09-23T08:04:00+00:00
-**Scraped:** 2026-12-07T19:02:09.827246+00:00
+**Scraped:** 2026-12-08T18:19:27.448173+00:00
 
+Threat Protection with TSS Fast Scan - Netskope Technical Documentation
 Threat Protection with TSS Fast Scan
 Threat Protection policies protect your AI Gateway traffic against viruses and malicious files. Threat Protection uses Netskope’s Threat Scanning Service (TSS) Fast Scan engine, which inspects every file and payload that transits AI Gateway in real-time, before it reaches your AI models, MCP servers, or users.
 Before you begin
@@ -26637,7 +26627,7 @@ Threat Protection with TSS Fast Scan
 ## Threat Protection Profiles for Private App Segments
 **URL:** https://docs.netskope.com/en/threat-protection-profiles-for-private-app-segments
 **Last Modified:** 2026-10-08T22:19:55+00:00
-**Scraped:** 2026-12-07T19:02:29.092739+00:00
+**Scraped:** 2026-12-08T18:19:46.483877+00:00
 
 Threat Protection Profiles for Private App Segments - Netskope Technical Documentation
 Threat Protection Profiles for Private App Segments
@@ -26743,7 +26733,7 @@ Threat Protection Profiles for Private App Segments
 ## Configure Threat Exchange Business Rules
 **URL:** https://docs.netskope.com/en/configure-threat-exchange-business-rules
 **Last Modified:** 2026-10-27T18:26:01+00:00
-**Scraped:** 2026-12-07T19:03:53.354171+00:00
+**Scraped:** 2026-12-08T18:21:11.708104+00:00
 
 Configure Threat Exchange Business Rules - Netskope Technical Documentation
 Configure Threat Exchange Business Rules
@@ -26827,7 +26817,7 @@ Configure Threat Exchange Business Rules
 ## Threat Exchange Module
 **URL:** https://docs.netskope.com/en/threat-exchange-module
 **Last Modified:** 2026-11-24T20:57:20+00:00
-**Scraped:** 2026-12-07T19:03:59.694565+00:00
+**Scraped:** 2026-12-08T18:21:18.330060+00:00
 
 Threat Exchange Module
 Threat Exchange is a rules-based engine for collecting and sharing indicators related to file hashes of malicious software (malware), file hashes of files used in Netskope DLP policy for absolute matching, or URLs used by plugged in systems for policy enforcement of restricted or allowed access. Indicators can be collected by a source plugin, or generated from Risk Exchange entity records and from unified mappings created in the Universal Schema Builder.
@@ -26891,10 +26881,10 @@ Settings > General
 Configure Threat Exchange IoC Sharing
 .
 Configure 3rd-party Threat Exchange Plugins
-Thales Plugin for Threat Exchange
 View Configured Threat Exchange Plugins
 Update Configured Threat Exchange Plugins
 Manage Threat Exchange Business Rules and IoC Sharing
+Understanding IoC Retraction in Cloud Exchange
 Configure your Netskope Tenant for Threat Exchange File Hash Sharing
 Manage Tags
 Threat Exchange Custom Plugin Developers Guide
@@ -26905,7 +26895,7 @@ Threat Exchange Module
 ## Configure Threat Exchange IoC Sharing
 **URL:** https://docs.netskope.com/en/configure-threat-exchange-ioc-sharing
 **Last Modified:** 2026-10-27T18:30:04+00:00
-**Scraped:** 2026-12-07T19:04:00.783382+00:00
+**Scraped:** 2026-12-08T18:21:19.496695+00:00
 
 Configure Threat Exchange IoC Sharing - Netskope Technical Documentation
 Configure Threat Exchange IoC Sharing
@@ -27166,7 +27156,7 @@ Configure Threat Exchange IoC Sharing
 ## Cynet Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/cynet-plugin-for-threat-exchange
 **Last Modified:** 2026-11-19T01:32:15+00:00
-**Scraped:** 2026-12-07T19:05:38.204991+00:00
+**Scraped:** 2026-12-08T18:23:00.371501+00:00
 
 Cynet Plugin for Threat Exchange - Netskope Technical Documentation
 Cynet Plugin for Threat Exchange
@@ -27609,7 +27599,7 @@ Cynet Plugin for Threat Exchange
 ## Microsoft Defender Threat Intelligence Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/microsoft-defender-threat-intelligence-plugin-for-threat-exchange
 **Last Modified:** 2026-11-19T02:05:31+00:00
-**Scraped:** 2026-12-07T19:05:39.277093+00:00
+**Scraped:** 2026-12-08T18:23:01.569974+00:00
 
 Microsoft Defender Threat Intelligence Plugin for Threat Exchange - Netskope Technical Documentation
 Microsoft Defender Threat Intelligence Plugin for Threat Exchange
@@ -27989,7 +27979,7 @@ Microsoft Defender Threat Intelligence Plugin for Threat Exchange
 ## Recorded Future Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/recorded-future-plugin-for-threat-exchange
 **Last Modified:** 2026-11-19T23:03:09+00:00
-**Scraped:** 2026-12-07T19:05:42.502340+00:00
+**Scraped:** 2026-12-08T18:23:04.856952+00:00
 
 Recorded Future Plugin for Threat Exchange - Netskope Technical Documentation
 Recorded Future Plugin for Threat Exchange
@@ -28143,7 +28133,7 @@ Recorded Future Plugin for Threat Exchange
 ## Symantec EDR Plugin for Threat Exchange
 **URL:** https://docs.netskope.com/en/symantec-edr-plugin-for-threat-exchange
 **Last Modified:** 2026-11-19T23:39:46+00:00
-**Scraped:** 2026-12-07T19:05:43.564088+00:00
+**Scraped:** 2026-12-08T18:23:05.950552+00:00
 
 Symantec EDR Plugin for Threat Exchange - Netskope Technical Documentation
 Symantec EDR Plugin for Threat Exchange
@@ -28333,9 +28323,8 @@ Symantec EDR Plugin for Threat Exchange
 ## Threat Protection
 **URL:** https://docs.netskope.com/en/threat-protection
 **Last Modified:** 2026-11-12T00:36:36+00:00
-**Scraped:** 2026-12-07T19:07:01.335097+00:00
+**Scraped:** 2026-12-08T18:24:27.454543+00:00
 
-Threat Protection - Netskope Technical Documentation
 Threat Protection
 Modern threats need a multi-layered security approach able to defend organizations from known threats and zero-days with the same level of efficacy. Netskope has built a comprehensive threat protection framework that allows organizations to defend against malware through different engines including viruses, worms, trojans, ransomware, keyloggers, rootkits, downloaders, backdoors, botnets, spyware, info stealers, adware, mobile threats, potentially unwanted software, fileless malware, crypto-mining, wipers, packers, installers, malicious websites, URLs, malicious scripts (XSS, etc.), HTML smuggling, documents, macros, archives (up to 9 levels), exploits, credential compromise, domains (including Punycode, hijacking, compromise, typosquatting, character substitution, etc.), command and control, data exfiltration, beaconing, and other attacker artifacts, traffic, and malicious infrastructure.
 The Standard Inline Threat engines support:
