@@ -1,14 +1,13 @@
 # Netskope Docs — Release Notes
-_Generated: 2026-12-08 18:46 UTC_
-_Pages: 690_
+_Generated: 2026-12-09 21:02 UTC_
+_Pages: 694_
 
 ---
 ## Release Notes Subscription
 **URL:** https://docs.netskope.com/en/release-notes-subscription
 **Last Modified:** 2026-08-20T00:07:43+00:00
-**Scraped:** 2026-12-08T18:01:02.487718+00:00
+**Scraped:** 2026-12-09T20:18:37.537041+00:00
 
-Release Notes Subscription - Netskope Technical Documentation
 Release Notes Subscription
 Netskope has transitioned its community portal to a new platform to enhance the user experience. Existing subscribers need to re-subscribe to get the latest release notes updates.
 Subscribe to our release notes in Community and get notified about the latest updates.
@@ -36,7 +35,7 @@ Release Notes Subscription
 ## Golden Release Updates Between 117.0.0 and 120.0.0
 **URL:** https://docs.netskope.com/en/golden-release-notes-between-117-0-0-and-120-0-0
 **Last Modified:** 2026-07-22T06:53:57+00:00
-**Scraped:** 2026-12-08T18:04:39.312838+00:00
+**Scraped:** 2026-12-09T20:22:09.783688+00:00
 
 Golden Release Updates Between 117.0.0 and 120.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 117.0.0 and 120.0.0
@@ -329,7 +328,7 @@ Golden Release Updates Between 117.0.0 and 120.0.0
 ## Golden Release Updates Between 120.0.0 and 123.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-120-0-0-and-123-0-0
 **Last Modified:** 2026-07-22T06:53:34+00:00
-**Scraped:** 2026-12-08T18:05:44.523636+00:00
+**Scraped:** 2026-12-09T20:23:12.894185+00:00
 
 Golden Release Updates Between 120.0.0 and 123.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 120.0.0 and 123.0.0
@@ -731,8 +730,9 @@ Golden Release Updates Between 120.0.0 and 123.0.0
 ## Enterprise Browser Release and Update Process
 **URL:** https://docs.netskope.com/en/enterprise-browser-release-and-update-process
 **Last Modified:** 2025-08-31T01:45:04+00:00
-**Scraped:** 2026-12-08T18:06:05.896881+00:00
+**Scraped:** 2026-12-09T20:23:33.607294+00:00
 
+Enterprise Browser Release and Update Process - Netskope Technical Documentation
 Enterprise Browser Release and Update Process
 This topic outlines the terminology, concepts, and functional requirements for the EB release and update process.
 Netskope Enterprise Browser Release Cycle
@@ -770,7 +770,7 @@ Enterprise Browser Release and Update Process
 ## Golden Release Updates Between 123.0.0 and 126.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-123-0-0-and-126-0-0
 **Last Modified:** 2026-07-22T06:52:58+00:00
-**Scraped:** 2026-12-08T18:07:59.416806+00:00
+**Scraped:** 2026-12-09T20:25:23.684345+00:00
 
 Golden Release Updates Between 123.0.0 and 126.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 123.0.0 and 126.0.0
@@ -1159,8 +1159,9 @@ Golden Release Updates Between 123.0.0 and 126.0.0
 ## Golden Release Updates Between 126.0.0 and 129.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-126-0-0-and-129-0-0
 **Last Modified:** 2026-07-22T06:52:28+00:00
-**Scraped:** 2026-12-08T18:10:36.641881+00:00
+**Scraped:** 2026-12-09T20:27:55.173304+00:00
 
+Golden Release Updates Between 126.0.0 and 129.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 126.0.0 and 129.0.0
 Here are the latest features, issues fixed, and other updates published between the golden releases 126.0.0 and 129.0.0. This is a consolidated list of items published in the release notes for versions between 126.0.0 and 129.0.0.
 Use
@@ -1530,7 +1531,7 @@ Golden Release Updates Between 126.0.0 and 129.0.0
 ## Golden Release Updates Between 129.0.0 and 132.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-129-0-0-and-132-0-0
 **Last Modified:** 2026-07-22T06:51:58+00:00
-**Scraped:** 2026-12-08T18:12:31.193119+00:00
+**Scraped:** 2026-12-09T20:29:46.174284+00:00
 
 Golden Release Updates Between 129.0.0 and 132.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 129.0.0 and 132.0.0
@@ -2003,7 +2004,7 @@ Golden Release Updates Between 129.0.0 and 132.0.0
 ## FedRAMP Rev. 5 Mandatory Balance Improvement Release - Secure Configuration Guide
 **URL:** https://docs.netskope.com/en/fedramp-rev-5-mandatory-balance-improvement-release-secure-configuration-guide
 **Last Modified:** 2026-07-01T22:39:05+00:00
-**Scraped:** 2026-12-08T18:14:57.323668+00:00
+**Scraped:** 2026-12-09T20:32:08.035718+00:00
 
 FedRAMP Rev. 5 Mandatory Balance Improvement Release - Secure Configuration Guide - Netskope Technical Documentation
 FedRAMP Rev. 5 Mandatory Balance Improvement Release - Secure Configuration Guide
@@ -2047,8 +2048,9 @@ FedRAMP Rev. 5 Mandatory Balance Improvement Release - Secure Configuration Guid
 ## Golden Release Updates Between 132.0.0 and 135.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-132-0-0-and-135-0-0
 **Last Modified:** 2026-07-22T06:51:24+00:00
-**Scraped:** 2026-12-08T18:15:12.631858+00:00
+**Scraped:** 2026-12-09T20:32:19.781311+00:00
 
+Golden Release Updates Between 132.0.0 and 135.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 132.0.0 and 135.0.0
 Here are the latest features, issues fixed, and other updates published between the golden releases 132.0.0 and 135.0.0. This is a consolidated list of items published in the release notes for versions between 132.0.0 and 135.0.0.
 Use
@@ -2493,8 +2495,9 @@ Golden Release Updates Between 132.0.0 and 135.0.0
 ## Netskope Add-on for Splunk Release Notes
 **URL:** https://docs.netskope.com/en/netskope-add-on-for-splunk-release-notes
 **Last Modified:** 2026-09-23T17:48:25+00:00
-**Scraped:** 2026-12-08T18:15:24.803428+00:00
+**Scraped:** 2026-12-09T20:32:31.415279+00:00
 
+Netskope Add-on for Splunk Release Notes - Netskope Technical Documentation
 Netskope Add-on for Splunk Release Notes
 Version 4.6.1
 Fixed the library import issue with Web Transactions V2 input.
@@ -2569,9 +2572,8 @@ Netskope Add-on for Splunk Release Notes
 ## Golden Release Updates Between 135.0.0 and 138.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-135-0-0-and-138-0-0
 **Last Modified:** 2026-09-01T08:42:59+00:00
-**Scraped:** 2026-12-08T18:17:22.006646+00:00
+**Scraped:** 2026-12-09T20:34:19.013013+00:00
 
-Golden Release Updates Between 135.0.0 and 138.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 135.0.0 and 138.0.0
 Here are the latest features, issues fixed, and other updates published between the golden releases 135.0.0 and 138.0.0. This is a consolidated list of items published in the release notes for versions between 135.0.0 and 138.0.0.
 Use
@@ -2985,7 +2987,7 @@ Golden Release Updates Between 135.0.0 and 138.0.0
 ## Golden Release Updates Between 138.0.0 and 141.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-138-0-0-and-141-0-0
 **Last Modified:** 2026-08-27T11:31:39+00:00
-**Scraped:** 2026-12-08T18:19:13.086028+00:00
+**Scraped:** 2026-12-09T20:36:06.294088+00:00
 
 Golden Release Updates Between 138.0.0 and 141.0.0 - Netskope Technical Documentation
 Golden Release Updates Between 138.0.0 and 141.0.0
@@ -3344,9 +3346,8 @@ Golden Release Updates Between 138.0.0 and 141.0.0
 ## Golden Release Updates between 141.0.0 and 144.0.0
 **URL:** https://docs.netskope.com/en/golden-release-updates-between-141-0-0-and-144-0-0
 **Last Modified:** 2026-12-04T18:24:00+00:00
-**Scraped:** 2026-12-08T18:23:32.654096+00:00
+**Scraped:** 2026-12-09T20:40:20.074737+00:00
 
-Golden Release Updates between 141.0.0 and 144.0.0 - Netskope Technical Documentation
 Golden Release Updates between 141.0.0 and 144.0.0
 Here are the latest features, issues fixed, and other updates published between the golden releases 141.0.0 and 144.0.0. This is a consolidated list of items published in the release notes for versions between 141.0.0 and 144.0.0.
 Use
@@ -3829,7 +3830,7 @@ Golden Release Updates between 141.0.0 and 144.0.0
 ## Physical Appliance - Deprecated - Netskope Technical Documentation
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes
 **Last Modified:** 2026-04-16T16:20:05+00:00
-**Scraped:** 2026-12-08T18:24:29.712675+00:00
+**Scraped:** 2026-12-09T20:41:19.731754+00:00
 
 Physical Appliance - Deprecated - Netskope Technical Documentation
 
@@ -3837,7 +3838,7 @@ Physical Appliance - Deprecated - Netskope Technical Documentation
 ## Virtual Appliance - Netskope Technical Documentation
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes
 **Last Modified:** 2025-12-30T22:51:49+00:00
-**Scraped:** 2026-12-08T18:24:30.792215+00:00
+**Scraped:** 2026-12-09T20:41:20.777403+00:00
 
 Virtual Appliance - Netskope Technical Documentation
 
@@ -3845,7 +3846,7 @@ Virtual Appliance - Netskope Technical Documentation
 ## Netskope Release Notes Hotfix Version 100.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-100-1-0
 **Last Modified:** 2025-08-31T02:00:21+00:00
-**Scraped:** 2026-12-08T18:25:05.141910+00:00
+**Scraped:** 2026-12-09T20:41:54.907408+00:00
 
 Netskope Release Notes Hotfix Version 100.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 100.1.0
@@ -3862,7 +3863,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 102.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-102-1-0
 **Last Modified:** 2025-08-31T01:59:58+00:00
-**Scraped:** 2026-12-08T18:25:06.237836+00:00
+**Scraped:** 2026-12-09T20:41:55.976478+00:00
 
 Netskope Release Notes Hotfix Version 102.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 102.1.0
@@ -3879,7 +3880,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 101.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-101-1-0
 **Last Modified:** 2025-08-31T02:00:10+00:00
-**Scraped:** 2026-12-08T18:25:07.335622+00:00
+**Scraped:** 2026-12-09T20:41:57.039990+00:00
 
 Netskope Release Notes Hotfix Version 101.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 101.1.0
@@ -3895,7 +3896,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 105.0.3
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-105-0-3
 **Last Modified:** 2025-08-31T01:59:39+00:00
-**Scraped:** 2026-12-08T18:25:08.520852+00:00
+**Scraped:** 2026-12-09T20:41:58.103534+00:00
 
 Netskope Release Notes Hotfix Version 105.0.3 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.0.3
@@ -3913,7 +3914,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 104.0.12
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-104-0-12
 **Last Modified:** 2025-08-31T01:59:46+00:00
-**Scraped:** 2026-12-08T18:25:09.615783+00:00
+**Scraped:** 2026-12-09T20:41:59.164631+00:00
 
 Netskope Release Notes Hotfix Version 104.0.12 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 104.0.12
@@ -3931,7 +3932,7 @@ Fixed Issues
 ## Netskope Hotfix Release Notes Version 88.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-88-1-0
 **Last Modified:** 2025-08-31T02:01:57+00:00
-**Scraped:** 2026-12-08T18:25:10.715903+00:00
+**Scraped:** 2026-12-09T20:42:00.233616+00:00
 
 Netskope Hotfix Release Notes Version 88.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 88.1.0
@@ -3981,7 +3982,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 105.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-105-1-0
 **Last Modified:** 2025-08-31T01:59:33+00:00
-**Scraped:** 2026-12-08T18:25:11.814681+00:00
+**Scraped:** 2026-12-09T20:42:01.312673+00:00
 
 Netskope Release Notes Hotfix Version 105.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.1.0
@@ -4004,7 +4005,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 90.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-90-1-0
 **Last Modified:** 2025-08-31T02:01:48+00:00
-**Scraped:** 2026-12-08T18:25:12.919183+00:00
+**Scraped:** 2026-12-09T20:42:02.396448+00:00
 
 Netskope Hotfix Release Notes Version 90.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 90.1.0
@@ -4032,7 +4033,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 91.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-91-1-0
 **Last Modified:** 2025-08-31T02:01:37+00:00
-**Scraped:** 2026-12-08T18:25:13.999974+00:00
+**Scraped:** 2026-12-09T20:42:03.461539+00:00
 
 Netskope Hotfix Release Notes Version 91.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 91.1.0
@@ -4049,7 +4050,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 91.2.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-91-2-0
 **Last Modified:** 2025-08-31T02:01:35+00:00
-**Scraped:** 2026-12-08T18:25:15.103279+00:00
+**Scraped:** 2026-12-09T20:42:04.525945+00:00
 
 Netskope Hotfix Release Notes Version 91.2.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 91.2.0
@@ -4064,7 +4065,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 93.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-93-1-0
 **Last Modified:** 2025-08-31T02:01:21+00:00
-**Scraped:** 2026-12-08T18:25:16.202397+00:00
+**Scraped:** 2026-12-09T20:42:05.587879+00:00
 
 Netskope Release Notes Hotfix Version 93.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 93.1.0
@@ -4080,7 +4081,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 92.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-92-1-0
 **Last Modified:** 2025-08-31T02:01:27+00:00
-**Scraped:** 2026-12-08T18:25:17.399266+00:00
+**Scraped:** 2026-12-09T20:42:06.648327+00:00
 
 Netskope Release Notes Hotfix Version 92.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 92.1.0
@@ -4097,7 +4098,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 95.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-95-1-0
 **Last Modified:** 2025-08-31T02:01:08+00:00
-**Scraped:** 2026-12-08T18:25:18.510231+00:00
+**Scraped:** 2026-12-09T20:42:07.720540+00:00
 
 Netskope Release Notes Hotfix Version 95.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.0
@@ -4114,7 +4115,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 94.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-94-1-0
 **Last Modified:** 2025-08-31T02:01:14+00:00
-**Scraped:** 2026-12-08T18:25:19.610108+00:00
+**Scraped:** 2026-12-09T20:42:08.782548+00:00
 
 Netskope Release Notes Hotfix Version 94.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 94.1.0
@@ -4130,7 +4131,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 95.1.2
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-95-1-2
 **Last Modified:** 2025-08-31T02:01:03+00:00
-**Scraped:** 2026-12-08T18:25:20.707214+00:00
+**Scraped:** 2026-12-09T20:42:09.843822+00:00
 
 Netskope Release Notes Hotfix Version 95.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.2
@@ -4147,7 +4148,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 96.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-96-1-0
 **Last Modified:** 2025-08-31T02:00:54+00:00
-**Scraped:** 2026-12-08T18:25:21.804091+00:00
+**Scraped:** 2026-12-09T20:42:10.907844+00:00
 
 Netskope Release Notes Hotfix Version 96.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 96.1.0
@@ -4163,7 +4164,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 98.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-98-1-0
 **Last Modified:** 2025-08-31T02:00:35+00:00
-**Scraped:** 2026-12-08T18:25:22.910798+00:00
+**Scraped:** 2026-12-09T20:42:11.970836+00:00
 
 Netskope Release Notes Hotfix Version 98.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 98.1.0
@@ -4180,7 +4181,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 99.0.8
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-99-0-8
 **Last Modified:** 2025-08-31T02:00:29+00:00
-**Scraped:** 2026-12-08T18:25:24.004133+00:00
+**Scraped:** 2026-12-09T20:42:13.351281+00:00
 
 Netskope Release Notes Hotfix Version 99.0.8 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 99.0.8
@@ -4195,7 +4196,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 97.1.5
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-97-1-5
 **Last Modified:** 2025-08-31T02:00:42+00:00
-**Scraped:** 2026-12-08T18:25:25.101020+00:00
+**Scraped:** 2026-12-09T20:42:14.418017+00:00
 
 Netskope Release Notes Hotfix Version 97.1.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.5
@@ -4209,7 +4210,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 97.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-97-1-0
 **Last Modified:** 2025-08-31T02:00:47+00:00
-**Scraped:** 2026-12-08T18:25:26.213332+00:00
+**Scraped:** 2026-12-09T20:42:15.500865+00:00
 
 Netskope Release Notes Hotfix Version 97.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.0
@@ -4241,7 +4242,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 103.0.0.7843
 **URL:** https://docs.netskope.com/en/fixed-issues-in-publisher-release-version-103-0-0-7843
 **Last Modified:** 2025-08-31T02:02:40+00:00
-**Scraped:** 2026-12-08T18:25:27.306963+00:00
+**Scraped:** 2026-12-09T20:42:16.563144+00:00
 
 Netskope Private Access Publisher Release Notes Version 103.0.0.7843 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 103.0.0.7843
@@ -4255,7 +4256,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6526
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-1-4-6526
 **Last Modified:** 2025-08-31T02:03:11+00:00
-**Scraped:** 2026-12-08T18:25:28.406258+00:00
+**Scraped:** 2026-12-09T20:42:17.627186+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6526 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6526
@@ -4269,7 +4270,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 104.0.0.7933
 **URL:** https://docs.netskope.com/en/fixed-issues-in-publisher-release-version-104-0-0-7933
 **Last Modified:** 2025-08-31T02:02:36+00:00
-**Scraped:** 2026-12-08T18:25:29.502594+00:00
+**Scraped:** 2026-12-09T20:42:18.688356+00:00
 
 Netskope Private Access Publisher Release Notes Version 104.0.0.7933 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 104.0.0.7933
@@ -4283,7 +4284,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6620
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-1-4-6620
 **Last Modified:** 2025-08-31T02:03:09+00:00
-**Scraped:** 2026-12-08T18:25:30.599403+00:00
+**Scraped:** 2026-12-09T20:42:19.773833+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6620 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6620
@@ -4296,7 +4297,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6431
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-1-4-6431
 **Last Modified:** 2025-08-31T02:03:14+00:00
-**Scraped:** 2026-12-08T18:25:31.695792+00:00
+**Scraped:** 2026-12-09T20:42:20.834939+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6431 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6431
@@ -4311,7 +4312,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 102.0.0.7784
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-102-0-0-7784
 **Last Modified:** 2025-08-31T02:02:47+00:00
-**Scraped:** 2026-12-08T18:25:32.788486+00:00
+**Scraped:** 2026-12-09T20:42:21.896790+00:00
 
 Netskope Private Access Publisher Release Notes Version 102.0.0.7784 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 102.0.0.7784
@@ -4325,7 +4326,7 @@ Fixed Issues
 ## Netskope Release Notes Version 100.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-100-0-0
 **Last Modified:** 2025-08-31T02:00:25+00:00
-**Scraped:** 2026-12-08T18:25:33.891295+00:00
+**Scraped:** 2026-12-09T20:42:22.967797+00:00
 
 Netskope Release Notes Version 100.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 100.0.0
@@ -4368,7 +4369,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6715
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-1-4-6715
 **Last Modified:** 2025-08-31T02:03:07+00:00
-**Scraped:** 2026-12-08T18:25:34.984893+00:00
+**Scraped:** 2026-12-09T20:42:24.033093+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6715 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6715
@@ -4381,8 +4382,9 @@ Fixed Issues
 ## Netskope Release Notes Version 102.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-102-0-0
 **Last Modified:** 2025-08-31T02:00:06+00:00
-**Scraped:** 2026-12-08T18:25:36.069361+00:00
+**Scraped:** 2026-12-09T20:42:25.103860+00:00
 
+Netskope Release Notes Version 102.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 102.0.0
 We are excited to announce our release 102.0.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Highlights
@@ -4434,7 +4436,7 @@ Known Issues
 ## Netskope Release Notes Version 101.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-101-0-0
 **Last Modified:** 2025-08-31T02:00:16+00:00
-**Scraped:** 2026-12-08T18:25:37.171476+00:00
+**Scraped:** 2026-12-09T20:42:26.193675+00:00
 
 Netskope Release Notes Version 101.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 101.0.0
@@ -4451,7 +4453,7 @@ Known Issues
 ## Netskope Release Notes Version 103.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-103-0-0
 **Last Modified:** 2025-08-31T01:59:55+00:00
-**Scraped:** 2026-12-08T18:25:38.275746+00:00
+**Scraped:** 2026-12-09T20:42:27.265417+00:00
 
 Netskope Release Notes Version 103.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 103.0.0
@@ -4468,7 +4470,7 @@ Known Issues
 ## Netskope Release Notes Version 104.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-104-0-0
 **Last Modified:** 2025-08-31T01:59:50+00:00
-**Scraped:** 2026-12-08T18:25:39.397773+00:00
+**Scraped:** 2026-12-09T20:42:28.336170+00:00
 
 Netskope Release Notes Version 104.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 104.0.0
@@ -4488,7 +4490,7 @@ Known Issues
 ## Netskope Release Notes Version 106.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-106-0-0
 **Last Modified:** 2025-08-31T01:59:20+00:00
-**Scraped:** 2026-12-08T18:25:40.501334+00:00
+**Scraped:** 2026-12-09T20:42:29.405478+00:00
 
 Netskope Release Notes Version 106.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 106.0.0
@@ -4516,7 +4518,7 @@ Known Issues
 ## Netskope Release Notes Version 105.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-105-0-0
 **Last Modified:** 2025-08-31T01:59:44+00:00
-**Scraped:** 2026-12-08T18:25:41.605758+00:00
+**Scraped:** 2026-12-09T20:42:30.472267+00:00
 
 Netskope Release Notes Version 105.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 105.0.0
@@ -4536,7 +4538,7 @@ Known Issues
 ## Netskope Release Notes Version 89.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-89-0-0
 **Last Modified:** 2025-08-31T02:01:52+00:00
-**Scraped:** 2026-12-08T18:25:42.711250+00:00
+**Scraped:** 2026-12-09T20:42:31.535226+00:00
 
 Netskope Release Notes Version 89.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 89.0.0
@@ -4580,7 +4582,7 @@ Fixed Issues
 ## Netskope Release Notes Version 93.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-93-0-0
 **Last Modified:** 2025-08-31T02:01:24+00:00
-**Scraped:** 2026-12-08T18:25:43.813896+00:00
+**Scraped:** 2026-12-09T20:42:32.600788+00:00
 
 Netskope Release Notes Version 93.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 93.0.0
@@ -4600,7 +4602,7 @@ Known Issues
 ## Netskope Release Notes Version 92.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-92-0-0
 **Last Modified:** 2025-08-31T02:01:31+00:00
-**Scraped:** 2026-12-08T18:25:44.915352+00:00
+**Scraped:** 2026-12-09T20:42:33.670115+00:00
 
 Netskope Release Notes Version 92.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 92.0.0
@@ -4625,7 +4627,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 95.0.0.7066
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-95-0-0-7066
 **Last Modified:** 2025-08-31T02:03:04+00:00
-**Scraped:** 2026-12-08T18:25:45.995769+00:00
+**Scraped:** 2026-12-09T20:42:34.730981+00:00
 
 Netskope Private Access Publisher Release Notes Version 95.0.0.7066 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 95.0.0.7066
@@ -4638,7 +4640,7 @@ Fixed Issues
 ## Netskope Release Notes Version 94.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-94-0-0
 **Last Modified:** 2025-08-31T02:01:18+00:00
-**Scraped:** 2026-12-08T18:25:47.188757+00:00
+**Scraped:** 2026-12-09T20:42:35.796786+00:00
 
 Netskope Release Notes Version 94.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 94.0.0
@@ -4673,7 +4675,7 @@ Known Issues
 ## Netskope Release Notes Version 91.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-91-0-0
 **Last Modified:** 2025-08-31T02:01:41+00:00
-**Scraped:** 2026-12-08T18:25:48.271505+00:00
+**Scraped:** 2026-12-09T20:42:36.872197+00:00
 
 Netskope Release Notes Version 91.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 91.0.0
@@ -4704,7 +4706,7 @@ Known Issues
 ## Netskope Release Notes Version 95.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-95-0-0
 **Last Modified:** 2025-08-31T02:01:11+00:00
-**Scraped:** 2026-12-08T18:25:49.371829+00:00
+**Scraped:** 2026-12-09T20:42:37.936800+00:00
 
 Netskope Release Notes Version 95.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 95.0.0
@@ -4725,7 +4727,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 96.0.0.7170
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-96-0-0-7170
 **Last Modified:** 2025-08-31T02:03:06+00:00
-**Scraped:** 2026-12-08T18:25:50.472357+00:00
+**Scraped:** 2026-12-09T20:42:38.997766+00:00
 
 Netskope Private Access Publisher Release Notes Version 96.0.0.7170 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 96.0.0.7170
@@ -4738,7 +4740,7 @@ Fixed Issues
 ## Netskope Release Notes Version 96.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-96-0-0
 **Last Modified:** 2025-08-31T02:00:58+00:00
-**Scraped:** 2026-12-08T18:25:51.575664+00:00
+**Scraped:** 2026-12-09T20:42:40.071030+00:00
 
 Netskope Release Notes Version 96.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 96.0.0
@@ -4770,7 +4772,7 @@ Known Issues
 ## Netskope Release Notes Version 97.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-97-0-0
 **Last Modified:** 2025-08-31T02:00:51+00:00
-**Scraped:** 2026-12-08T18:25:52.674312+00:00
+**Scraped:** 2026-12-09T20:42:41.139571+00:00
 
 Netskope Release Notes Version 97.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 97.0.0
@@ -4787,7 +4789,7 @@ Known Issues
 ## Netskope Release Notes Version 98.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-98-0-0
 **Last Modified:** 2025-08-31T02:00:39+00:00
-**Scraped:** 2026-12-08T18:25:53.780964+00:00
+**Scraped:** 2026-12-09T20:42:42.245436+00:00
 
 Netskope Release Notes Version 98.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 98.0.0
@@ -4810,7 +4812,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 98.1.0.7432
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-98-1-0-7432
 **Last Modified:** 2025-08-31T02:02:56+00:00
-**Scraped:** 2026-12-08T18:25:55.263980+00:00
+**Scraped:** 2026-12-09T20:42:43.307421+00:00
 
 Netskope Private Access Publisher Release Notes Version 98.1.0.7432 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 98.1.0.7432
@@ -4823,7 +4825,7 @@ Fixed Issues
 ## Netskope Release Notes Version 99.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-99-0-0
 **Last Modified:** 2025-08-31T02:00:32+00:00
-**Scraped:** 2026-12-08T18:25:57.544643+00:00
+**Scraped:** 2026-12-09T20:42:45.437305+00:00
 
 Netskope Release Notes Version 99.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 99.0.0
@@ -4844,7 +4846,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 100.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-100-1-0
 **Last Modified:** 2025-08-31T02:00:20+00:00
-**Scraped:** 2026-12-08T18:26:21.795056+00:00
+**Scraped:** 2026-12-09T20:43:08.987332+00:00
 
 Netskope Release Notes Hotfix Version 100.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 100.1.0
@@ -4861,7 +4863,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 101.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-101-1-0
 **Last Modified:** 2025-08-31T02:00:11+00:00
-**Scraped:** 2026-12-08T18:26:24.073959+00:00
+**Scraped:** 2026-12-09T20:43:11.124272+00:00
 
 Netskope Release Notes Hotfix Version 101.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 101.1.0
@@ -4877,7 +4879,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 102.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-102-1-0
 **Last Modified:** 2025-08-31T01:59:59+00:00
-**Scraped:** 2026-12-08T18:26:25.169233+00:00
+**Scraped:** 2026-12-09T20:43:12.187626+00:00
 
 Netskope Release Notes Hotfix Version 102.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 102.1.0
@@ -4894,7 +4896,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 105.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-105-1-0
 **Last Modified:** 2025-08-31T01:59:34+00:00
-**Scraped:** 2026-12-08T18:26:26.282643+00:00
+**Scraped:** 2026-12-09T20:43:13.260357+00:00
 
 Netskope Release Notes Hotfix Version 105.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.1.0
@@ -4917,7 +4919,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 91.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-91-1-0
 **Last Modified:** 2025-08-31T02:01:38+00:00
-**Scraped:** 2026-12-08T18:26:27.383844+00:00
+**Scraped:** 2026-12-09T20:43:14.648945+00:00
 
 Netskope Hotfix Release Notes Version 91.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 91.1.0
@@ -4934,7 +4936,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 90.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-90-1-0
 **Last Modified:** 2025-08-31T02:01:50+00:00
-**Scraped:** 2026-12-08T18:26:28.480088+00:00
+**Scraped:** 2026-12-09T20:43:15.715946+00:00
 
 Netskope Hotfix Release Notes Version 90.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 90.1.0
@@ -4962,7 +4964,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 92.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-92-1-0
 **Last Modified:** 2025-08-31T02:01:28+00:00
-**Scraped:** 2026-12-08T18:26:29.668378+00:00
+**Scraped:** 2026-12-09T20:43:16.780732+00:00
 
 Netskope Release Notes Hotfix Version 92.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 92.1.0
@@ -4979,7 +4981,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 95.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-95-1-0
 **Last Modified:** 2025-08-31T02:01:09+00:00
-**Scraped:** 2026-12-08T18:26:30.761840+00:00
+**Scraped:** 2026-12-09T20:43:17.843483+00:00
 
 Netskope Release Notes Hotfix Version 95.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.0
@@ -4996,8 +4998,9 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 95.1.2
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-95-1-2
 **Last Modified:** 2025-08-31T02:01:05+00:00
-**Scraped:** 2026-12-08T18:26:31.841687+00:00
+**Scraped:** 2026-12-09T20:43:18.910855+00:00
 
+Netskope Release Notes Hotfix Version 95.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.2
 We are excited to announce our release 95.1.2.981 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Notes Subscription
@@ -5012,7 +5015,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 98.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-98-1-0
 **Last Modified:** 2025-08-31T02:00:36+00:00
-**Scraped:** 2026-12-08T18:26:32.939022+00:00
+**Scraped:** 2026-12-09T20:43:19.973779+00:00
 
 Netskope Release Notes Hotfix Version 98.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 98.1.0
@@ -5029,7 +5032,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 94.0.0.6867
 **URL:** https://docs.netskope.com/en/known-issues-in-publisher-release-94-0-0-6867
 **Last Modified:** 2025-08-31T02:02:59+00:00
-**Scraped:** 2026-12-08T18:26:34.035360+00:00
+**Scraped:** 2026-12-09T20:43:21.023950+00:00
 
 Netskope Private Access Publisher Release Notes Version 94.0.0.6867 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 94.0.0.6867
@@ -5043,7 +5046,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 97.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-97-1-0
 **Last Modified:** 2025-08-31T02:00:48+00:00
-**Scraped:** 2026-12-08T18:26:35.137064+00:00
+**Scraped:** 2026-12-09T20:43:22.092587+00:00
 
 Netskope Release Notes Hotfix Version 97.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.0
@@ -5075,7 +5078,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6431
 **URL:** https://docs.netskope.com/en/known-issues-in-release-1-4-6431
 **Last Modified:** 2025-08-31T02:03:15+00:00
-**Scraped:** 2026-12-08T18:26:36.235211+00:00
+**Scraped:** 2026-12-09T20:43:23.156717+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6431 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6431
@@ -5090,7 +5093,7 @@ Known Issues
 ## Netskope Release Notes Version 101.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-101-0-0
 **Last Modified:** 2025-08-31T02:00:17+00:00
-**Scraped:** 2026-12-08T18:26:37.343488+00:00
+**Scraped:** 2026-12-09T20:43:24.212703+00:00
 
 Netskope Release Notes Version 101.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 101.0.0
@@ -5107,7 +5110,7 @@ Known Issues
 ## Netskope Release Notes Version 102.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-102-0-0
 **Last Modified:** 2025-08-31T02:00:08+00:00
-**Scraped:** 2026-12-08T18:26:38.428251+00:00
+**Scraped:** 2026-12-09T20:43:25.266886+00:00
 
 Netskope Release Notes Version 102.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 102.0.0
@@ -5161,7 +5164,7 @@ Known Issues
 ## Netskope Release Notes Version 100.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-100-0-0
 **Last Modified:** 2025-08-31T02:00:27+00:00
-**Scraped:** 2026-12-08T18:26:39.513911+00:00
+**Scraped:** 2026-12-09T20:43:26.321974+00:00
 
 Netskope Release Notes Version 100.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 100.0.0
@@ -5204,7 +5207,7 @@ Known Issues
 ## Netskope Release Notes Version 103.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-103-0-0
 **Last Modified:** 2025-08-31T01:59:56+00:00
-**Scraped:** 2026-12-08T18:26:40.627167+00:00
+**Scraped:** 2026-12-09T20:43:27.372977+00:00
 
 Netskope Release Notes Version 103.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 103.0.0
@@ -5221,7 +5224,7 @@ Known Issues
 ## Netskope Release Notes Version 104.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-104-0-0
 **Last Modified:** 2025-08-31T01:59:51+00:00
-**Scraped:** 2026-12-08T18:26:41.731420+00:00
+**Scraped:** 2026-12-09T20:43:28.446418+00:00
 
 Netskope Release Notes Version 104.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 104.0.0
@@ -5241,7 +5244,7 @@ Known Issues
 ## Netskope Release Notes Version 105.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-105-0-0
 **Last Modified:** 2025-08-31T01:59:45+00:00
-**Scraped:** 2026-12-08T18:26:42.861444+00:00
+**Scraped:** 2026-12-09T20:43:29.498391+00:00
 
 Netskope Release Notes Version 105.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 105.0.0
@@ -5261,7 +5264,7 @@ Known Issues
 ## Netskope Release Notes Version 106.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-106-0-0
 **Last Modified:** 2025-08-31T01:59:21+00:00
-**Scraped:** 2026-12-08T18:26:43.962030+00:00
+**Scraped:** 2026-12-09T20:43:30.564678+00:00
 
 Netskope Release Notes Version 106.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 106.0.0
@@ -5289,7 +5292,7 @@ Known Issues
 ## Netskope Release Notes Version 92.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-92-0-0
 **Last Modified:** 2025-08-31T02:01:33+00:00
-**Scraped:** 2026-12-08T18:26:45.068757+00:00
+**Scraped:** 2026-12-09T20:43:31.634876+00:00
 
 Netskope Release Notes Version 92.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 92.0.0
@@ -5314,7 +5317,7 @@ Known Issues
 ## Netskope Release Notes Version 91.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-91-0-0
 **Last Modified:** 2025-08-31T02:01:42+00:00
-**Scraped:** 2026-12-08T18:26:46.171957+00:00
+**Scraped:** 2026-12-09T20:43:32.703714+00:00
 
 Netskope Release Notes Version 91.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 91.0.0
@@ -5345,7 +5348,7 @@ Known Issues
 ## Netskope Release Notes Version 94.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-94-0-0
 **Last Modified:** 2025-08-31T02:01:18+00:00
-**Scraped:** 2026-12-08T18:26:47.275883+00:00
+**Scraped:** 2026-12-09T20:43:33.778462+00:00
 
 Netskope Release Notes Version 94.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 94.0.0
@@ -5380,7 +5383,7 @@ Known Issues
 ## Netskope Release Notes Version 93.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-93-0-0
 **Last Modified:** 2025-08-31T02:01:24+00:00
-**Scraped:** 2026-12-08T18:26:48.374368+00:00
+**Scraped:** 2026-12-09T20:43:34.840989+00:00
 
 Netskope Release Notes Version 93.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 93.0.0
@@ -5400,7 +5403,7 @@ Known Issues
 ## Netskope Release Notes Version 97.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-97-0-0
 **Last Modified:** 2025-08-31T02:00:52+00:00
-**Scraped:** 2026-12-08T18:26:49.455746+00:00
+**Scraped:** 2026-12-09T20:43:35.891907+00:00
 
 Netskope Release Notes Version 97.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 97.0.0
@@ -5417,7 +5420,7 @@ Known Issues
 ## Netskope Release Notes Version 98.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-98-0-0
 **Last Modified:** 2025-08-31T02:00:40+00:00
-**Scraped:** 2026-12-08T18:26:50.555942+00:00
+**Scraped:** 2026-12-09T20:43:36.942759+00:00
 
 Netskope Release Notes Version 98.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 98.0.0
@@ -5440,7 +5443,7 @@ Known Issues
 ## Netskope Release Notes Version 96.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-96-0-0
 **Last Modified:** 2025-08-31T02:00:59+00:00
-**Scraped:** 2026-12-08T18:26:51.664421+00:00
+**Scraped:** 2026-12-09T20:43:38.012019+00:00
 
 Netskope Release Notes Version 96.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 96.0.0
@@ -5472,7 +5475,7 @@ Known Issues
 ## Netskope Cloud Exchange Release Notes Version 3.0.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-0-0
 **Last Modified:** 2025-08-31T02:04:22+00:00
-**Scraped:** 2026-12-08T18:26:52.760833+00:00
+**Scraped:** 2026-12-09T20:43:39.079409+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.0.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.0.0
@@ -5483,7 +5486,7 @@ What's New
 ## Netskope Cloud Exchange Release Notes Version 2.0.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-2-0-0
 **Last Modified:** 2025-08-31T02:04:23+00:00
-**Scraped:** 2026-12-08T18:26:53.855420+00:00
+**Scraped:** 2026-12-09T20:43:40.141290+00:00
 
 Netskope Cloud Exchange Release Notes Version 2.0.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 2.0.0
@@ -5494,7 +5497,7 @@ What's New
 ## Netskope Release Notes Version 99.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-99-0-0
 **Last Modified:** 2025-08-31T02:00:33+00:00
-**Scraped:** 2026-12-08T18:26:55.036641+00:00
+**Scraped:** 2026-12-09T20:43:41.195574+00:00
 
 Netskope Release Notes Version 99.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 99.0.0
@@ -5515,7 +5518,7 @@ Known Issues
 ## Netskope Cloud Exchange Release Notes Version 3.1.3
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-1-3
 **Last Modified:** 2025-08-31T02:04:19+00:00
-**Scraped:** 2026-12-08T18:26:56.220935+00:00
+**Scraped:** 2026-12-09T20:43:42.245742+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.1.3 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.1.3
@@ -5526,7 +5529,7 @@ What's New
 ## Netskope Cloud Exchange Release Notes Version 3.1.2
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-1-2
 **Last Modified:** 2025-08-31T02:04:14+00:00
-**Scraped:** 2026-12-08T18:26:57.317955+00:00
+**Scraped:** 2026-12-09T20:43:43.296265+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.1.2 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.1.2
@@ -5537,7 +5540,7 @@ What's New
 ## Netskope Cloud Exchange Release Notes Version 3.1.5
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-1-5
 **Last Modified:** 2025-08-31T02:04:17+00:00
-**Scraped:** 2026-12-08T18:26:58.415788+00:00
+**Scraped:** 2026-12-09T20:43:44.345274+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.1.5 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.1.5
@@ -5549,7 +5552,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 3.2.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-2-0
 **Last Modified:** 2025-08-31T02:04:13+00:00
-**Scraped:** 2026-12-08T18:26:59.509505+00:00
+**Scraped:** 2026-12-09T20:43:45.413439+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.2.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.2.0
@@ -5561,7 +5564,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 3.1.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-1-0
 **Last Modified:** 2025-08-31T02:04:20+00:00
-**Scraped:** 2026-12-08T18:27:00.609691+00:00
+**Scraped:** 2026-12-09T20:43:46.489859+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.1.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.1.0
@@ -5572,7 +5575,7 @@ What's New
 ## Netskope Cloud Exchange Release Notes Version 3.3.1
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-3-1
 **Last Modified:** 2025-08-31T02:04:07+00:00
-**Scraped:** 2026-12-08T18:27:01.750401+00:00
+**Scraped:** 2026-12-09T20:43:47.561739+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.3.1 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.3.1
@@ -5585,7 +5588,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 3.3.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-3-0
 **Last Modified:** 2025-08-31T02:04:10+00:00
-**Scraped:** 2026-12-08T18:27:02.844053+00:00
+**Scraped:** 2026-12-09T20:43:48.630586+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.3.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.3.0
@@ -5598,7 +5601,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 3.4.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-4-0
 **Last Modified:** 2025-08-31T02:04:02+00:00
-**Scraped:** 2026-12-08T18:27:03.957868+00:00
+**Scraped:** 2026-12-09T20:43:49.699905+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.4.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.4.0
@@ -5669,7 +5672,7 @@ cloud_exchange_core
 ## Netskope Cloud Exchange Release Notes Version 4.0.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-4-0-0
 **Last Modified:** 2025-08-31T02:04:01+00:00
-**Scraped:** 2026-12-08T18:27:05.058304+00:00
+**Scraped:** 2026-12-09T20:43:50.765115+00:00
 
 Netskope Cloud Exchange Release Notes Version 4.0.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 4.0.0
@@ -5713,7 +5716,7 @@ The Extra Large profile has performance issues that are under investigation.
 ## Netskope Cloud Exchange Release Notes Version 3.3.3
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-3-3-3
 **Last Modified:** 2025-08-31T02:04:04+00:00
-**Scraped:** 2026-12-08T18:27:06.144732+00:00
+**Scraped:** 2026-12-09T20:43:51.852803+00:00
 
 Netskope Cloud Exchange Release Notes Version 3.3.3 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 3.3.3
@@ -5778,7 +5781,7 @@ If CE is installed on a RHEL host, it can not be configured within podman to alw
 ## Netskope Cloud Exchange Release Notes Version 4.2.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-4-2-0
 **Last Modified:** 2025-08-31T02:03:59+00:00
-**Scraped:** 2026-12-08T18:27:07.345144+00:00
+**Scraped:** 2026-12-09T20:43:52.924387+00:00
 
 Netskope Cloud Exchange Release Notes Version 4.2.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 4.2.0
@@ -5838,9 +5841,8 @@ Workaround
 ## Netskope Cloud Exchange Release Notes Version 4.1.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-4-1-0
 **Last Modified:** 2025-08-31T02:03:59+00:00
-**Scraped:** 2026-12-08T18:27:08.456846+00:00
+**Scraped:** 2026-12-09T20:43:53.997767+00:00
 
-Netskope Cloud Exchange Release Notes Version 4.1.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 4.1.0
 GA Release Date: February 14, 2023
 We are excited to announce our Cloud Exchange 4.1.0 updates! Get the latest features, issues fixed, and other updates in this release.
@@ -5912,7 +5914,7 @@ will have no impact on the functionality. Page Size global setting is to be depr
 ## Netskope Digital Experience Management Release Notes for February 2023
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-february-2023
 **Last Modified:** 2025-08-31T02:03:28+00:00
-**Scraped:** 2026-12-08T18:27:09.556820+00:00
+**Scraped:** 2026-12-09T20:43:55.047457+00:00
 
 Netskope Digital Experience Management Release Notes for February 2023 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for February 2023
@@ -5930,7 +5932,7 @@ tunnels. This will provide Netskope customers with visibility into the throughpu
 ## Netskope Digital Experience Management Release Notes for March 2023
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-march-2023
 **Last Modified:** 2025-08-31T02:03:24+00:00
-**Scraped:** 2026-12-08T18:27:10.650538+00:00
+**Scraped:** 2026-12-09T20:43:56.114814+00:00
 
 Netskope Digital Experience Management Release Notes for March 2023 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for March 2023
@@ -5946,7 +5948,7 @@ You can safely ignore the message “We seem to be experiencing some issues curr
 ## Netskope Hotfix Release Notes Version 88.1.0
 **URL:** https://docs.netskope.com/en/netskope-hotfix-release-notes-version-88-1-0
 **Last Modified:** 2025-08-31T09:59:53+00:00
-**Scraped:** 2026-12-08T18:27:12.831007+00:00
+**Scraped:** 2026-12-09T20:43:58.238921+00:00
 
 Netskope Hotfix Release Notes Version 88.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 88.1.0
@@ -5996,7 +5998,7 @@ Fixed Issues
 ## Netskope Hotfix Release Notes Version 90.1.0
 **URL:** https://docs.netskope.com/en/netskope-hotfix-release-notes-version-90-1-0
 **Last Modified:** 2025-08-31T09:59:52+00:00
-**Scraped:** 2026-12-08T18:27:13.912813+00:00
+**Scraped:** 2026-12-09T20:43:59.288935+00:00
 
 Netskope Hotfix Release Notes Version 90.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 90.1.0
@@ -6024,7 +6026,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 91.1.0
 **URL:** https://docs.netskope.com/en/netskope-hotfix-release-notes-version-91-1-0
 **Last Modified:** 2025-08-31T09:59:49+00:00
-**Scraped:** 2026-12-08T18:27:15.008131+00:00
+**Scraped:** 2026-12-09T20:44:00.370342+00:00
 
 Netskope Hotfix Release Notes Version 91.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 91.1.0
@@ -6041,8 +6043,9 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 91.2.0
 **URL:** https://docs.netskope.com/en/netskope-hotfix-release-notes-version-91-2-0
 **Last Modified:** 2025-08-31T09:59:48+00:00
-**Scraped:** 2026-12-08T18:27:16.101898+00:00
+**Scraped:** 2026-12-09T20:44:01.430770+00:00
 
+Netskope Hotfix Release Notes Version 91.2.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 91.2.0
 We are excited to announce our hotfix release 91.2.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Notes Subscription
@@ -6055,7 +6058,7 @@ Fixed Issues
 ## Netskope IoT Security Release Notes in 2022
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-2022
 **Last Modified:** 2025-08-31T02:05:20+00:00
-**Scraped:** 2026-12-08T18:27:17.183626+00:00
+**Scraped:** 2026-12-09T20:44:02.501948+00:00
 
 Netskope IoT Security Release Notes in 2022 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in 2022
@@ -6071,7 +6074,7 @@ Fixed Issues
 ## Netskope IoT Security Release Notes in Version 23.03
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-03
 **Last Modified:** 2025-08-31T02:05:10+00:00
-**Scraped:** 2026-12-08T18:27:18.265805+00:00
+**Scraped:** 2026-12-09T20:44:03.552365+00:00
 
 Netskope IoT Security Release Notes in Version 23.03 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.03
@@ -6087,7 +6090,7 @@ Fixed Issues
 ## Netskope IoT Security Release Notes in Version 23.01
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-01
 **Last Modified:** 2025-08-31T02:05:18+00:00
-**Scraped:** 2026-12-08T18:27:19.370577+00:00
+**Scraped:** 2026-12-09T20:44:04.607081+00:00
 
 Netskope IoT Security Release Notes in Version 23.01 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.01
@@ -6103,7 +6106,7 @@ Fixed Issues
 ## Netskope IoT Security Release Notes in Version 23.04
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-04
 **Last Modified:** 2025-08-31T02:05:05+00:00
-**Scraped:** 2026-12-08T18:27:20.472692+00:00
+**Scraped:** 2026-12-09T20:44:05.671360+00:00
 
 Netskope IoT Security Release Notes in Version 23.04 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.04
@@ -6118,7 +6121,7 @@ What's New
 ## Netskope IoT Security Release Notes in Version 23.02
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-02
 **Last Modified:** 2025-08-31T02:05:15+00:00
-**Scraped:** 2026-12-08T18:27:21.566660+00:00
+**Scraped:** 2026-12-09T20:44:06.737938+00:00
 
 Netskope IoT Security Release Notes in Version 23.02 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.02
@@ -6134,7 +6137,7 @@ Fixed Issues
 ## Netskope IoT Security Release Notes in Version 23.05
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-05
 **Last Modified:** 2025-08-31T02:05:01+00:00
-**Scraped:** 2026-12-08T18:27:22.664926+00:00
+**Scraped:** 2026-12-09T20:44:07.805564+00:00
 
 Netskope IoT Security Release Notes in Version 23.05 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.05
@@ -6150,7 +6153,7 @@ Fixed Issues
 ## Netskope IoT Security Release Notes in Version 23.06
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-06
 **Last Modified:** 2025-08-31T02:04:58+00:00
-**Scraped:** 2026-12-08T18:27:25.929207+00:00
+**Scraped:** 2026-12-09T20:44:10.986600+00:00
 
 Netskope IoT Security Release Notes in Version 23.06 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.06
@@ -6165,7 +6168,7 @@ What's New
 ## Netskope Release Notes Version 100.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-version-100-0-0
 **Last Modified:** 2025-08-31T09:59:30+00:00
-**Scraped:** 2026-12-08T18:27:43.586637+00:00
+**Scraped:** 2026-12-09T20:44:28.254191+00:00
 
 Netskope Release Notes Version 100.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 100.0.0
@@ -6208,7 +6211,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 105.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-105-1-0
 **Last Modified:** 2025-08-31T09:59:17+00:00
-**Scraped:** 2026-12-08T18:27:44.686461+00:00
+**Scraped:** 2026-12-09T20:44:29.319401+00:00
 
 Netskope Release Notes Hotfix Version 105.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.1.0
@@ -6231,7 +6234,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 104.0.12
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-104-0-12
 **Last Modified:** 2025-08-31T09:59:21+00:00
-**Scraped:** 2026-12-08T18:27:45.781271+00:00
+**Scraped:** 2026-12-09T20:44:30.383628+00:00
 
 Netskope Release Notes Hotfix Version 104.0.12 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 104.0.12
@@ -6249,7 +6252,7 @@ Fixed Issues
 ## Netskope Release Notes Version 101.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-version-101-0-0
 **Last Modified:** 2025-08-31T09:59:29+00:00
-**Scraped:** 2026-12-08T18:27:46.882970+00:00
+**Scraped:** 2026-12-09T20:44:31.453027+00:00
 
 Netskope Release Notes Version 101.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 101.0.0
@@ -6266,7 +6269,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 92.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-92-1-0
 **Last Modified:** 2025-08-31T09:59:46+00:00
-**Scraped:** 2026-12-08T18:27:47.978881+00:00
+**Scraped:** 2026-12-09T20:44:32.519565+00:00
 
 Netskope Release Notes Hotfix Version 92.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 92.1.0
@@ -6283,7 +6286,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 105.0.3
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-105-0-3
 **Last Modified:** 2025-08-31T09:59:19+00:00
-**Scraped:** 2026-12-08T18:27:49.061024+00:00
+**Scraped:** 2026-12-09T20:44:33.586075+00:00
 
 Netskope Release Notes Hotfix Version 105.0.3 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.0.3
@@ -6301,7 +6304,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 101.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-101-1-0
 **Last Modified:** 2025-08-31T09:59:27+00:00
-**Scraped:** 2026-12-08T18:27:50.159921+00:00
+**Scraped:** 2026-12-09T20:44:34.650751+00:00
 
 Netskope Release Notes Hotfix Version 101.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 101.1.0
@@ -6317,7 +6320,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 102.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-102-1-0
 **Last Modified:** 2025-08-31T09:59:25+00:00
-**Scraped:** 2026-12-08T18:27:51.239923+00:00
+**Scraped:** 2026-12-09T20:44:35.712621+00:00
 
 Netskope Release Notes Hotfix Version 102.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 102.1.0
@@ -6334,7 +6337,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 100.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-100-1-0
 **Last Modified:** 2025-08-31T09:59:30+00:00
-**Scraped:** 2026-12-08T18:27:52.337875+00:00
+**Scraped:** 2026-12-09T20:44:36.782360+00:00
 
 Netskope Release Notes Hotfix Version 100.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 100.1.0
@@ -6351,7 +6354,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 93.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-93-1-0
 **Last Modified:** 2025-08-31T09:59:44+00:00
-**Scraped:** 2026-12-08T18:27:53.417289+00:00
+**Scraped:** 2026-12-09T20:44:37.843944+00:00
 
 Netskope Release Notes Hotfix Version 93.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 93.1.0
@@ -6367,7 +6370,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 94.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-94-1-0
 **Last Modified:** 2025-08-31T09:59:43+00:00
-**Scraped:** 2026-12-08T18:27:54.798801+00:00
+**Scraped:** 2026-12-09T20:44:38.905189+00:00
 
 Netskope Release Notes Hotfix Version 94.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 94.1.0
@@ -6383,7 +6386,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 95.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-95-1-0
 **Last Modified:** 2025-08-31T09:59:41+00:00
-**Scraped:** 2026-12-08T18:27:55.896803+00:00
+**Scraped:** 2026-12-09T20:44:39.969839+00:00
 
 Netskope Release Notes Hotfix Version 95.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.0
@@ -6400,7 +6403,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 95.1.2
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-95-1-2
 **Last Modified:** 2025-08-31T09:59:40+00:00
-**Scraped:** 2026-12-08T18:27:56.977004+00:00
+**Scraped:** 2026-12-09T20:44:41.037390+00:00
 
 Netskope Release Notes Hotfix Version 95.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.2
@@ -6417,7 +6420,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 96.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-96-1-0
 **Last Modified:** 2025-08-31T09:59:38+00:00
-**Scraped:** 2026-12-08T18:27:58.072211+00:00
+**Scraped:** 2026-12-09T20:44:42.105535+00:00
 
 Netskope Release Notes Hotfix Version 96.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 96.1.0
@@ -6433,7 +6436,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 99.0.8
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-99-0-8
 **Last Modified:** 2025-08-31T09:59:31+00:00
-**Scraped:** 2026-12-08T18:27:59.182336+00:00
+**Scraped:** 2026-12-09T20:44:43.176343+00:00
 
 Netskope Release Notes Hotfix Version 99.0.8 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 99.0.8
@@ -6448,7 +6451,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 97.1.5
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-97-1-5
 **Last Modified:** 2025-08-31T09:59:35+00:00
-**Scraped:** 2026-12-08T18:28:00.279226+00:00
+**Scraped:** 2026-12-09T20:44:44.237160+00:00
 
 Netskope Release Notes Hotfix Version 97.1.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.5
@@ -6462,7 +6465,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 97.1.3
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-97-1-3
 **Last Modified:** 2025-08-31T09:59:35+00:00
-**Scraped:** 2026-12-08T18:28:01.397556+00:00
+**Scraped:** 2026-12-09T20:44:45.302688+00:00
 
 Netskope Release Notes Hotfix Version 97.1.3 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.3
@@ -6477,7 +6480,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 98.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-98-1-0
 **Last Modified:** 2025-08-31T09:59:33+00:00
-**Scraped:** 2026-12-08T18:28:02.588722+00:00
+**Scraped:** 2026-12-09T20:44:46.367554+00:00
 
 Netskope Release Notes Hotfix Version 98.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 98.1.0
@@ -6494,8 +6497,9 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 97.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-97-1-0
 **Last Modified:** 2025-08-31T09:59:36+00:00
-**Scraped:** 2026-12-08T18:28:03.702446+00:00
+**Scraped:** 2026-12-09T20:44:47.434962+00:00
 
+Netskope Release Notes Hotfix Version 97.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.0
 We are excited to announce our release 97.1.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Notes Subscription
@@ -6525,8 +6529,9 @@ Known Issues
 ## Netskope Release Notes Version 106.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-106-0-0
 **Last Modified:** 2025-08-31T09:59:14+00:00
-**Scraped:** 2026-12-08T18:28:04.784813+00:00
+**Scraped:** 2026-12-09T20:44:48.486127+00:00
 
+Netskope Release Notes Version 106.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 106.0.0
 Published on: July 6
 th
@@ -6552,8 +6557,9 @@ Known Issues
 ## Netskope Release Notes Version 102.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-102-0-0
 **Last Modified:** 2025-08-31T09:59:26+00:00
-**Scraped:** 2026-12-08T18:28:05.870930+00:00
+**Scraped:** 2026-12-09T20:44:49.540791+00:00
 
+Netskope Release Notes Version 102.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 102.0.0
 We are excited to announce our release 102.0.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Highlights
@@ -6605,7 +6611,7 @@ Known Issues
 ## Netskope Release Notes Version 103.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-103-0-0
 **Last Modified:** 2025-08-31T09:59:24+00:00
-**Scraped:** 2026-12-08T18:28:06.968991+00:00
+**Scraped:** 2026-12-09T20:44:50.606542+00:00
 
 Netskope Release Notes Version 103.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 103.0.0
@@ -6622,7 +6628,7 @@ Known Issues
 ## Netskope Release Notes Version 104.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-104-0-0
 **Last Modified:** 2025-08-31T09:59:23+00:00
-**Scraped:** 2026-12-08T18:28:08.051345+00:00
+**Scraped:** 2026-12-09T20:44:51.657523+00:00
 
 Netskope Release Notes Version 104.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 104.0.0
@@ -6642,7 +6648,7 @@ Known Issues
 ## Netskope Release Notes Version 105.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-105-0-0
 **Last Modified:** 2025-08-31T09:59:20+00:00
-**Scraped:** 2026-12-08T18:28:09.133468+00:00
+**Scraped:** 2026-12-09T20:44:52.726262+00:00
 
 Netskope Release Notes Version 105.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 105.0.0
@@ -6662,7 +6668,7 @@ Known Issues
 ## Netskope Release Notes Version 89.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-89-0-0
 **Last Modified:** 2025-08-31T09:59:52+00:00
-**Scraped:** 2026-12-08T18:28:10.237929+00:00
+**Scraped:** 2026-12-09T20:44:53.805938+00:00
 
 Netskope Release Notes Version 89.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 89.0.0
@@ -6706,7 +6712,7 @@ Fixed Issues
 ## Netskope Release Notes Version 91.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-91-0-0
 **Last Modified:** 2025-08-31T09:59:50+00:00
-**Scraped:** 2026-12-08T18:28:11.328286+00:00
+**Scraped:** 2026-12-09T20:44:54.873280+00:00
 
 Netskope Release Notes Version 91.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 91.0.0
@@ -6737,7 +6743,7 @@ Known Issues
 ## Netskope Release Notes Version 92.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-92-0-0
 **Last Modified:** 2025-08-31T09:59:47+00:00
-**Scraped:** 2026-12-08T18:28:12.437778+00:00
+**Scraped:** 2026-12-09T20:44:55.943283+00:00
 
 Netskope Release Notes Version 92.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 92.0.0
@@ -6762,7 +6768,7 @@ Known Issues
 ## Netskope Release Notes Version 93.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-93-0-0
 **Last Modified:** 2025-08-31T09:59:45+00:00
-**Scraped:** 2026-12-08T18:28:13.627190+00:00
+**Scraped:** 2026-12-09T20:44:57.010640+00:00
 
 Netskope Release Notes Version 93.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 93.0.0
@@ -6782,7 +6788,7 @@ Known Issues
 ## Netskope Release Notes Version 94.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-94-0-0
 **Last Modified:** 2025-08-31T09:59:44+00:00
-**Scraped:** 2026-12-08T18:28:14.762220+00:00
+**Scraped:** 2026-12-09T20:44:58.076662+00:00
 
 Netskope Release Notes Version 94.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 94.0.0
@@ -6817,7 +6823,7 @@ Known Issues
 ## Netskope Release Notes Version 96.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-96-0-0
 **Last Modified:** 2025-08-31T09:59:39+00:00
-**Scraped:** 2026-12-08T18:28:15.846792+00:00
+**Scraped:** 2026-12-09T20:44:59.148646+00:00
 
 Netskope Release Notes Version 96.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 96.0.0
@@ -6849,7 +6855,7 @@ Known Issues
 ## Netskope Release Notes Version 95.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-95-0-0
 **Last Modified:** 2025-08-31T09:59:42+00:00
-**Scraped:** 2026-12-08T18:28:16.928960+00:00
+**Scraped:** 2026-12-09T20:45:00.223977+00:00
 
 Netskope Release Notes Version 95.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 95.0.0
@@ -6870,7 +6876,7 @@ Fixed Issues
 ## Netskope Release Notes Version 99.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-99-0-0
 **Last Modified:** 2025-08-31T09:59:32+00:00
-**Scraped:** 2026-12-08T18:28:18.027111+00:00
+**Scraped:** 2026-12-09T20:45:01.304733+00:00
 
 Netskope Release Notes Version 99.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 99.0.0
@@ -6891,7 +6897,7 @@ Known Issues
 ## Netskope Release Notes Version 98.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-98-0-0
 **Last Modified:** 2025-08-31T09:59:34+00:00
-**Scraped:** 2026-12-08T18:28:19.127127+00:00
+**Scraped:** 2026-12-09T20:45:02.375386+00:00
 
 Netskope Release Notes Version 98.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 98.0.0
@@ -6914,7 +6920,7 @@ Known Issues
 ## Netskope Release Notes Version 97.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-97-0-0
 **Last Modified:** 2025-08-31T09:59:37+00:00
-**Scraped:** 2026-12-08T18:28:20.211725+00:00
+**Scraped:** 2026-12-09T20:45:03.446860+00:00
 
 Netskope Release Notes Version 97.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 97.0.0
@@ -6931,7 +6937,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 100.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-100-1-0
 **Last Modified:** 2025-08-31T02:00:19+00:00
-**Scraped:** 2026-12-08T18:28:38.792382+00:00
+**Scraped:** 2026-12-09T20:45:22.020723+00:00
 
 Netskope Release Notes Hotfix Version 100.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 100.1.0
@@ -6948,7 +6954,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 102.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-102-1-0
 **Last Modified:** 2025-08-31T01:59:57+00:00
-**Scraped:** 2026-12-08T18:28:39.903543+00:00
+**Scraped:** 2026-12-09T20:45:23.100426+00:00
 
 Netskope Release Notes Hotfix Version 102.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 102.1.0
@@ -6965,7 +6971,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 88.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-88-1-0
 **Last Modified:** 2025-08-31T02:01:55+00:00
-**Scraped:** 2026-12-08T18:28:42.084452+00:00
+**Scraped:** 2026-12-09T20:45:25.236420+00:00
 
 Netskope Hotfix Release Notes Version 88.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 88.1.0
@@ -7015,7 +7021,7 @@ Fixed Issues
 ## Netskope Hotfix Release Notes Version 90.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-90-1-0
 **Last Modified:** 2025-08-31T02:01:47+00:00
-**Scraped:** 2026-12-08T18:28:43.180695+00:00
+**Scraped:** 2026-12-09T20:45:26.302632+00:00
 
 Netskope Hotfix Release Notes Version 90.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 90.1.0
@@ -7043,7 +7049,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 92.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-92-1-0
 **Last Modified:** 2025-08-31T02:01:26+00:00
-**Scraped:** 2026-12-08T18:28:44.265575+00:00
+**Scraped:** 2026-12-09T20:45:27.372490+00:00
 
 Netskope Release Notes Hotfix Version 92.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 92.1.0
@@ -7060,7 +7066,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 105.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-105-1-0
 **Last Modified:** 2025-08-31T01:59:32+00:00
-**Scraped:** 2026-12-08T18:28:45.359525+00:00
+**Scraped:** 2026-12-09T20:45:28.440664+00:00
 
 Netskope Release Notes Hotfix Version 105.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.1.0
@@ -7083,7 +7089,7 @@ Known Issues
 ## Netskope Hotfix Release Notes Version 91.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-91-1-0
 **Last Modified:** 2025-08-31T02:01:36+00:00
-**Scraped:** 2026-12-08T18:28:46.441993+00:00
+**Scraped:** 2026-12-09T20:45:29.491214+00:00
 
 Netskope Hotfix Release Notes Version 91.1.0 - Netskope Technical Documentation
 Netskope Hotfix Release Notes Version 91.1.0
@@ -7100,7 +7106,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 94.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-94-1-0
 **Last Modified:** 2025-08-31T02:01:13+00:00
-**Scraped:** 2026-12-08T18:28:47.537140+00:00
+**Scraped:** 2026-12-09T20:45:30.557316+00:00
 
 Netskope Release Notes Hotfix Version 94.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 94.1.0
@@ -7116,7 +7122,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 93.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-93-1-0
 **Last Modified:** 2025-08-31T02:01:20+00:00
-**Scraped:** 2026-12-08T18:28:48.619378+00:00
+**Scraped:** 2026-12-09T20:45:31.622913+00:00
 
 Netskope Release Notes Hotfix Version 93.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 93.1.0
@@ -7132,7 +7138,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 95.1.2
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-95-1-2
 **Last Modified:** 2025-08-31T02:01:02+00:00
-**Scraped:** 2026-12-08T18:28:49.701377+00:00
+**Scraped:** 2026-12-09T20:45:32.685400+00:00
 
 Netskope Release Notes Hotfix Version 95.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.2
@@ -7149,7 +7155,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 96.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-96-1-0
 **Last Modified:** 2025-08-31T02:00:53+00:00
-**Scraped:** 2026-12-08T18:28:50.797152+00:00
+**Scraped:** 2026-12-09T20:45:33.751248+00:00
 
 Netskope Release Notes Hotfix Version 96.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 96.1.0
@@ -7165,7 +7171,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 95.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-95-1-0
 **Last Modified:** 2025-08-31T02:01:06+00:00
-**Scraped:** 2026-12-08T18:28:51.892388+00:00
+**Scraped:** 2026-12-09T20:45:34.825372+00:00
 
 Netskope Release Notes Hotfix Version 95.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 95.1.0
@@ -7182,7 +7188,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 101.0.0.7619
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-101-0-0-7619
 **Last Modified:** 2025-08-31T02:02:50+00:00
-**Scraped:** 2026-12-08T18:28:52.984277+00:00
+**Scraped:** 2026-12-09T20:45:35.901115+00:00
 
 Netskope Private Access Publisher Release Notes Version 101.0.0.7619 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 101.0.0.7619
@@ -7195,7 +7201,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 94.0.0.6867
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-94-0-0-6867
 **Last Modified:** 2025-08-31T02:02:58+00:00
-**Scraped:** 2026-12-08T18:28:54.068402+00:00
+**Scraped:** 2026-12-09T20:45:36.986805+00:00
 
 Netskope Private Access Publisher Release Notes Version 94.0.0.6867 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 94.0.0.6867
@@ -7209,8 +7215,9 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 98.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-98-1-0
 **Last Modified:** 2025-08-31T02:00:34+00:00
-**Scraped:** 2026-12-08T18:28:55.366621+00:00
+**Scraped:** 2026-12-09T20:45:38.052475+00:00
 
+Netskope Release Notes Hotfix Version 98.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 98.1.0
 We are excited to announce our release 98.1.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Notes Subscription
@@ -7225,7 +7232,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 97.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-97-1-0
 **Last Modified:** 2025-08-31T02:00:46+00:00
-**Scraped:** 2026-12-08T18:28:56.450143+00:00
+**Scraped:** 2026-12-09T20:45:39.120367+00:00
 
 Netskope Release Notes Hotfix Version 97.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.0
@@ -7257,7 +7264,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 97.1.3
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-97-1-3
 **Last Modified:** 2025-08-31T02:00:43+00:00
-**Scraped:** 2026-12-08T18:28:57.532165+00:00
+**Scraped:** 2026-12-09T20:45:40.186845+00:00
 
 Netskope Release Notes Hotfix Version 97.1.3 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 97.1.3
@@ -7272,7 +7279,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 99.0.0.7505
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-99-0-0-7505
 **Last Modified:** 2025-08-31T02:02:53+00:00
-**Scraped:** 2026-12-08T18:28:58.613923+00:00
+**Scraped:** 2026-12-09T20:45:41.249865+00:00
 
 Netskope Private Access Publisher Release Notes Version 99.0.0.7505 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 99.0.0.7505
@@ -7285,7 +7292,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 97.0.0.7294
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-97-0-0-7294
 **Last Modified:** 2025-08-31T02:03:02+00:00
-**Scraped:** 2026-12-08T18:28:59.717742+00:00
+**Scraped:** 2026-12-09T20:45:42.311737+00:00
 
 Netskope Private Access Publisher Release Notes Version 97.0.0.7294 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 97.0.0.7294
@@ -7298,7 +7305,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 102.0.0.7784
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-version-102-0-0-7784
 **Last Modified:** 2025-08-31T02:02:46+00:00
-**Scraped:** 2026-12-08T18:29:00.903351+00:00
+**Scraped:** 2026-12-09T20:45:43.364681+00:00
 
 Netskope Private Access Publisher Release Notes Version 102.0.0.7784 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 102.0.0.7784
@@ -7312,7 +7319,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6431
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-1-4-6431
 **Last Modified:** 2025-08-31T02:03:13+00:00
-**Scraped:** 2026-12-08T18:29:01.987386+00:00
+**Scraped:** 2026-12-09T20:45:44.425748+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6431 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6431
@@ -7327,7 +7334,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 98.0.0.7378
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-98-0-0-7378
 **Last Modified:** 2025-08-31T02:03:00+00:00
-**Scraped:** 2026-12-08T18:29:03.068831+00:00
+**Scraped:** 2026-12-09T20:45:45.490534+00:00
 
 Netskope Private Access Publisher Release Notes Version 98.0.0.7378 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 98.0.0.7378
@@ -7340,7 +7347,7 @@ What's New
 ## Netskope Release Notes Version 102.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-102-0-0
 **Last Modified:** 2025-08-31T02:00:04+00:00
-**Scraped:** 2026-12-08T18:29:04.154273+00:00
+**Scraped:** 2026-12-09T20:45:46.561197+00:00
 
 Netskope Release Notes Version 102.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 102.0.0
@@ -7394,7 +7401,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6526
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-1-4-6526
 **Last Modified:** 2025-08-31T02:03:11+00:00
-**Scraped:** 2026-12-08T18:29:05.247573+00:00
+**Scraped:** 2026-12-09T20:45:47.648131+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6526 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6526
@@ -7408,7 +7415,7 @@ Fixed Issues
 ## Netskope Release Notes Version 100.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-100-0-0
 **Last Modified:** 2025-08-31T02:00:22+00:00
-**Scraped:** 2026-12-08T18:29:06.349730+00:00
+**Scraped:** 2026-12-09T20:45:48.725340+00:00
 
 Netskope Release Notes Version 100.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 100.0.0
@@ -7451,7 +7458,7 @@ Known Issues
 ## Netskope Release Notes Version 103.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-103-0-0
 **Last Modified:** 2025-08-31T01:59:54+00:00
-**Scraped:** 2026-12-08T18:29:07.549600+00:00
+**Scraped:** 2026-12-09T20:45:49.807500+00:00
 
 Netskope Release Notes Version 103.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 103.0.0
@@ -7468,7 +7475,7 @@ Known Issues
 ## Netskope Release Notes Version 101.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-101-0-0
 **Last Modified:** 2025-08-31T02:00:15+00:00
-**Scraped:** 2026-12-08T18:29:08.633354+00:00
+**Scraped:** 2026-12-09T20:45:50.866814+00:00
 
 Netskope Release Notes Version 101.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 101.0.0
@@ -7485,7 +7492,7 @@ Known Issues
 ## Netskope Release Notes Version 105.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-105-0-0
 **Last Modified:** 2025-08-31T01:59:43+00:00
-**Scraped:** 2026-12-08T18:29:09.715379+00:00
+**Scraped:** 2026-12-09T20:45:51.935978+00:00
 
 Netskope Release Notes Version 105.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 105.0.0
@@ -7505,7 +7512,7 @@ Known Issues
 ## Netskope Release Notes Version 89.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-89-0-0
 **Last Modified:** 2025-08-31T02:01:51+00:00
-**Scraped:** 2026-12-08T18:29:10.803267+00:00
+**Scraped:** 2026-12-09T20:45:52.989617+00:00
 
 Netskope Release Notes Version 89.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 89.0.0
@@ -7549,7 +7556,7 @@ Fixed Issues
 ## Netskope Release Notes Version 104.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-104-0-0
 **Last Modified:** 2025-08-31T01:59:49+00:00
-**Scraped:** 2026-12-08T18:29:11.887790+00:00
+**Scraped:** 2026-12-09T20:45:54.041023+00:00
 
 Netskope Release Notes Version 104.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 104.0.0
@@ -7569,7 +7576,7 @@ Known Issues
 ## Netskope Release Notes Version 106.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-106-0-0
 **Last Modified:** 2025-08-31T01:59:18+00:00
-**Scraped:** 2026-12-08T18:29:12.969808+00:00
+**Scraped:** 2026-12-09T20:45:55.110231+00:00
 
 Netskope Release Notes Version 106.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 106.0.0
@@ -7597,8 +7604,9 @@ Known Issues
 ## Netskope Release Notes Version 91.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-91-0-0
 **Last Modified:** 2025-08-31T02:01:40+00:00
-**Scraped:** 2026-12-08T18:29:14.051790+00:00
+**Scraped:** 2026-12-09T20:45:56.180024+00:00
 
+Netskope Release Notes Version 91.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 91.0.0
 We are excited to announce our release 91.0.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Highlights
@@ -7627,7 +7635,7 @@ Known Issues
 ## Netskope Release Notes Version 93.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-93-0-0
 **Last Modified:** 2025-08-31T02:01:23+00:00
-**Scraped:** 2026-12-08T18:29:15.225653+00:00
+**Scraped:** 2026-12-09T20:45:57.247302+00:00
 
 Netskope Release Notes Version 93.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 93.0.0
@@ -7647,7 +7655,7 @@ Known Issues
 ## Netskope Release Notes Version 95.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-95-0-0
 **Last Modified:** 2025-08-31T02:01:10+00:00
-**Scraped:** 2026-12-08T18:29:16.308987+00:00
+**Scraped:** 2026-12-09T20:45:58.338767+00:00
 
 Netskope Release Notes Version 95.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 95.0.0
@@ -7668,7 +7676,7 @@ Fixed Issues
 ## Netskope Release Notes Version 92.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-92-0-0
 **Last Modified:** 2025-08-31T02:01:30+00:00
-**Scraped:** 2026-12-08T18:29:17.428105+00:00
+**Scraped:** 2026-12-09T20:45:59.387827+00:00
 
 Netskope Release Notes Version 92.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 92.0.0
@@ -7693,9 +7701,8 @@ Known Issues
 ## Netskope Release Notes Version 94.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-94-0-0
 **Last Modified:** 2025-08-31T02:01:16+00:00
-**Scraped:** 2026-12-08T18:29:18.512816+00:00
+**Scraped:** 2026-12-09T20:46:00.441661+00:00
 
-Netskope Release Notes Version 94.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 94.0.0
 We are excited to announce our release 94.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Highlights
@@ -7728,9 +7735,8 @@ Known Issues
 ## Netskope Release Notes Version 96.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-96-0-0
 **Last Modified:** 2025-08-31T02:00:56+00:00
-**Scraped:** 2026-12-08T18:29:19.611758+00:00
+**Scraped:** 2026-12-09T20:46:01.514390+00:00
 
-Netskope Release Notes Version 96.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 96.0.0
 We are excited to announce our release 96.0.0 updates! Get the latest features, issues fixed, and other updates in this release.
 Release Highlights
@@ -7760,7 +7766,7 @@ Known Issues
 ## Netskope Release Notes Version 97.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-97-0-0
 **Last Modified:** 2025-08-31T02:00:50+00:00
-**Scraped:** 2026-12-08T18:29:21.809168+00:00
+**Scraped:** 2026-12-09T20:46:03.646398+00:00
 
 Netskope Release Notes Version 97.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 97.0.0
@@ -7777,7 +7783,7 @@ Known Issues
 ## Netskope Release Notes Version 99.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-99-0-0
 **Last Modified:** 2025-08-31T02:00:31+00:00
-**Scraped:** 2026-12-08T18:29:22.892621+00:00
+**Scraped:** 2026-12-09T20:46:04.698987+00:00
 
 Netskope Release Notes Version 99.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 99.0.0
@@ -7798,7 +7804,7 @@ Known Issues
 ## Netskope Release Notes Version 98.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-98-0-0
 **Last Modified:** 2025-08-31T02:00:38+00:00
-**Scraped:** 2026-12-08T18:29:23.975293+00:00
+**Scraped:** 2026-12-09T20:46:05.763766+00:00
 
 Netskope Release Notes Version 98.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 98.0.0
@@ -7821,7 +7827,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 103.0.0.338
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-103-0-0-338
 **Last Modified:** 2025-08-31T02:08:12+00:00
-**Scraped:** 2026-12-08T18:29:45.000807+00:00
+**Scraped:** 2026-12-09T20:46:26.196143+00:00
 
 On-Premises Appliance Release Notes Version 103.0.0.338 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 103.0.0.338
@@ -7967,7 +7973,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 93.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-93-0-0
 **Last Modified:** 2025-08-31T02:08:33+00:00
-**Scraped:** 2026-12-08T18:29:46.102735+00:00
+**Scraped:** 2026-12-09T20:46:27.264147+00:00
 
 On-Premises Appliance Release Notes Version 93.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 93.0.0
@@ -8037,7 +8043,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 77.6.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-77-6-0
 **Last Modified:** 2025-08-31T02:08:39+00:00
-**Scraped:** 2026-12-08T18:29:47.206864+00:00
+**Scraped:** 2026-12-09T20:46:28.337706+00:00
 
 On-Premises Appliance Release Notes Version 77.6.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 77.6.0
@@ -8115,7 +8121,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 77.5.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-77-5-0
 **Last Modified:** 2025-08-31T02:08:45+00:00
-**Scraped:** 2026-12-08T18:29:48.336889+00:00
+**Scraped:** 2026-12-09T20:46:29.391253+00:00
 
 On-Premises Appliance Release Notes Version 77.5.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 77.5.0
@@ -8163,7 +8169,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 96.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-96-0-0
 **Last Modified:** 2025-08-31T02:08:22+00:00
-**Scraped:** 2026-12-08T18:29:49.442137+00:00
+**Scraped:** 2026-12-09T20:46:30.482161+00:00
 
 On-Premises Appliance Release Notes Version 96.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 96.0.0
@@ -8228,7 +8234,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 93.1.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-93-1-0
 **Last Modified:** 2025-08-31T02:08:27+00:00
-**Scraped:** 2026-12-08T18:29:50.637590+00:00
+**Scraped:** 2026-12-09T20:46:31.538706+00:00
 
 On-Premises Appliance Release Notes Version 93.1.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 93.1.0
@@ -8293,7 +8299,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 99.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-99-0-0
 **Last Modified:** 2025-08-31T02:08:17+00:00
-**Scraped:** 2026-12-08T18:29:51.753162+00:00
+**Scraped:** 2026-12-09T20:46:32.609967+00:00
 
 On-Premises Appliance Release Notes Version 99.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 99.0.0
@@ -8366,7 +8372,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 103.0.0.338
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-103-0-0-338
 **Last Modified:** 2025-08-31T02:06:54+00:00
-**Scraped:** 2026-12-08T18:29:52.850633+00:00
+**Scraped:** 2026-12-09T20:46:33.675119+00:00
 
 Virtual Appliance Release Notes Version 103.0.0.338 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 103.0.0.338
@@ -8578,7 +8584,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 77.6.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-77-6-0
 **Last Modified:** 2025-08-31T02:07:25+00:00
-**Scraped:** 2026-12-08T18:29:53.948986+00:00
+**Scraped:** 2026-12-09T20:46:34.758332+00:00
 
 Virtual Appliance Release Notes Version 77.6.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 77.6.0
@@ -8634,7 +8640,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 77.5.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-77-5-0
 **Last Modified:** 2025-08-31T02:07:32+00:00
-**Scraped:** 2026-12-08T18:29:55.047434+00:00
+**Scraped:** 2026-12-09T20:46:35.829081+00:00
 
 Virtual Appliance Release Notes Version 77.5.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 77.5.0
@@ -8691,7 +8697,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 93.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-93-0-0
 **Last Modified:** 2025-08-31T02:07:19+00:00
-**Scraped:** 2026-12-08T18:29:56.301960+00:00
+**Scraped:** 2026-12-09T20:46:36.900008+00:00
 
 Virtual Appliance Release Notes Version 93.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 93.0.0
@@ -8773,7 +8779,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 96.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-96-0-0
 **Last Modified:** 2025-08-31T02:07:06+00:00
-**Scraped:** 2026-12-08T18:29:57.405537+00:00
+**Scraped:** 2026-12-09T20:46:37.967058+00:00
 
 Virtual Appliance Release Notes Version 96.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 96.0.0
@@ -8849,7 +8855,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 93.1.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-93-1-0
 **Last Modified:** 2025-08-31T02:07:12+00:00
-**Scraped:** 2026-12-08T18:29:58.511887+00:00
+**Scraped:** 2026-12-09T20:46:39.039892+00:00
 
 Virtual Appliance Release Notes Version 93.1.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 93.1.0
@@ -8926,7 +8932,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 99.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-99-0-0
 **Last Modified:** 2025-08-31T02:06:59+00:00
-**Scraped:** 2026-12-08T18:29:59.611769+00:00
+**Scraped:** 2026-12-09T20:46:40.113782+00:00
 
 Virtual Appliance Release Notes Version 99.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 99.0.0
@@ -9007,7 +9013,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 106.0.0.8102
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-version-106-0-0-8102
 **Last Modified:** 2025-08-31T02:02:54+00:00
-**Scraped:** 2026-12-08T18:30:00.709194+00:00
+**Scraped:** 2026-12-09T20:46:41.176138+00:00
 
 Netskope Private Access Publisher Release Notes Version 106.0.0.8102 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 106.0.0.8102
@@ -9021,7 +9027,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 106.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-106-1-0
 **Last Modified:** 2025-08-31T01:59:41+00:00
-**Scraped:** 2026-12-08T18:30:04.083096+00:00
+**Scraped:** 2026-12-09T20:46:44.358381+00:00
 
 Netskope Release Notes Hotfix Version 106.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 106.1.0
@@ -9043,7 +9049,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 106.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-106-1-0
 **Last Modified:** 2025-08-31T09:59:20+00:00
-**Scraped:** 2026-12-08T18:30:05.182537+00:00
+**Scraped:** 2026-12-09T20:46:45.420302+00:00
 
 Netskope Release Notes Hotfix Version 106.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 106.1.0
@@ -9065,8 +9071,9 @@ Known Issues
 ## Netskope Release Notes Version 107.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-107-0-0
 **Last Modified:** 2025-08-31T01:59:35+00:00
-**Scraped:** 2026-12-08T18:30:06.264510+00:00
+**Scraped:** 2026-12-09T20:46:46.470298+00:00
 
+Netskope Release Notes Version 107.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 107.0.0
 Published on: August 3
 rd
@@ -9093,7 +9100,7 @@ Known Issues
 ## Netskope Release Notes Version 107.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-107-0-0
 **Last Modified:** 2025-08-31T01:59:37+00:00
-**Scraped:** 2026-12-08T18:30:07.367174+00:00
+**Scraped:** 2026-12-09T20:46:47.541522+00:00
 
 Netskope Release Notes Version 107.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 107.0.0
@@ -9122,7 +9129,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for July 2023
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-july-2023
 **Last Modified:** 2025-08-31T02:03:35+00:00
-**Scraped:** 2026-12-08T18:30:08.462749+00:00
+**Scraped:** 2026-12-09T20:46:48.604859+00:00
 
 Netskope Digital Experience Management Release Notes for July 2023 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for July 2023
@@ -9136,7 +9143,7 @@ Netskope has added a new Bandwidth Consumption dashboard which provides insights
 ## Netskope IoT Security Release Notes in Version 23.07
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-07
 **Last Modified:** 2025-08-31T02:05:13+00:00
-**Scraped:** 2026-12-08T18:30:09.561419+00:00
+**Scraped:** 2026-12-09T20:46:49.667341+00:00
 
 Netskope IoT Security Release Notes in Version 23.07 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.07
@@ -9152,7 +9159,7 @@ Fixed Issues
 ## Netskope Release Notes Version 107.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-107-0-0
 **Last Modified:** 2025-08-31T01:59:37+00:00
-**Scraped:** 2026-12-08T18:30:12.839336+00:00
+**Scraped:** 2026-12-09T20:46:52.870924+00:00
 
 Netskope Release Notes Version 107.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 107.0.0
@@ -9181,7 +9188,7 @@ Known Issues
 ## Netskope Release Notes Version 107.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-107-0-0
 **Last Modified:** 2025-08-31T09:59:18+00:00
-**Scraped:** 2026-12-08T18:30:13.922028+00:00
+**Scraped:** 2026-12-09T20:46:53.920363+00:00
 
 Netskope Release Notes Version 107.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 107.0.0
@@ -9210,7 +9217,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 106.0.0.379
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-106-0-0-379
 **Last Modified:** 2025-08-31T02:06:44+00:00
-**Scraped:** 2026-12-08T18:30:21.651284+00:00
+**Scraped:** 2026-12-09T20:47:01.404877+00:00
 
 Virtual Appliance Release Notes Version 106.0.0.379 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 106.0.0.379
@@ -9311,7 +9318,7 @@ Known Issues
 ## On-Premises Appliance Release Notes Version 106.0.0.379
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-106-0-0-379
 **Last Modified:** 2025-08-31T02:08:02+00:00
-**Scraped:** 2026-12-08T18:30:22.758562+00:00
+**Scraped:** 2026-12-09T20:47:02.477767+00:00
 
 On-Premises Appliance Release Notes Version 106.0.0.379 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 106.0.0.379
@@ -9415,7 +9422,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 107.0.0.8134
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-107-0-0-8134
 **Last Modified:** 2025-08-31T02:02:51+00:00
-**Scraped:** 2026-12-08T18:30:24.929875+00:00
+**Scraped:** 2026-12-09T20:47:04.601419+00:00
 
 Netskope Private Access Publisher Release Notes Version 107.0.0.8134 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 107.0.0.8134
@@ -9429,7 +9436,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 107.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-107-1-0
 **Last Modified:** 2025-08-31T01:59:28+00:00
-**Scraped:** 2026-12-08T18:30:26.011768+00:00
+**Scraped:** 2026-12-09T20:47:05.665269+00:00
 
 Netskope Release Notes Hotfix Version 107.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 107.1.0
@@ -9454,9 +9461,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 107.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-107-1-0
 **Last Modified:** 2025-08-31T01:59:29+00:00
-**Scraped:** 2026-12-08T18:30:27.106524+00:00
+**Scraped:** 2026-12-09T20:47:06.713244+00:00
 
-Netskope Release Notes Hotfix Version 107.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 107.1.0
 Published on: August 17
 th
@@ -9479,7 +9485,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 107.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-107-1-0
 **Last Modified:** 2025-08-31T01:59:30+00:00
-**Scraped:** 2026-12-08T18:30:28.216652+00:00
+**Scraped:** 2026-12-09T20:47:07.761420+00:00
 
 Netskope Release Notes Hotfix Version 107.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 107.1.0
@@ -9504,8 +9510,9 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 107.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-107-1-0
 **Last Modified:** 2025-08-31T09:59:16+00:00
-**Scraped:** 2026-12-08T18:30:29.298662+00:00
+**Scraped:** 2026-12-09T20:47:08.809080+00:00
 
+Netskope Release Notes Hotfix Version 107.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 107.1.0
 Published on: August 17
 th
@@ -9528,7 +9535,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for August 2023
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-august-2023
 **Last Modified:** 2025-08-31T02:03:32+00:00
-**Scraped:** 2026-12-08T18:30:30.396183+00:00
+**Scraped:** 2026-12-09T20:47:09.876263+00:00
 
 Netskope Digital Experience Management Release Notes for August 2023 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for August 2023
@@ -9547,7 +9554,7 @@ The User Overview dashboard is an advanced feature that provides an overview of 
 ## Netskope IoT Security Release Notes in Version 23.08
 **URL:** https://docs.netskope.com/en/netskope-iot-security-release-notes-in-version-23-08
 **Last Modified:** 2025-08-31T02:05:07+00:00
-**Scraped:** 2026-12-08T18:30:31.489775+00:00
+**Scraped:** 2026-12-09T20:47:10.925521+00:00
 
 Netskope IoT Security Release Notes in Version 23.08 - Netskope Technical Documentation
 Netskope IoT Security Release Notes in Version 23.08
@@ -9563,7 +9570,7 @@ Fixed Issues
 ## Netskope Release Notes Version 108.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-108-0-0
 **Last Modified:** 2025-08-31T09:59:15+00:00
-**Scraped:** 2026-12-08T18:30:34.773861+00:00
+**Scraped:** 2026-12-09T20:47:14.101337+00:00
 
 Netskope Release Notes Version 108.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 108.0.0
@@ -9589,7 +9596,7 @@ Known Issues
 ## Netskope Release Notes Version 108.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-108-0-0
 **Last Modified:** 2025-08-31T01:59:26+00:00
-**Scraped:** 2026-12-08T18:30:35.855965+00:00
+**Scraped:** 2026-12-09T20:47:15.167734+00:00
 
 Netskope Release Notes Version 108.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 108.0.0
@@ -9615,7 +9622,7 @@ Known Issues
 ## Netskope Release Notes Version 108.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-108-0-0
 **Last Modified:** 2025-08-31T01:59:27+00:00
-**Scraped:** 2026-12-08T18:30:36.957148+00:00
+**Scraped:** 2026-12-09T20:47:16.660294+00:00
 
 Netskope Release Notes Version 108.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 108.0.0
@@ -9641,7 +9648,7 @@ Known Issues
 ## Netskope Release Notes Version 108.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-108-0-0
 **Last Modified:** 2025-08-31T01:59:25+00:00
-**Scraped:** 2026-12-08T18:30:38.059729+00:00
+**Scraped:** 2026-12-09T20:47:17.750123+00:00
 
 Netskope Release Notes Version 108.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 108.0.0
@@ -9667,7 +9674,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 108.0.0.8181
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-108-0-0-8181
 **Last Modified:** 2025-08-31T02:02:48+00:00
-**Scraped:** 2026-12-08T18:30:41.337287+00:00
+**Scraped:** 2026-12-09T20:47:21.093636+00:00
 
 Netskope Private Access Publisher Release Notes Version 108.0.0.8181 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 108.0.0.8181
@@ -9681,7 +9688,7 @@ What's New
 ## Netskope Device Intelligence Release Notes in Version 23.09
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-23-09
 **Last Modified:** 2025-08-31T02:04:56+00:00
-**Scraped:** 2026-12-08T18:30:42.419616+00:00
+**Scraped:** 2026-12-09T20:47:22.193857+00:00
 
 Netskope Device Intelligence Release Notes in Version 23.09 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 23.09
@@ -9696,7 +9703,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 108.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-108-1-0
 **Last Modified:** 2025-08-31T01:59:23+00:00
-**Scraped:** 2026-12-08T18:30:44.596376+00:00
+**Scraped:** 2026-12-09T20:47:24.411576+00:00
 
 Netskope Release Notes Hotfix Version 108.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.0
@@ -9718,7 +9725,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 108.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-108-1-0
 **Last Modified:** 2025-08-31T09:59:14+00:00
-**Scraped:** 2026-12-08T18:30:45.678563+00:00
+**Scraped:** 2026-12-09T20:47:25.547133+00:00
 
 Netskope Release Notes Hotfix Version 108.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.0
@@ -9740,7 +9747,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 108.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-108-1-0
 **Last Modified:** 2025-08-31T01:59:22+00:00
-**Scraped:** 2026-12-08T18:30:46.777215+00:00
+**Scraped:** 2026-12-09T20:47:26.641224+00:00
 
 Netskope Release Notes Hotfix Version 108.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.0
@@ -9762,7 +9769,7 @@ Known Issues
 ## Netskope Release Notes Version 109.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-109-0-0
 **Last Modified:** 2025-08-31T01:59:15+00:00
-**Scraped:** 2026-12-08T18:30:47.966038+00:00
+**Scraped:** 2026-12-09T20:47:27.758025+00:00
 
 Netskope Release Notes Version 109.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 109.0.0
@@ -9789,7 +9796,7 @@ Known Issues
 ## Netskope Release Notes Version 109.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-109-0-0
 **Last Modified:** 2025-08-31T01:59:14+00:00
-**Scraped:** 2026-12-08T18:30:49.068938+00:00
+**Scraped:** 2026-12-09T20:47:28.859523+00:00
 
 Netskope Release Notes Version 109.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 109.0.0
@@ -9816,7 +9823,7 @@ Known Issues
 ## Netskope Release Notes Version 109.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-109-0-0
 **Last Modified:** 2025-08-31T09:59:12+00:00
-**Scraped:** 2026-12-08T18:30:50.171137+00:00
+**Scraped:** 2026-12-09T20:47:29.964311+00:00
 
 Netskope Release Notes Version 109.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 109.0.0
@@ -9843,7 +9850,7 @@ Known Issues
 ## Netskope Release Notes Version 109.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-109-0-0
 **Last Modified:** 2025-08-31T01:59:13+00:00
-**Scraped:** 2026-12-08T18:30:51.270093+00:00
+**Scraped:** 2026-12-09T20:47:31.055314+00:00
 
 Netskope Release Notes Version 109.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 109.0.0
@@ -9870,7 +9877,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 109.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-109-1-0
 **Last Modified:** 2025-08-31T01:59:09+00:00
-**Scraped:** 2026-12-08T18:30:52.379413+00:00
+**Scraped:** 2026-12-09T20:47:32.165817+00:00
 
 Netskope Release Notes Hotfix Version 109.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 109.1.0
@@ -9893,7 +9900,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 109.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-109-1-0
 **Last Modified:** 2025-08-31T01:59:08+00:00
-**Scraped:** 2026-12-08T18:30:53.471913+00:00
+**Scraped:** 2026-12-09T20:47:33.252396+00:00
 
 Netskope Release Notes Hotfix Version 109.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 109.1.0
@@ -9916,7 +9923,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 109.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-109-1-0
 **Last Modified:** 2025-08-31T01:59:07+00:00
-**Scraped:** 2026-12-08T18:30:54.552538+00:00
+**Scraped:** 2026-12-09T20:47:34.363546+00:00
 
 Netskope Release Notes Hotfix Version 109.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 109.1.0
@@ -9939,7 +9946,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 109.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-109-1-0
 **Last Modified:** 2025-08-31T09:59:10+00:00
-**Scraped:** 2026-12-08T18:30:55.736427+00:00
+**Scraped:** 2026-12-09T20:47:35.451656+00:00
 
 Netskope Release Notes Hotfix Version 109.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 109.1.0
@@ -9962,7 +9969,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 109.0.0.8228
 **URL:** https://docs.netskope.com/en/publisher-release-notes
 **Last Modified:** 2025-08-31T02:02:45+00:00
-**Scraped:** 2026-12-08T18:30:56.837227+00:00
+**Scraped:** 2026-12-09T20:47:36.570270+00:00
 
 Netskope Private Access Publisher Release Notes Version 109.0.0.8228 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 109.0.0.8228
@@ -9977,7 +9984,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 109.0.0.8228
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-109-0-0-8228
 **Last Modified:** 2025-08-31T02:02:44+00:00
-**Scraped:** 2026-12-08T18:30:57.939279+00:00
+**Scraped:** 2026-12-09T20:47:37.683341+00:00
 
 Netskope Private Access Publisher Release Notes Version 109.0.0.8228 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 109.0.0.8228
@@ -9992,7 +9999,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 108.1.2
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-108-1-2
 **Last Modified:** 2025-08-31T09:59:13+00:00
-**Scraped:** 2026-12-08T18:30:59.038639+00:00
+**Scraped:** 2026-12-09T20:47:38.791270+00:00
 
 Netskope Release Notes Hotfix Version 108.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.2
@@ -10014,7 +10021,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 105.1.7
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-105-1-7
 **Last Modified:** 2025-08-31T09:59:22+00:00
-**Scraped:** 2026-12-08T18:31:00.141156+00:00
+**Scraped:** 2026-12-09T20:47:39.890283+00:00
 
 Netskope Release Notes Hotfix Version 105.1.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.1.7
@@ -10036,7 +10043,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 108.1.2
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-108-1-2
 **Last Modified:** 2025-08-31T01:59:16+00:00
-**Scraped:** 2026-12-08T18:31:01.243187+00:00
+**Scraped:** 2026-12-09T20:47:40.975617+00:00
 
 Netskope Release Notes Hotfix Version 108.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.2
@@ -10058,7 +10065,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 102.1.7
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-102-1-7
 **Last Modified:** 2025-08-31T09:59:28+00:00
-**Scraped:** 2026-12-08T18:31:02.322539+00:00
+**Scraped:** 2026-12-09T20:47:42.082703+00:00
 
 Netskope Release Notes Hotfix Version 102.1.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 102.1.7
@@ -10080,7 +10087,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 102.1.7
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-102-1-7
 **Last Modified:** 2025-08-31T02:00:13+00:00
-**Scraped:** 2026-12-08T18:31:03.404437+00:00
+**Scraped:** 2026-12-09T20:47:43.187564+00:00
 
 Netskope Release Notes Hotfix Version 102.1.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 102.1.7
@@ -10102,7 +10109,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 105.1.7
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-105-1-7
 **Last Modified:** 2025-08-31T01:59:48+00:00
-**Scraped:** 2026-12-08T18:31:04.503523+00:00
+**Scraped:** 2026-12-09T20:47:44.295322+00:00
 
 Netskope Release Notes Hotfix Version 105.1.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 105.1.7
@@ -10124,7 +10131,7 @@ What's New
 ## Netskope Release Notes Version 110.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-110-0-0
 **Last Modified:** 2025-08-31T01:59:04+00:00
-**Scraped:** 2026-12-08T18:31:06.687530+00:00
+**Scraped:** 2026-12-09T20:47:46.507866+00:00
 
 Netskope Release Notes Version 110.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 110.0.0
@@ -10151,7 +10158,7 @@ Known Issues
 ## Netskope Release Notes Version 110.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-110-0-0
 **Last Modified:** 2025-08-31T01:59:05+00:00
-**Scraped:** 2026-12-08T18:31:07.790899+00:00
+**Scraped:** 2026-12-09T20:47:47.620963+00:00
 
 Netskope Release Notes Version 110.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 110.0.0
@@ -10178,7 +10185,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 23.10
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-23-10
 **Last Modified:** 2025-08-31T02:04:54+00:00
-**Scraped:** 2026-12-08T18:31:08.965046+00:00
+**Scraped:** 2026-12-09T20:47:48.727174+00:00
 
 Netskope Device Intelligence Release Notes in Version 23.10 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 23.10
@@ -10193,7 +10200,7 @@ What's New
 ## Netskope Release Notes Version 110.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-110-0-0
 **Last Modified:** 2025-08-31T09:59:09+00:00
-**Scraped:** 2026-12-08T18:31:11.130202+00:00
+**Scraped:** 2026-12-09T20:47:50.937261+00:00
 
 Netskope Release Notes Version 110.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 110.0.0
@@ -10220,7 +10227,7 @@ Known Issues
 ## Netskope Release Notes Version 110.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-110-0-0
 **Last Modified:** 2025-08-31T01:59:02+00:00
-**Scraped:** 2026-12-08T18:31:12.213251+00:00
+**Scraped:** 2026-12-09T20:47:52.032541+00:00
 
 Netskope Release Notes Version 110.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 110.0.0
@@ -10247,7 +10254,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 110.0.0.8301
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-110-0-0-11012023
 **Last Modified:** 2025-08-31T02:02:41+00:00
-**Scraped:** 2026-12-08T18:31:15.492337+00:00
+**Scraped:** 2026-12-09T20:47:55.363371+00:00
 
 Netskope Private Access Publisher Release Notes Version 110.0.0.8301 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 110.0.0.8301
@@ -10263,7 +10270,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 110.0.0.8301
 **URL:** https://docs.netskope.com/en/fixed-issues-in-publisher-release-version-110-0-0-1101-2023
 **Last Modified:** 2025-08-31T02:02:42+00:00
-**Scraped:** 2026-12-08T18:31:16.682621+00:00
+**Scraped:** 2026-12-09T20:47:56.476671+00:00
 
 Netskope Private Access Publisher Release Notes Version 110.0.0.8301 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 110.0.0.8301
@@ -10279,7 +10286,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 5.0.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-5-0-0
 **Last Modified:** 2025-08-31T02:04:05+00:00
-**Scraped:** 2026-12-08T18:31:17.795720+00:00
+**Scraped:** 2026-12-09T20:47:57.601018+00:00
 
 Netskope Cloud Exchange Release Notes Version 5.0.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 5.0.0
@@ -10337,7 +10344,7 @@ Historical pulling of tasks that are in progress will be lost on a restart of CE
 ## Netskope Release Notes Version 111.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-111-0-0
 **Last Modified:** 2025-08-31T09:59:08+00:00
-**Scraped:** 2026-12-08T18:31:18.926380+00:00
+**Scraped:** 2026-12-09T20:47:58.723157+00:00
 
 Netskope Release Notes Version 111.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 111.0.0
@@ -10365,7 +10372,7 @@ Known Issues
 ## Netskope Release Notes Version 111.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-111-0-0
 **Last Modified:** 2025-08-31T01:58:57+00:00
-**Scraped:** 2026-12-08T18:31:20.061790+00:00
+**Scraped:** 2026-12-09T20:47:59.818515+00:00
 
 Netskope Release Notes Version 111.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 111.0.0
@@ -10393,7 +10400,7 @@ Known Issues
 ## Netskope Release Notes Version 111.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-111-0-0
 **Last Modified:** 2025-08-31T01:58:56+00:00
-**Scraped:** 2026-12-08T18:31:21.160478+00:00
+**Scraped:** 2026-12-09T20:48:00.940155+00:00
 
 Netskope Release Notes Version 111.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 111.0.0
@@ -10421,8 +10428,9 @@ Known Issues
 ## Netskope Release Notes Version 111.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-111-0-0
 **Last Modified:** 2025-08-31T01:58:55+00:00
-**Scraped:** 2026-12-08T18:31:22.255401+00:00
+**Scraped:** 2026-12-09T20:48:02.171382+00:00
 
+Netskope Release Notes Version 111.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 111.0.0
 Published on: December 4
 th
@@ -10448,7 +10456,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 23.11
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-23-11
 **Last Modified:** 2025-08-31T02:04:52+00:00
-**Scraped:** 2026-12-08T18:31:23.350950+00:00
+**Scraped:** 2026-12-09T20:48:03.275322+00:00
 
 Netskope Device Intelligence Release Notes in Version 23.11 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 23.11
@@ -10464,7 +10472,7 @@ Fixed Issues
 ## Virtual Appliance Release Notes Version 110.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-110-0-0
 **Last Modified:** 2025-08-31T02:06:36+00:00
-**Scraped:** 2026-12-08T18:31:26.599498+00:00
+**Scraped:** 2026-12-09T20:48:06.595568+00:00
 
 Virtual Appliance Release Notes Version 110.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 110.0.0
@@ -10557,7 +10565,7 @@ Fixed Issues
 ## On-Premises Appliance Release Notes Version 110.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-110-0-0
 **Last Modified:** 2025-08-31T02:07:54+00:00
-**Scraped:** 2026-12-08T18:31:27.684997+00:00
+**Scraped:** 2026-12-09T20:48:07.718586+00:00
 
 On-Premises Appliance Release Notes Version 110.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 110.0.0
@@ -10642,7 +10650,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 111.0.0.8350
 **URL:** https://docs.netskope.com/en/npa-publisher-release-notes-111-0-0
 **Last Modified:** 2025-08-31T02:02:39+00:00
-**Scraped:** 2026-12-08T18:31:33.231584+00:00
+**Scraped:** 2026-12-09T20:48:13.278840+00:00
 
 Netskope Private Access Publisher Release Notes Version 111.0.0.8350 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 111.0.0.8350
@@ -10658,7 +10666,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 111.0.0.8350
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-publisher-release-111-0-0-8350
 **Last Modified:** 2025-08-31T02:02:37+00:00
-**Scraped:** 2026-12-08T18:31:34.312050+00:00
+**Scraped:** 2026-12-09T20:48:14.385805+00:00
 
 Netskope Private Access Publisher Release Notes Version 111.0.0.8350 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 111.0.0.8350
@@ -10674,7 +10682,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 108.1.4
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-108-1-4-1017
 **Last Modified:** 2025-08-31T01:59:11+00:00
-**Scraped:** 2026-12-08T18:31:36.499914+00:00
+**Scraped:** 2026-12-09T20:48:16.594676+00:00
 
 Netskope Release Notes Hotfix Version 108.1.4 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.4
@@ -10697,7 +10705,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 108.1.4
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-108-1-4-1017
 **Last Modified:** 2025-08-31T09:59:11+00:00
-**Scraped:** 2026-12-08T18:31:37.599474+00:00
+**Scraped:** 2026-12-09T20:48:17.908094+00:00
 
 Netskope Release Notes Hotfix Version 108.1.4 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 108.1.4
@@ -10720,7 +10728,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 111.0.8
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-111-0-8
 **Last Modified:** 2025-08-31T09:59:07+00:00
-**Scraped:** 2026-12-08T18:31:39.771909+00:00
+**Scraped:** 2026-12-09T20:48:20.019415+00:00
 
 Netskope Release Notes Hotfix Version 111.0.8 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 111.0.8
@@ -10743,7 +10751,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 111.0.8
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-111-0-8
 **Last Modified:** 2025-08-31T01:58:59+00:00
-**Scraped:** 2026-12-08T18:31:41.968657+00:00
+**Scraped:** 2026-12-09T20:48:22.117481+00:00
 
 Netskope Release Notes Hotfix Version 111.0.8 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 111.0.8
@@ -10766,7 +10774,7 @@ Fixed Issues
 ## Netskope Device Intelligence Release Notes in Version 23.12
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-23-12
 **Last Modified:** 2025-08-31T02:04:50+00:00
-**Scraped:** 2026-12-08T18:31:43.047790+00:00
+**Scraped:** 2026-12-09T20:48:23.190070+00:00
 
 Netskope Device Intelligence Release Notes in Version 23.12 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 23.12
@@ -10781,7 +10789,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 111.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-111-1-0
 **Last Modified:** 2025-08-31T09:59:06+00:00
-**Scraped:** 2026-12-08T18:31:45.242572+00:00
+**Scraped:** 2026-12-09T20:48:25.321077+00:00
 
 Netskope Release Notes Hotfix Version 111.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 111.1.0
@@ -10804,7 +10812,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 111.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-111-1-0
 **Last Modified:** 2025-08-31T01:58:53+00:00
-**Scraped:** 2026-12-08T18:31:46.335326+00:00
+**Scraped:** 2026-12-09T20:48:26.384758+00:00
 
 Netskope Release Notes Hotfix Version 111.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 111.1.0
@@ -10827,7 +10835,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 111.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-111-1-0
 **Last Modified:** 2025-08-31T01:58:54+00:00
-**Scraped:** 2026-12-08T18:31:47.428043+00:00
+**Scraped:** 2026-12-09T20:48:27.449960+00:00
 
 Netskope Release Notes Hotfix Version 111.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 111.1.0
@@ -10850,7 +10858,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 111.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-111-1-0
 **Last Modified:** 2025-08-31T01:58:52+00:00
-**Scraped:** 2026-12-08T18:31:48.521746+00:00
+**Scraped:** 2026-12-09T20:48:28.509479+00:00
 
 Netskope Release Notes Hotfix Version 111.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 111.1.0
@@ -10873,7 +10881,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.01
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-01
 **Last Modified:** 2025-08-31T02:04:48+00:00
-**Scraped:** 2026-12-08T18:31:50.703288+00:00
+**Scraped:** 2026-12-09T20:48:30.644886+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.01 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.01
@@ -10888,38 +10896,7 @@ What's New
 ## Netskope Release Notes Version 112.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-112-0-0
 **Last Modified:** 2025-08-31T09:59:06+00:00
-**Scraped:** 2026-12-08T18:31:52.865792+00:00
-
-Netskope Release Notes Version 112.0.0
-Published on: February 8
-th
-, 2024
-We are excited to announce our release 112.0.0 updates! Get the latest features, issues fixed, and other updates in this release.
-Release Highlights
-These are the highlights for this release, you can find them under section:
-Netskope Client
-Schedule Auto-upgrade For Client
-Remote Browser Isolation (RBI)
-Isolation Indicator Customization For Colored Frame
-New Supported Categories Added to Extended RBI License
-Release Notes Subscription
-Netskope has transitioned its community portal to a new platform to enhance user experience. To stay updated with the latest release notes, ensure that you re-subscribe on the new community portal.
-Would you like to subscribe to our release notes? To learn more:
-Release Notes Subscription
-.
-Upcoming Product Changes
-To preview some of what’s coming in the next release, see:
-Product Change Notification
-.
-What's New
-Fixed Issues
-Known Issues
-
----
-## Netskope Release Notes Version 112.0.0
-**URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-112-0-0
-**Last Modified:** 2025-08-31T01:58:48+00:00
-**Scraped:** 2026-12-08T18:31:53.947452+00:00
+**Scraped:** 2026-12-09T20:48:32.782857+00:00
 
 Netskope Release Notes Version 112.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 112.0.0
@@ -10949,9 +10926,40 @@ Known Issues
 
 ---
 ## Netskope Release Notes Version 112.0.0
+**URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-112-0-0
+**Last Modified:** 2025-08-31T01:58:48+00:00
+**Scraped:** 2026-12-09T20:48:33.835077+00:00
+
+Netskope Release Notes Version 112.0.0
+Published on: February 8
+th
+, 2024
+We are excited to announce our release 112.0.0 updates! Get the latest features, issues fixed, and other updates in this release.
+Release Highlights
+These are the highlights for this release, you can find them under section:
+Netskope Client
+Schedule Auto-upgrade For Client
+Remote Browser Isolation (RBI)
+Isolation Indicator Customization For Colored Frame
+New Supported Categories Added to Extended RBI License
+Release Notes Subscription
+Netskope has transitioned its community portal to a new platform to enhance user experience. To stay updated with the latest release notes, ensure that you re-subscribe on the new community portal.
+Would you like to subscribe to our release notes? To learn more:
+Release Notes Subscription
+.
+Upcoming Product Changes
+To preview some of what’s coming in the next release, see:
+Product Change Notification
+.
+What's New
+Fixed Issues
+Known Issues
+
+---
+## Netskope Release Notes Version 112.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-112-0-0
 **Last Modified:** 2025-08-31T01:58:49+00:00
-**Scraped:** 2026-12-08T18:31:55.030768+00:00
+**Scraped:** 2026-12-09T20:48:34.910027+00:00
 
 Netskope Release Notes Version 112.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 112.0.0
@@ -10983,7 +10991,7 @@ Known Issues
 ## Netskope Release Notes Version 112.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-112-0-0
 **Last Modified:** 2025-08-31T01:58:50+00:00
-**Scraped:** 2026-12-08T18:31:56.351316+00:00
+**Scraped:** 2026-12-09T20:48:35.968747+00:00
 
 Netskope Release Notes Version 112.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 112.0.0
@@ -11015,7 +11023,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.02
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-02
 **Last Modified:** 2025-08-31T02:04:46+00:00
-**Scraped:** 2026-12-08T18:32:00.831895+00:00
+**Scraped:** 2026-12-09T20:48:40.205411+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.02 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.02
@@ -11030,9 +11038,8 @@ What's New
 ## Netskope Release Notes Version 113.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-113-0-0
 **Last Modified:** 2025-08-31T09:59:04+00:00
-**Scraped:** 2026-12-08T18:32:04.097863+00:00
+**Scraped:** 2026-12-09T20:48:43.383352+00:00
 
-Netskope Release Notes Version 113.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 113.0.0
 Published on: March 4
 th
@@ -11058,7 +11065,7 @@ Known Issues
 ## Netskope Release Notes Version 113.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-113-0-0
 **Last Modified:** 2025-08-31T01:58:42+00:00
-**Scraped:** 2026-12-08T18:32:05.179137+00:00
+**Scraped:** 2026-12-09T20:48:44.460571+00:00
 
 Netskope Release Notes Version 113.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 113.0.0
@@ -11086,7 +11093,7 @@ Known Issues
 ## Netskope Release Notes Version 113.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-113-0-0
 **Last Modified:** 2025-08-31T01:58:43+00:00
-**Scraped:** 2026-12-08T18:32:06.280716+00:00
+**Scraped:** 2026-12-09T20:48:45.530426+00:00
 
 Netskope Release Notes Version 113.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 113.0.0
@@ -11114,7 +11121,7 @@ Known Issues
 ## Netskope Release Notes Version 113.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-113-0-0
 **Last Modified:** 2025-08-31T01:58:44+00:00
-**Scraped:** 2026-12-08T18:32:07.377686+00:00
+**Scraped:** 2026-12-09T20:48:46.598929+00:00
 
 Netskope Release Notes Version 113.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 113.0.0
@@ -11142,7 +11149,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 113.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-113-1-0
 **Last Modified:** 2025-08-31T09:59:05+00:00
-**Scraped:** 2026-12-08T18:32:10.748101+00:00
+**Scraped:** 2026-12-09T20:48:49.800404+00:00
 
 Netskope Release Notes Hotfix Version 113.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 113.1.0
@@ -11165,7 +11172,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 113.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-113-1-0
 **Last Modified:** 2025-08-31T01:58:45+00:00
-**Scraped:** 2026-12-08T18:32:11.845246+00:00
+**Scraped:** 2026-12-09T20:48:50.867221+00:00
 
 Netskope Release Notes Hotfix Version 113.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 113.1.0
@@ -11188,7 +11195,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 113.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-113-1-0
 **Last Modified:** 2025-08-31T01:58:46+00:00
-**Scraped:** 2026-12-08T18:32:12.940704+00:00
+**Scraped:** 2026-12-09T20:48:51.935924+00:00
 
 Netskope Release Notes Hotfix Version 113.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 113.1.0
@@ -11211,7 +11218,7 @@ Deprecated
 ## Netskope Cloud Exchange Release Notes Version 5.0.1
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-5-0-1
 **Last Modified:** 2025-08-31T02:04:03+00:00
-**Scraped:** 2026-12-08T18:32:14.057674+00:00
+**Scraped:** 2026-12-09T20:48:53.004076+00:00
 
 Netskope Cloud Exchange Release Notes Version 5.0.1 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 5.0.1
@@ -11284,7 +11291,7 @@ The Core container might experience trouble connecting with the MongoDB containe
 ## Netskope Device Intelligence Release Notes in Version 24.03
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-03
 **Last Modified:** 2025-08-31T02:04:45+00:00
-**Scraped:** 2026-12-08T18:32:16.230468+00:00
+**Scraped:** 2026-12-09T20:48:55.161028+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.03 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.03
@@ -11299,7 +11306,7 @@ What's New
 ## On-Premises Appliance Release Notes Version 113.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-113-0-0
 **Last Modified:** 2025-08-31T02:07:49+00:00
-**Scraped:** 2026-12-08T18:32:19.504630+00:00
+**Scraped:** 2026-12-09T20:48:58.345457+00:00
 
 On-Premises Appliance Release Notes Version 113.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 113.0.0
@@ -11385,7 +11392,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 113.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-113-0-0
 **Last Modified:** 2025-08-31T02:06:29+00:00
-**Scraped:** 2026-12-08T18:32:21.720182+00:00
+**Scraped:** 2026-12-09T20:49:00.477158+00:00
 
 Virtual Appliance Release Notes Version 113.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 113.0.0
@@ -11478,9 +11485,8 @@ Known Issues
 ## Netskope Release Notes Version 114.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-114-0-0
 **Last Modified:** 2025-08-31T09:59:03+00:00
-**Scraped:** 2026-12-08T18:32:28.293390+00:00
+**Scraped:** 2026-12-09T20:49:06.887544+00:00
 
-Netskope Release Notes Version 114.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 114.0.0
 Published on: April 18
 th
@@ -11512,9 +11518,8 @@ Known Issues
 ## Netskope Release Notes Version 114.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-114-0-0
 **Last Modified:** 2025-08-31T01:58:39+00:00
-**Scraped:** 2026-12-08T18:32:29.395688+00:00
+**Scraped:** 2026-12-09T20:49:07.937749+00:00
 
-Netskope Release Notes Version 114.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 114.0.0
 Published on: April 18
 th
@@ -11546,7 +11551,7 @@ Known Issues
 ## Netskope Release Notes Version 114.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-114-0-0
 **Last Modified:** 2025-08-31T01:58:40+00:00
-**Scraped:** 2026-12-08T18:32:30.496217+00:00
+**Scraped:** 2026-12-09T20:49:09.008071+00:00
 
 Netskope Release Notes Version 114.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 114.0.0
@@ -11580,7 +11585,7 @@ Known Issues
 ## Netskope Release Notes Version 114.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-114-0-0
 **Last Modified:** 2025-08-31T01:58:41+00:00
-**Scraped:** 2026-12-08T18:32:31.600298+00:00
+**Scraped:** 2026-12-09T20:49:10.061241+00:00
 
 Netskope Release Notes Version 114.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 114.0.0
@@ -11614,7 +11619,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.04
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-04
 **Last Modified:** 2025-08-31T02:04:43+00:00
-**Scraped:** 2026-12-08T18:32:33.783462+00:00
+**Scraped:** 2026-12-09T20:49:12.185863+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.04 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.04
@@ -11629,7 +11634,7 @@ What's New
 ## Netskope Release Notes Version 115.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-115-0-0
 **Last Modified:** 2025-08-31T09:59:01+00:00
-**Scraped:** 2026-12-08T18:32:35.975284+00:00
+**Scraped:** 2026-12-09T20:49:14.308958+00:00
 
 Netskope Release Notes Version 115.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 115.0.0
@@ -11658,7 +11663,7 @@ Deprecated
 ## Netskope Release Notes Version 115.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-115-0-0
 **Last Modified:** 2025-08-31T01:58:32+00:00
-**Scraped:** 2026-12-08T18:32:37.056736+00:00
+**Scraped:** 2026-12-09T20:49:15.372465+00:00
 
 Netskope Release Notes Version 115.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 115.0.0
@@ -11687,7 +11692,7 @@ Deprecated
 ## Netskope Release Notes Version 115.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-115-0-0
 **Last Modified:** 2025-08-31T01:58:33+00:00
-**Scraped:** 2026-12-08T18:32:38.157124+00:00
+**Scraped:** 2026-12-09T20:49:16.440986+00:00
 
 Netskope Release Notes Version 115.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 115.0.0
@@ -11716,7 +11721,7 @@ Deprecated
 ## Netskope Release Notes Version 115.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-115-0-0
 **Last Modified:** 2025-08-31T01:58:34+00:00
-**Scraped:** 2026-12-08T18:32:39.254594+00:00
+**Scraped:** 2026-12-09T20:49:17.490648+00:00
 
 Netskope Release Notes Version 115.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 115.0.0
@@ -11745,7 +11750,7 @@ Deprecated
 ## Netskope Release Notes Version 115.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-115-0-0
 **Last Modified:** 2025-08-31T01:58:35+00:00
-**Scraped:** 2026-12-08T18:32:40.372304+00:00
+**Scraped:** 2026-12-09T20:49:18.875895+00:00
 
 Netskope Release Notes Version 115.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 115.0.0
@@ -11774,7 +11779,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 115.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-115-1-0
 **Last Modified:** 2025-08-31T09:59:00+00:00
-**Scraped:** 2026-12-08T18:32:44.735911+00:00
+**Scraped:** 2026-12-09T20:49:23.107554+00:00
 
 Netskope Release Notes Hotfix Version 115.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 115.1.0
@@ -11797,7 +11802,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 115.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-115-1-0
 **Last Modified:** 2025-08-31T01:58:31+00:00
-**Scraped:** 2026-12-08T18:32:45.830616+00:00
+**Scraped:** 2026-12-09T20:49:24.167720+00:00
 
 Netskope Release Notes Hotfix Version 115.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 115.1.0
@@ -11820,7 +11825,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 115.1.1
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-115-1-1
 **Last Modified:** 2025-08-31T09:58:59+00:00
-**Scraped:** 2026-12-08T18:32:50.189202+00:00
+**Scraped:** 2026-12-09T20:49:28.441464+00:00
 
 Netskope Release Notes Hotfix Version 115.1.1 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 115.1.1
@@ -11843,7 +11848,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 115.1.1
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-115-1-1
 **Last Modified:** 2025-08-31T01:58:27+00:00
-**Scraped:** 2026-12-08T18:32:51.285839+00:00
+**Scraped:** 2026-12-09T20:49:29.509458+00:00
 
 Netskope Release Notes Hotfix Version 115.1.1 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 115.1.1
@@ -11866,7 +11871,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 115.1.1
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-115-1-1
 **Last Modified:** 2025-08-31T01:58:28+00:00
-**Scraped:** 2026-12-08T18:32:52.385442+00:00
+**Scraped:** 2026-12-09T20:49:30.575968+00:00
 
 Netskope Release Notes Hotfix Version 115.1.1 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 115.1.1
@@ -11889,7 +11894,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 115.1.1
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-115-1-1
 **Last Modified:** 2025-08-31T01:58:29+00:00
-**Scraped:** 2026-12-08T18:32:53.481160+00:00
+**Scraped:** 2026-12-09T20:49:31.639612+00:00
 
 Netskope Release Notes Hotfix Version 115.1.1 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 115.1.1
@@ -11912,7 +11917,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for May 2024
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-may-2024
 **Last Modified:** 2025-08-31T02:03:30+00:00
-**Scraped:** 2026-12-08T18:32:54.575004+00:00
+**Scraped:** 2026-12-09T20:49:32.698916+00:00
 
 Netskope Digital Experience Management Release Notes for May 2024 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for May 2024
@@ -11929,7 +11934,7 @@ Settings
 ## Netskope Release Notes Version 116.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-116-0-0
 **Last Modified:** 2025-08-31T09:58:58+00:00
-**Scraped:** 2026-12-08T18:32:55.750161+00:00
+**Scraped:** 2026-12-09T20:49:33.764366+00:00
 
 Netskope Release Notes Version 116.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 116.0.0
@@ -11954,7 +11959,7 @@ Deprecated
 ## Netskope Release Notes Version 116.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-116-0-0
 **Last Modified:** 2025-08-31T01:58:23+00:00
-**Scraped:** 2026-12-08T18:32:57.075657+00:00
+**Scraped:** 2026-12-09T20:49:34.830777+00:00
 
 Netskope Release Notes Version 116.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 116.0.0
@@ -11979,7 +11984,7 @@ Deprecated
 ## Netskope Release Notes Version 116.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-116-0-0
 **Last Modified:** 2025-08-31T01:58:23+00:00
-**Scraped:** 2026-12-08T18:32:58.181223+00:00
+**Scraped:** 2026-12-09T20:49:35.877807+00:00
 
 Netskope Release Notes Version 116.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 116.0.0
@@ -12004,7 +12009,7 @@ Deprecated
 ## Netskope Release Notes Version 116.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-116-0-0
 **Last Modified:** 2025-08-31T01:58:25+00:00
-**Scraped:** 2026-12-08T18:32:59.278723+00:00
+**Scraped:** 2026-12-09T20:49:36.924712+00:00
 
 Netskope Release Notes Version 116.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 116.0.0
@@ -12029,7 +12034,7 @@ Deprecated
 ## Netskope Release Notes Version 116.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-116-0-0
 **Last Modified:** 2025-08-31T01:58:26+00:00
-**Scraped:** 2026-12-08T18:33:00.377318+00:00
+**Scraped:** 2026-12-09T20:49:37.971718+00:00
 
 Netskope Release Notes Version 116.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 116.0.0
@@ -12054,7 +12059,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 114.0.5
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-114-0-5
 **Last Modified:** 2025-08-31T01:58:37+00:00
-**Scraped:** 2026-12-08T18:33:04.761686+00:00
+**Scraped:** 2026-12-09T20:49:42.188661+00:00
 
 Netskope Release Notes Hotfix Version 114.0.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 114.0.5
@@ -12077,7 +12082,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 114.0.5
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-114-0-5
 **Last Modified:** 2025-08-31T09:59:02+00:00
-**Scraped:** 2026-12-08T18:33:05.858409+00:00
+**Scraped:** 2026-12-09T20:49:43.248319+00:00
 
 Netskope Release Notes Hotfix Version 114.0.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 114.0.5
@@ -12100,7 +12105,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 116.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-116-1-0
 **Last Modified:** 2025-08-31T09:58:57+00:00
-**Scraped:** 2026-12-08T18:33:06.952933+00:00
+**Scraped:** 2026-12-09T20:49:44.314233+00:00
 
 Netskope Release Notes Hotfix Version 116.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 116.1.0
@@ -12124,7 +12129,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 116.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-116-1-0
 **Last Modified:** 2025-08-31T01:58:21+00:00
-**Scraped:** 2026-12-08T18:33:08.061497+00:00
+**Scraped:** 2026-12-09T20:49:45.377079+00:00
 
 Netskope Release Notes Hotfix Version 116.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 116.1.0
@@ -12148,7 +12153,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 116.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-116-1-0
 **Last Modified:** 2025-08-31T01:58:19+00:00
-**Scraped:** 2026-12-08T18:33:09.145379+00:00
+**Scraped:** 2026-12-09T20:49:46.446907+00:00
 
 Netskope Release Notes Hotfix Version 116.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 116.1.0
@@ -12172,7 +12177,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 116.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-116-1-0
 **Last Modified:** 2025-08-31T01:58:20+00:00
-**Scraped:** 2026-12-08T18:33:10.226203+00:00
+**Scraped:** 2026-12-09T20:49:47.510491+00:00
 
 Netskope Release Notes Hotfix Version 116.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 116.1.0
@@ -12196,7 +12201,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.06
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-06
 **Last Modified:** 2025-08-31T02:04:41+00:00
-**Scraped:** 2026-12-08T18:33:11.320922+00:00
+**Scraped:** 2026-12-09T20:49:48.563877+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.06 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.06
@@ -12211,9 +12216,8 @@ What's New
 ## Netskope Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-117-0-0
 **Last Modified:** 2025-08-31T09:58:56+00:00
-**Scraped:** 2026-12-08T18:33:14.595634+00:00
+**Scraped:** 2026-12-09T20:49:51.724668+00:00
 
-Netskope Release Notes Version 117.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 117.0.0
 Published on: July 1
 st
@@ -12236,7 +12240,7 @@ Deprecated
 ## Netskope Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-117-0-0
 **Last Modified:** 2025-08-31T01:58:14+00:00
-**Scraped:** 2026-12-08T18:33:15.677357+00:00
+**Scraped:** 2026-12-09T20:49:52.796216+00:00
 
 Netskope Release Notes Version 117.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 117.0.0
@@ -12261,7 +12265,7 @@ Deprecated
 ## Netskope Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-117-0-0
 **Last Modified:** 2025-08-31T01:58:15+00:00
-**Scraped:** 2026-12-08T18:33:16.783446+00:00
+**Scraped:** 2026-12-09T20:49:53.861449+00:00
 
 Netskope Release Notes Version 117.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 117.0.0
@@ -12286,7 +12290,7 @@ Deprecated
 ## Netskope Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-117-0-0
 **Last Modified:** 2025-08-31T01:58:16+00:00
-**Scraped:** 2026-12-08T18:33:17.974673+00:00
+**Scraped:** 2026-12-09T20:49:54.929426+00:00
 
 Netskope Release Notes Version 117.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 117.0.0
@@ -12311,7 +12315,7 @@ Deprecated
 ## Netskope Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-117-0-0
 **Last Modified:** 2025-08-31T01:58:17+00:00
-**Scraped:** 2026-12-08T18:33:19.073096+00:00
+**Scraped:** 2026-12-09T20:49:56.016934+00:00
 
 Netskope Release Notes Version 117.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 117.0.0
@@ -12336,7 +12340,7 @@ Deprecated
 ## Netskope Digital Experience Management Release Notes for July 2024
 **URL:** https://docs.netskope.com/en/the-following-is-a-list-of-digital-experience-management-dem-releases-for-the-month-of-july-2024
 **Last Modified:** 2025-08-31T02:03:26+00:00
-**Scraped:** 2026-12-08T18:33:23.454371+00:00
+**Scraped:** 2026-12-09T20:50:00.263413+00:00
 
 Netskope Digital Experience Management Release Notes for July 2024 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for July 2024
@@ -12371,7 +12375,7 @@ Starting on June 13, 2024, the user experience scores will be computed using the
 ## Netskope Release Notes Hotfix Version 117.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-117-1-0
 **Last Modified:** 2025-08-31T09:58:54+00:00
-**Scraped:** 2026-12-08T18:33:24.553677+00:00
+**Scraped:** 2026-12-09T20:50:01.357040+00:00
 
 Netskope Release Notes Hotfix Version 117.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 117.1.0
@@ -12394,9 +12398,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 117.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-117-1-0
 **Last Modified:** 2025-08-31T01:58:09+00:00
-**Scraped:** 2026-12-08T18:33:25.650582+00:00
+**Scraped:** 2026-12-09T20:50:02.403606+00:00
 
-Netskope Release Notes Hotfix Version 117.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 117.1.0
 Published on: July 17
 th
@@ -12417,8 +12420,9 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 117.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-117-1-0
 **Last Modified:** 2025-08-31T01:58:10+00:00
-**Scraped:** 2026-12-08T18:33:26.743248+00:00
+**Scraped:** 2026-12-09T20:50:03.470889+00:00
 
+Netskope Release Notes Hotfix Version 117.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 117.1.0
 Published on: July 17
 th
@@ -12439,9 +12443,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 117.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-117-1-0
 **Last Modified:** 2025-08-31T01:58:10+00:00
-**Scraped:** 2026-12-08T18:33:27.839892+00:00
+**Scraped:** 2026-12-09T20:50:04.518464+00:00
 
-Netskope Release Notes Hotfix Version 117.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 117.1.0
 Published on: July 17
 th
@@ -12462,7 +12465,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.07
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-07
 **Last Modified:** 2025-08-31T02:04:39+00:00
-**Scraped:** 2026-12-08T18:33:28.930227+00:00
+**Scraped:** 2026-12-09T20:50:05.565450+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.07 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.07
@@ -12477,9 +12480,8 @@ What's New
 ## Netskope Release Notes Version 118.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-118-0-0
 **Last Modified:** 2025-08-31T09:58:54+00:00
-**Scraped:** 2026-12-08T18:33:31.111250+00:00
+**Scraped:** 2026-12-09T20:50:07.662145+00:00
 
-Netskope Release Notes Version 118.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 118.0.0
 Published on: August 5
 th
@@ -12513,9 +12515,8 @@ Deprecated
 ## Netskope Release Notes Version 118.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-118-0-0
 **Last Modified:** 2025-08-31T01:58:04+00:00
-**Scraped:** 2026-12-08T18:33:32.193934+00:00
+**Scraped:** 2026-12-09T20:50:08.715438+00:00
 
-Netskope Release Notes Version 118.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 118.0.0
 Published on: August 5
 th
@@ -12549,7 +12550,7 @@ Deprecated
 ## Netskope Release Notes Version 118.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-118-0-0
 **Last Modified:** 2025-08-31T01:58:05+00:00
-**Scraped:** 2026-12-08T18:33:33.290882+00:00
+**Scraped:** 2026-12-09T20:50:09.766439+00:00
 
 Netskope Release Notes Version 118.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 118.0.0
@@ -12585,7 +12586,7 @@ Deprecated
 ## Netskope Release Notes Version 118.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-118-0-0
 **Last Modified:** 2025-08-31T01:58:06+00:00
-**Scraped:** 2026-12-08T18:33:34.388635+00:00
+**Scraped:** 2026-12-09T20:50:10.836338+00:00
 
 Netskope Release Notes Version 118.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 118.0.0
@@ -12621,7 +12622,7 @@ Deprecated
 ## Netskope Release Notes Version 118.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-118-0-0
 **Last Modified:** 2025-08-31T01:58:07+00:00
-**Scraped:** 2026-12-08T18:33:35.489297+00:00
+**Scraped:** 2026-12-09T20:50:11.904001+00:00
 
 Netskope Release Notes Version 118.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 118.0.0
@@ -12657,7 +12658,7 @@ Deprecated
 ## On-Premises Appliance Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-117-0-0
 **Last Modified:** 2025-08-31T02:07:43+00:00
-**Scraped:** 2026-12-08T18:33:36.593299+00:00
+**Scraped:** 2026-12-09T20:50:12.955561+00:00
 
 On-Premises Appliance Release Notes Version 117.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 117.0.0
@@ -12743,7 +12744,7 @@ Fixed Issues
 ## Virtual Appliance Release Notes Version 117.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-117-0-0
 **Last Modified:** 2025-08-31T02:06:22+00:00
-**Scraped:** 2026-12-08T18:33:39.889305+00:00
+**Scraped:** 2026-12-09T20:50:16.132409+00:00
 
 Virtual Appliance Release Notes Version 117.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 117.0.0
@@ -12834,9 +12835,8 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 118.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-118-1-0
 **Last Modified:** 2025-08-31T09:58:53+00:00
-**Scraped:** 2026-12-08T18:33:43.256519+00:00
+**Scraped:** 2026-12-09T20:50:19.579793+00:00
 
-Netskope Release Notes Hotfix Version 118.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 118.1.0
 Published on: August 19
 th
@@ -12858,7 +12858,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 118.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-118-1-0
 **Last Modified:** 2025-08-31T01:57:52+00:00
-**Scraped:** 2026-12-08T18:33:44.351151+00:00
+**Scraped:** 2026-12-09T20:50:20.640862+00:00
 
 Netskope Release Notes Hotfix Version 118.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 118.1.0
@@ -12882,7 +12882,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 118.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-118-1-0
 **Last Modified:** 2025-08-31T01:57:53+00:00
-**Scraped:** 2026-12-08T18:33:45.460661+00:00
+**Scraped:** 2026-12-09T20:50:21.705046+00:00
 
 Netskope Release Notes Hotfix Version 118.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 118.1.0
@@ -12906,7 +12906,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.08
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-08
 **Last Modified:** 2025-08-31T02:04:37+00:00
-**Scraped:** 2026-12-08T18:33:50.992054+00:00
+**Scraped:** 2026-12-09T20:50:26.985354+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.08 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.08
@@ -12921,7 +12921,7 @@ What's New
 ## Netskope Release Notes Version 119.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-119-0-0
 **Last Modified:** 2025-08-31T09:58:52+00:00
-**Scraped:** 2026-12-08T18:33:53.179408+00:00
+**Scraped:** 2026-12-09T20:50:29.114960+00:00
 
 Netskope Release Notes Version 119.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 119.0.0
@@ -12968,7 +12968,7 @@ Deprecated
 ## Netskope Release Notes Version 119.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-119-0-0
 **Last Modified:** 2026-06-09T18:01:48+00:00
-**Scraped:** 2026-12-08T18:33:54.296529+00:00
+**Scraped:** 2026-12-09T20:50:30.188302+00:00
 
 Netskope Release Notes Version 119.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 119.0.0
@@ -13015,7 +13015,7 @@ Deprecated
 ## Netskope Release Notes Version 119.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-119-0-0
 **Last Modified:** 2025-08-31T01:57:59+00:00
-**Scraped:** 2026-12-08T18:33:55.401547+00:00
+**Scraped:** 2026-12-09T20:50:31.268838+00:00
 
 Netskope Release Notes Version 119.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 119.0.0
@@ -13062,7 +13062,7 @@ Deprecated
 ## Netskope Release Notes Version 119.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-119-0-0
 **Last Modified:** 2025-08-31T01:58:00+00:00
-**Scraped:** 2026-12-08T18:33:56.809404+00:00
+**Scraped:** 2026-12-09T20:50:32.324131+00:00
 
 Netskope Release Notes Version 119.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 119.0.0
@@ -13109,7 +13109,7 @@ Deprecated
 ## Netskope Release Notes Version 119.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-119-0-0
 **Last Modified:** 2025-08-31T01:58:02+00:00
-**Scraped:** 2026-12-08T18:33:57.913166+00:00
+**Scraped:** 2026-12-09T20:50:33.397770+00:00
 
 Netskope Release Notes Version 119.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 119.0.0
@@ -13156,7 +13156,7 @@ Deprecated
 ## Netskope Digital Experience Management Release Notes for September 2024
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-september-2024
 **Last Modified:** 2025-08-31T02:03:21+00:00
-**Scraped:** 2026-12-08T18:34:00.109531+00:00
+**Scraped:** 2026-12-09T20:50:35.531471+00:00
 
 Netskope Digital Experience Management Release Notes for September 2024 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for September 2024
@@ -13210,7 +13210,7 @@ This RCA functionality for user experience score will help accelerate problem id
 ## Netskope Digital Experience Management Release Notes for August 2024
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-august-2024
 **Last Modified:** 2025-08-31T02:03:23+00:00
-**Scraped:** 2026-12-08T18:34:01.194716+00:00
+**Scraped:** 2026-12-09T20:50:36.604949+00:00
 
 Netskope Digital Experience Management Release Notes for August 2024 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for August 2024
@@ -13261,7 +13261,7 @@ The app filter has been revamped to display a preset list of configured applicat
 ## Netskope Release Notes Hotfix Version 119.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-119-1-0
 **Last Modified:** 2025-08-31T09:58:51+00:00
-**Scraped:** 2026-12-08T18:34:05.671779+00:00
+**Scraped:** 2026-12-09T20:50:40.846146+00:00
 
 Netskope Release Notes Hotfix Version 119.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 119.1.0
@@ -13289,7 +13289,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 119.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-119-1-0
 **Last Modified:** 2025-08-31T01:57:55+00:00
-**Scraped:** 2026-12-08T18:34:06.756119+00:00
+**Scraped:** 2026-12-09T20:50:41.911688+00:00
 
 Netskope Release Notes Hotfix Version 119.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 119.1.0
@@ -13317,7 +13317,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 119.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-119-1-0
 **Last Modified:** 2025-08-31T01:57:57+00:00
-**Scraped:** 2026-12-08T18:34:07.851331+00:00
+**Scraped:** 2026-12-09T20:50:42.980691+00:00
 
 Netskope Release Notes Hotfix Version 119.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 119.1.0
@@ -13345,7 +13345,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 119.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-119-1-0
 **Last Modified:** 2025-08-31T01:57:56+00:00
-**Scraped:** 2026-12-08T18:34:08.945736+00:00
+**Scraped:** 2026-12-09T20:50:44.051360+00:00
 
 Netskope Release Notes Hotfix Version 119.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 119.1.0
@@ -13373,7 +13373,7 @@ Known Issues
 ## Netskope Release Notes Version 120.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-120-0-0
 **Last Modified:** 2025-08-31T09:58:50+00:00
-**Scraped:** 2026-12-08T18:34:11.216375+00:00
+**Scraped:** 2026-12-09T20:50:46.190258+00:00
 
 Netskope Release Notes Version 120.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 120.0.0
@@ -13408,7 +13408,7 @@ Deprecated
 ## Netskope Release Notes Version 120.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-120-0-0
 **Last Modified:** 2025-08-31T01:57:47+00:00
-**Scraped:** 2026-12-08T18:34:12.298569+00:00
+**Scraped:** 2026-12-09T20:50:47.262484+00:00
 
 Netskope Release Notes Version 120.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 120.0.0
@@ -13443,7 +13443,7 @@ Deprecated
 ## Netskope Release Notes Version 120.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-120-0-0
 **Last Modified:** 2025-08-31T01:57:48+00:00
-**Scraped:** 2026-12-08T18:34:13.442691+00:00
+**Scraped:** 2026-12-09T20:50:48.332230+00:00
 
 Netskope Release Notes Version 120.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 120.0.0
@@ -13478,7 +13478,7 @@ Deprecated
 ## Netskope Release Notes Version 120.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-120-0-0
 **Last Modified:** 2025-08-31T01:57:49+00:00
-**Scraped:** 2026-12-08T18:34:14.543301+00:00
+**Scraped:** 2026-12-09T20:50:49.405991+00:00
 
 Netskope Release Notes Version 120.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 120.0.0
@@ -13513,7 +13513,7 @@ Deprecated
 ## Netskope Release Notes Version 120.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-120-0-0
 **Last Modified:** 2025-08-31T01:57:50+00:00
-**Scraped:** 2026-12-08T18:34:15.669929+00:00
+**Scraped:** 2026-12-09T20:50:50.482966+00:00
 
 Netskope Release Notes Version 120.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 120.0.0
@@ -13548,9 +13548,8 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 120.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-120-1-0
 **Last Modified:** 2025-08-31T09:58:49+00:00
-**Scraped:** 2026-12-08T18:34:18.942826+00:00
+**Scraped:** 2026-12-09T20:50:53.653035+00:00
 
-Netskope Release Notes Hotfix Version 120.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.0
 Published on: October 17
 th
@@ -13576,7 +13575,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 120.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-120-1-0
 **Last Modified:** 2025-08-31T01:57:44+00:00
-**Scraped:** 2026-12-08T18:34:20.028920+00:00
+**Scraped:** 2026-12-09T20:50:54.701573+00:00
 
 Netskope Release Notes Hotfix Version 120.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.0
@@ -13604,7 +13603,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 120.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-120-1-0
 **Last Modified:** 2025-08-31T01:57:45+00:00
-**Scraped:** 2026-12-08T18:34:21.127948+00:00
+**Scraped:** 2026-12-09T20:50:55.754161+00:00
 
 Netskope Release Notes Hotfix Version 120.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.0
@@ -13632,7 +13631,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 120.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-120-1-0
 **Last Modified:** 2025-08-31T01:57:46+00:00
-**Scraped:** 2026-12-08T18:34:22.220002+00:00
+**Scraped:** 2026-12-09T20:50:56.861669+00:00
 
 Netskope Release Notes Hotfix Version 120.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.0
@@ -13660,7 +13659,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 120.1.3
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-120-1-3
 **Last Modified:** 2025-08-31T09:58:47+00:00
-**Scraped:** 2026-12-08T18:34:23.299677+00:00
+**Scraped:** 2026-12-09T20:50:57.914220+00:00
 
 Netskope Release Notes Hotfix Version 120.1.3 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.3
@@ -13683,7 +13682,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 120.1.2
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-120-1-2
 **Last Modified:** 2025-08-31T09:58:48+00:00
-**Scraped:** 2026-12-08T18:34:24.381540+00:00
+**Scraped:** 2026-12-09T20:50:58.979801+00:00
 
 Netskope Release Notes Hotfix Version 120.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.2
@@ -13706,7 +13705,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 120.1.2
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-121-1-2
 **Last Modified:** 2025-08-31T01:57:42+00:00
-**Scraped:** 2026-12-08T18:34:25.474473+00:00
+**Scraped:** 2026-12-09T20:51:00.090795+00:00
 
 Netskope Release Notes Hotfix Version 120.1.2 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.2
@@ -13729,7 +13728,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 120.1.3
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-120-1-3
 **Last Modified:** 2025-08-31T01:57:40+00:00
-**Scraped:** 2026-12-08T18:34:26.553658+00:00
+**Scraped:** 2026-12-09T20:51:01.156936+00:00
 
 Netskope Release Notes Hotfix Version 120.1.3 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.3
@@ -13752,7 +13751,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 5.1.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-5-1-0
 **Last Modified:** 2025-08-31T02:04:00+00:00
-**Scraped:** 2026-12-08T18:34:27.664986+00:00
+**Scraped:** 2026-12-09T20:51:02.223867+00:00
 
 Netskope Cloud Exchange Release Notes Version 5.1.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 5.1.0
@@ -13956,9 +13955,8 @@ ServiceNow
 ## Netskope Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-121-0-0
 **Last Modified:** 2025-08-31T09:58:46+00:00
-**Scraped:** 2026-12-08T18:34:28.768638+00:00
+**Scraped:** 2026-12-09T20:51:03.273118+00:00
 
-Netskope Release Notes Version 121.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 121.0.0
 Published on: November 4
 th
@@ -13991,8 +13989,9 @@ Deprecated
 ## Netskope Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-121-0-0
 **Last Modified:** 2025-08-31T01:57:33+00:00
-**Scraped:** 2026-12-08T18:34:29.873359+00:00
+**Scraped:** 2026-12-09T20:51:04.324449+00:00
 
+Netskope Release Notes Version 121.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 121.0.0
 Published on: November 4
 th
@@ -14025,7 +14024,7 @@ Deprecated
 ## Netskope Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-121-0-0
 **Last Modified:** 2025-08-31T01:57:34+00:00
-**Scraped:** 2026-12-08T18:34:30.979797+00:00
+**Scraped:** 2026-12-09T20:51:05.377170+00:00
 
 Netskope Release Notes Version 121.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 121.0.0
@@ -14060,7 +14059,7 @@ Deprecated
 ## Netskope Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-121-0-0
 **Last Modified:** 2025-08-31T01:57:35+00:00
-**Scraped:** 2026-12-08T18:34:32.080765+00:00
+**Scraped:** 2026-12-09T20:51:06.445557+00:00
 
 Netskope Release Notes Version 121.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 121.0.0
@@ -14095,7 +14094,7 @@ Deprecated
 ## Netskope Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-121-0-0
 **Last Modified:** 2025-08-31T01:57:36+00:00
-**Scraped:** 2026-12-08T18:34:33.163509+00:00
+**Scraped:** 2026-12-09T20:51:07.518562+00:00
 
 Netskope Release Notes Version 121.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 121.0.0
@@ -14130,9 +14129,8 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 117.0.8
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-117-0-8
 **Last Modified:** 2025-08-31T09:58:55+00:00
-**Scraped:** 2026-12-08T18:34:35.365274+00:00
+**Scraped:** 2026-12-09T20:51:09.634798+00:00
 
-Netskope Release Notes Hotfix Version 117.0.8 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 117.0.8
 We are excited to announce our release 117.0.8 updates! Get the latest features, issues fixed, and other updates in this release.
 Though this release does not have any notable new features and enhancements or bug fixes, it includes internal bug fixes and enhancements.
@@ -14150,7 +14148,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 117.0.8
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-117-0-8
 **Last Modified:** 2025-08-31T01:58:12+00:00
-**Scraped:** 2026-12-08T18:34:36.447095+00:00
+**Scraped:** 2026-12-09T20:51:10.682853+00:00
 
 Netskope Release Notes Hotfix Version 117.0.8 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 117.0.8
@@ -14170,9 +14168,8 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 121.0.7
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-121-0-7
 **Last Modified:** 2025-08-31T09:58:45+00:00
-**Scraped:** 2026-12-08T18:34:38.625040+00:00
+**Scraped:** 2026-12-09T20:51:12.798231+00:00
 
-Netskope Release Notes Hotfix Version 121.0.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 121.0.7
 Published on: November 20
 th
@@ -14194,9 +14191,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 121.0.7
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-121-0-7
 **Last Modified:** 2025-08-31T01:57:29+00:00
-**Scraped:** 2026-12-08T18:34:39.719483+00:00
+**Scraped:** 2026-12-09T20:51:13.847233+00:00
 
-Netskope Release Notes Hotfix Version 121.0.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 121.0.7
 Published on: November 20
 th
@@ -14218,7 +14214,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 121.0.7
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-121-0-7
 **Last Modified:** 2025-08-31T01:57:30+00:00
-**Scraped:** 2026-12-08T18:34:40.831329+00:00
+**Scraped:** 2026-12-09T20:51:14.913641+00:00
 
 Netskope Release Notes Hotfix Version 121.0.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 121.0.7
@@ -14242,7 +14238,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 121.0.7
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-121-0-7
 **Last Modified:** 2025-08-31T01:57:31+00:00
-**Scraped:** 2026-12-08T18:34:41.924926+00:00
+**Scraped:** 2026-12-09T20:51:15.990827+00:00
 
 Netskope Release Notes Hotfix Version 121.0.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 121.0.7
@@ -14266,7 +14262,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.11
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-11
 **Last Modified:** 2025-08-31T02:04:35+00:00
-**Scraped:** 2026-12-08T18:34:43.006065+00:00
+**Scraped:** 2026-12-09T20:51:17.053439+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.11 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.11
@@ -14281,7 +14277,7 @@ What's New
 ## Netskope Release Notes Version 122.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-122-0-0
 **Last Modified:** 2025-08-31T09:58:44+00:00
-**Scraped:** 2026-12-08T18:34:45.186490+00:00
+**Scraped:** 2026-12-09T20:51:19.260411+00:00
 
 Netskope Release Notes Version 122.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 122.0.0
@@ -14319,7 +14315,7 @@ Deprecated
 ## Netskope Release Notes Version 122.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-122-0-0
 **Last Modified:** 2025-08-31T01:57:25+00:00
-**Scraped:** 2026-12-08T18:34:46.290005+00:00
+**Scraped:** 2026-12-09T20:51:20.738943+00:00
 
 Netskope Release Notes Version 122.0.0
 Published on: December 3
@@ -14356,7 +14352,7 @@ Deprecated
 ## Netskope Release Notes Version 122.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-122-0-0
 **Last Modified:** 2025-08-31T01:57:26+00:00
-**Scraped:** 2026-12-08T18:34:47.385693+00:00
+**Scraped:** 2026-12-09T20:51:21.793314+00:00
 
 Netskope Release Notes Version 122.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 122.0.0
@@ -14394,7 +14390,7 @@ Deprecated
 ## Netskope Release Notes Version 122.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-122-0-0
 **Last Modified:** 2025-08-31T01:57:26+00:00
-**Scraped:** 2026-12-08T18:34:48.486939+00:00
+**Scraped:** 2026-12-09T20:51:22.871519+00:00
 
 Netskope Release Notes Version 122.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 122.0.0
@@ -14432,7 +14428,7 @@ Deprecated
 ## Netskope Release Notes Version 122.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-122-0-0
 **Last Modified:** 2025-08-31T01:57:27+00:00
-**Scraped:** 2026-12-08T18:34:49.571648+00:00
+**Scraped:** 2026-12-09T20:51:23.927815+00:00
 
 Netskope Release Notes Version 122.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 122.0.0
@@ -14470,7 +14466,7 @@ Deprecated
 ## On-Premises Appliance Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/on-premises-appliance-release-notes-version-121-0-0
 **Last Modified:** 2025-08-31T02:07:38+00:00
-**Scraped:** 2026-12-08T18:34:52.952629+00:00
+**Scraped:** 2026-12-09T20:51:27.133874+00:00
 
 On-Premises Appliance Release Notes Version 121.0.0 - Netskope Technical Documentation
 On-Premises Appliance Release Notes Version 121.0.0
@@ -14556,7 +14552,7 @@ Fixed Issues
 ## Virtual Appliance Release Notes Version 121.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-121-0-0
 **Last Modified:** 2025-08-31T02:06:17+00:00
-**Scraped:** 2026-12-08T18:34:56.227461+00:00
+**Scraped:** 2026-12-09T20:51:30.325804+00:00
 
 Virtual Appliance Release Notes Version 121.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 121.0.0
@@ -14649,7 +14645,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 24.12
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-24-12
 **Last Modified:** 2025-08-31T02:04:33+00:00
-**Scraped:** 2026-12-08T18:35:00.850628+00:00
+**Scraped:** 2026-12-09T20:51:34.584056+00:00
 
 Netskope Device Intelligence Release Notes in Version 24.12 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 24.12
@@ -14664,7 +14660,7 @@ What's New
 ## Netskope One DSPM 10.0 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-10-0-release-notes
 **Last Modified:** 2025-08-31T02:45:09+00:00
-**Scraped:** 2026-12-08T18:35:04.203354+00:00
+**Scraped:** 2026-12-09T20:51:37.751381+00:00
 
 Netskope One DSPM 10.0 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 10.0 Release Notes
@@ -14680,7 +14676,7 @@ With Netskope, your data can be protected both at-rest and in-motion, in one uni
 ## Netskope One DSPM 9.5 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-9-5-release-notes
 **Last Modified:** 2025-08-31T02:45:10+00:00
-**Scraped:** 2026-12-08T18:35:05.297400+00:00
+**Scraped:** 2026-12-09T20:51:38.811999+00:00
 
 Netskope One DSPM 9.5 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 9.5 Release Notes
@@ -14699,7 +14695,7 @@ The Data Store Inventory page now displays an icon above the table that, when cl
 ## Netskope One DSPM 9.4 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-9-4-release-notes
 **Last Modified:** 2025-08-31T02:45:10+00:00
-**Scraped:** 2026-12-08T18:35:06.391892+00:00
+**Scraped:** 2026-12-09T20:51:39.889020+00:00
 
 Netskope One DSPM 9.4 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 9.4 Release Notes
@@ -14718,7 +14714,7 @@ You’ll now be prompted to include your Commvault tenant URL while configuring 
 ## Netskope One DSPM 9.3 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-9-3-release-notes
 **Last Modified:** 2025-08-31T02:45:11+00:00
-**Scraped:** 2026-12-08T18:35:07.488784+00:00
+**Scraped:** 2026-12-09T20:51:40.950219+00:00
 
 Netskope One DSPM 9.3 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 9.3 Release Notes
@@ -14734,7 +14730,7 @@ Netskope One DSPM now supports discovery and classification for Spanner, the ful
 ## Netskope One DSPM 9.2 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-9-2-release-notes
 **Last Modified:** 2025-08-31T02:45:12+00:00
-**Scraped:** 2026-12-08T18:35:08.587708+00:00
+**Scraped:** 2026-12-09T20:51:42.015603+00:00
 
 Netskope One DSPM 9.2 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 9.2 Release Notes
@@ -14756,7 +14752,7 @@ This empowers organizations with sensitive Indian data to quickly realize value,
 ## Netskope One DSPM 9.1 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-9-1-release-notes
 **Last Modified:** 2025-08-31T02:45:13+00:00
-**Scraped:** 2026-12-08T18:35:09.683016+00:00
+**Scraped:** 2026-12-09T20:51:43.064025+00:00
 
 Netskope One DSPM 9.1 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 9.1 Release Notes
@@ -14778,7 +14774,7 @@ Netskope One DSPM now offers built-in Sensitive Data Types for India Permanent A
 ## Netskope One DSPM 9.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-9-0-release-notes
 **Last Modified:** 2025-08-31T02:45:14+00:00
-**Scraped:** 2026-12-08T18:35:10.780398+00:00
+**Scraped:** 2026-12-09T20:51:44.129267+00:00
 
 Netskope One DSPM 9.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 9.0 release notes
@@ -14809,7 +14805,7 @@ You can also see a count of fields or files tagged with a specific data tag on t
 ## Netskope One DSPM 8.3 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-8-3-release-notes
 **Last Modified:** 2025-08-31T02:45:15+00:00
-**Scraped:** 2026-12-08T18:35:11.876396+00:00
+**Scraped:** 2026-12-09T20:51:45.194959+00:00
 
 Netskope One DSPM 8.3 release notes - Netskope Technical Documentation
 Netskope One DSPM 8.3 release notes
@@ -14826,7 +14822,7 @@ The number of sensitive files sampled in an unstructured data store now appears 
 ## Netskope One DSPM 8.2 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-8-2-release-notes
 **Last Modified:** 2025-08-31T02:45:15+00:00
-**Scraped:** 2026-12-08T18:35:12.969937+00:00
+**Scraped:** 2026-12-09T20:51:46.256241+00:00
 
 Netskope One DSPM 8.2 release notes - Netskope Technical Documentation
 Netskope One DSPM 8.2 release notes
@@ -14845,7 +14841,7 @@ We polished our infrastructure onboarding templates and improved count displays 
 ## Netskope One DSPM 8.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-8-1-release-notes
 **Last Modified:** 2025-08-31T02:45:16+00:00
-**Scraped:** 2026-12-08T18:35:14.143282+00:00
+**Scraped:** 2026-12-09T20:51:47.323095+00:00
 
 Netskope One DSPM 8.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 8.1 release notes
@@ -14872,8 +14868,9 @@ Prior to 8.1, customers managing Netskope One DSPM access via IDP were required 
 ## Netskope One DSPM 8.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-8-0-release-notes
 **Last Modified:** 2025-08-31T02:45:17+00:00
-**Scraped:** 2026-12-08T18:35:15.222229+00:00
+**Scraped:** 2026-12-09T20:51:48.391186+00:00
 
+Netskope One DSPM 8.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 8.0 release notes
 Major New Features
 Snapshots for AWS RDS Data Store Connections
@@ -14899,7 +14896,7 @@ You’ll now see exactly how many sensitive files, mapped usernames, open alerts
 ## Netskope One DSPM 7.3 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-7-3-release-notes
 **Last Modified:** 2025-08-31T02:45:18+00:00
-**Scraped:** 2026-12-08T18:35:16.303013+00:00
+**Scraped:** 2026-12-09T20:51:49.464092+00:00
 
 Netskope One DSPM 7.3 release notes - Netskope Technical Documentation
 Netskope One DSPM 7.3 release notes
@@ -14923,7 +14920,7 @@ Exported CSV files from the Data Store Inventory page now show additional inform
 ## Netskope One DSPM 7.2 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-7-2-release-notes
 **Last Modified:** 2025-08-31T02:45:19+00:00
-**Scraped:** 2026-12-08T18:35:17.382326+00:00
+**Scraped:** 2026-12-09T20:51:50.523932+00:00
 
 Netskope One DSPM 7.2 release notes - Netskope Technical Documentation
 Netskope One DSPM 7.2 release notes
@@ -14942,7 +14939,7 @@ When configuring Single Sign-On (SSO) and Identity Provider (IDP)-based user man
 ## Netskope One DSPM 7.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-7-1-release-notes
 **Last Modified:** 2025-08-31T02:45:20+00:00
-**Scraped:** 2026-12-08T18:35:18.482560+00:00
+**Scraped:** 2026-12-09T20:51:51.588930+00:00
 
 Netskope One DSPM 7.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 7.1 release notes
@@ -14969,7 +14966,7 @@ When adding GCP Organization infrastructure, you can now automatically onboard n
 ## Netskope One DSPM 7.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-7-0-release-notes
 **Last Modified:** 2025-08-31T02:45:20+00:00
-**Scraped:** 2026-12-08T18:35:19.564706+00:00
+**Scraped:** 2026-12-09T20:51:52.639421+00:00
 
 Netskope One DSPM 7.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 7.0 release notes
@@ -15000,7 +14997,7 @@ Netskope One DSPM’s User Assessment page provides comprehensive user risk prof
 ## Netskope One DSPM 6.5 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-6-5-release-notes
 **Last Modified:** 2025-08-31T02:45:21+00:00
-**Scraped:** 2026-12-08T18:35:20.660522+00:00
+**Scraped:** 2026-12-09T20:51:53.703050+00:00
 
 Netskope One DSPM 6.5 release notes - Netskope Technical Documentation
 Netskope One DSPM 6.5 release notes
@@ -15027,7 +15024,7 @@ When editing a Sensitive Data Type from the Classification Management page, you 
 ## Netskope One DSPM 6.4 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-6-4-release-notes
 **Last Modified:** 2025-08-31T02:45:22+00:00
-**Scraped:** 2026-12-08T18:35:21.752691+00:00
+**Scraped:** 2026-12-09T20:51:54.770852+00:00
 
 Netskope One DSPM 6.4 release notes - Netskope Technical Documentation
 Netskope One DSPM 6.4 release notes
@@ -15051,7 +15048,7 @@ Misconfiguration Risk in your Data Stores now appears as specific risk scores, c
 ## Netskope One DSPM 6.3 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-6-3-release-notes
 **Last Modified:** 2025-08-31T02:45:23+00:00
-**Scraped:** 2026-12-08T18:35:22.849627+00:00
+**Scraped:** 2026-12-09T20:51:55.843232+00:00
 
 Netskope One DSPM 6.3 release notes - Netskope Technical Documentation
 Netskope One DSPM 6.3 release notes
@@ -15078,7 +15075,7 @@ Netskope One DSPM now displays the count of users with access to each field on t
 ## Netskope One DSPM 6.2 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-6-2-release-notes
 **Last Modified:** 2025-08-31T02:45:24+00:00
-**Scraped:** 2026-12-08T18:35:24.036070+00:00
+**Scraped:** 2026-12-09T20:51:56.906146+00:00
 
 Netskope One DSPM 6.2 release notes - Netskope Technical Documentation
 Netskope One DSPM 6.2 release notes
@@ -15115,7 +15112,7 @@ Netskope One DSPM has expanded its Oracle connector coverage and can now classif
 ## Netskope One DSPM 6.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-6-1-release-notes
 **Last Modified:** 2025-08-31T02:45:24+00:00
-**Scraped:** 2026-12-08T18:35:25.117414+00:00
+**Scraped:** 2026-12-09T20:51:57.977683+00:00
 
 Netskope One DSPM 6.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 6.1 release notes
@@ -15164,7 +15161,7 @@ PCI
 ## Netskope One DSPM 6.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-6-0-release-notes
 **Last Modified:** 2025-08-31T02:45:59+00:00
-**Scraped:** 2026-12-08T18:35:26.215528+00:00
+**Scraped:** 2026-12-09T20:51:59.046400+00:00
 
 Netskope One DSPM 6.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 6.0 release notes
@@ -15224,7 +15221,7 @@ The Employee Tag “Whitelist” has been replace by “Allowlist”. In additio
 ## Netskope One DSPM 5.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-5-1-release-notes
 **Last Modified:** 2025-08-31T02:46:00+00:00
-**Scraped:** 2026-12-08T18:35:27.296295+00:00
+**Scraped:** 2026-12-09T20:52:00.146781+00:00
 
 Netskope One DSPM 5.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 5.1 release notes
@@ -15262,7 +15259,7 @@ To access the new knowledge base, please log into the Netskope One DSPM applicat
 ## Netskope One DSPM 5.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-5-0-release-notes
 **Last Modified:** 2025-08-31T02:46:01+00:00
-**Scraped:** 2026-12-08T18:35:28.389803+00:00
+**Scraped:** 2026-12-09T20:52:01.207066+00:00
 
 Netskope One DSPM 5.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 5.0 release notes
@@ -15285,7 +15282,7 @@ We have expanded our NoSQL connector coverage to AWS DynamoDB. We can now classi
 ## Netskope One DSPM 4.3 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-4-3-release-notes
 **Last Modified:** 2025-08-31T02:46:02+00:00
-**Scraped:** 2026-12-08T18:35:29.581152+00:00
+**Scraped:** 2026-12-09T20:52:02.289570+00:00
 
 Netskope One DSPM 4.3 release notes - Netskope Technical Documentation
 Netskope One DSPM 4.3 release notes
@@ -15312,7 +15309,7 @@ We have expanded our connector coverage to SAP HANA. We can now classify sensiti
 ## Netskope One DSPM 4.2 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-4-2-release-notes
 **Last Modified:** 2025-08-31T02:46:04+00:00
-**Scraped:** 2026-12-08T18:35:30.679100+00:00
+**Scraped:** 2026-12-09T20:52:03.348765+00:00
 
 Netskope One DSPM 4.2 release notes - Netskope Technical Documentation
 Netskope One DSPM 4.2 release notes
@@ -15336,7 +15333,7 @@ We now support sending JSON notifications via Google Pub/Sub between different G
 ## Netskope One DSPM 4.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-4-1-release-notes
 **Last Modified:** 2025-08-31T02:46:04+00:00
-**Scraped:** 2026-12-08T18:35:31.760855+00:00
+**Scraped:** 2026-12-09T20:52:04.411943+00:00
 
 Netskope One DSPM 4.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 4.1 release notes
@@ -15378,7 +15375,7 @@ Empty Fields can now be highlighted in Netskope One DSPM and are automatically M
 ## Netskope One DSPM 4.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-4-0-release-notes
 **Last Modified:** 2025-08-31T02:46:05+00:00
-**Scraped:** 2026-12-08T18:35:32.858407+00:00
+**Scraped:** 2026-12-09T20:52:05.473933+00:00
 
 Netskope One DSPM 4.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 4.0 release notes
@@ -15420,7 +15417,7 @@ The Dashboard and Executive Reports now include two new Task-related widgets whi
 ## Netskope One DSPM 3.2 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-3-2-release-notes
 **Last Modified:** 2025-08-31T02:46:06+00:00
-**Scraped:** 2026-12-08T18:35:33.957719+00:00
+**Scraped:** 2026-12-09T20:52:06.540435+00:00
 
 Netskope One DSPM 3.2 release notes - Netskope Technical Documentation
 Netskope One DSPM 3.2 release notes
@@ -15475,7 +15472,7 @@ We have also added a flag for Masked fields in our Classification Table to enabl
 ## Netskope One DSPM 3.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-3-1-release-notes
 **Last Modified:** 2025-08-31T02:46:07+00:00
-**Scraped:** 2026-12-08T18:35:35.039672+00:00
+**Scraped:** 2026-12-09T20:52:07.611628+00:00
 
 Netskope One DSPM 3.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 3.1 release notes
@@ -15520,7 +15517,7 @@ We have a new, more scalable UI for the Data Stores Page which includes Discover
 ## Netskope One DSPM 3.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-3-0-release-notes
 **Last Modified:** 2025-08-31T02:46:08+00:00
-**Scraped:** 2026-12-08T18:35:36.135457+00:00
+**Scraped:** 2026-12-09T20:52:08.675852+00:00
 
 Netskope One DSPM 3.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 3.0 release notes
@@ -15559,7 +15556,7 @@ Data Modified: Generates an alert when an INSERT, UPDATE or DELETE operation was
 ## Netskope One DSPM 2.1.3 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-2-1-3-release-notes
 **Last Modified:** 2025-08-31T02:46:09+00:00
-**Scraped:** 2026-12-08T18:35:37.322596+00:00
+**Scraped:** 2026-12-09T20:52:09.745909+00:00
 
 Netskope One DSPM 2.1.3 release notes - Netskope Technical Documentation
 Netskope One DSPM 2.1.3 release notes
@@ -15579,7 +15576,7 @@ To help organize policies, users can optionally create policy categories. Polici
 ## Netskope One DSPM 2.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-2-0-release-notes
 **Last Modified:** 2025-08-31T02:46:10+00:00
-**Scraped:** 2026-12-08T18:35:38.419156+00:00
+**Scraped:** 2026-12-09T20:52:10.808196+00:00
 
 Netskope One DSPM 2.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 2.0 release notes
@@ -15605,7 +15602,7 @@ Netskope One DSPM includes a number of new data visualizations throughout the pr
 ## Netskope One DSPM 1.2 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-1-2-release-notes
 **Last Modified:** 2025-08-31T02:46:11+00:00
-**Scraped:** 2026-12-08T18:35:39.512284+00:00
+**Scraped:** 2026-12-09T20:52:11.873923+00:00
 
 Netskope One DSPM 1.2 release notes - Netskope Technical Documentation
 Netskope One DSPM 1.2 release notes
@@ -15637,8 +15634,9 @@ A number of performance optimizations were added to increase the throughput and 
 ## Netskope One DSPM 1.1 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-1-1-release-notes
 **Last Modified:** 2025-08-31T02:46:12+00:00
-**Scraped:** 2026-12-08T18:35:40.592275+00:00
+**Scraped:** 2026-12-09T20:52:12.936926+00:00
 
+Netskope One DSPM 1.1 release notes - Netskope Technical Documentation
 Netskope One DSPM 1.1 release notes
 Major New Features
 Alerts by Employee:  Dashboard Widget and Page
@@ -15675,9 +15673,8 @@ Some minor bugs were fixed, including the ability to add a new data warehouse an
 ## Netskope One DSPM 1.0 release notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-1-0-release-notes
 **Last Modified:** 2025-08-31T02:46:12+00:00
-**Scraped:** 2026-12-08T18:35:41.684289+00:00
+**Scraped:** 2026-12-09T20:52:13.990128+00:00
 
-Netskope One DSPM 1.0 release notes - Netskope Technical Documentation
 Netskope One DSPM 1.0 release notes
 Major New Features
 First-Time User Onboarding
@@ -15716,7 +15713,7 @@ Administrators can create a SNS topic — Netskope One DSPM alerts and system no
 ## Netskope Release Notes Hotfix Version 122.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-122-1-0
 **Last Modified:** 2025-08-31T09:58:43+00:00
-**Scraped:** 2026-12-08T18:35:43.860553+00:00
+**Scraped:** 2026-12-09T20:52:16.100170+00:00
 
 Netskope Release Notes Hotfix Version 122.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 122.1.0
@@ -15744,7 +15741,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 122.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-122-1-0
 **Last Modified:** 2025-08-31T01:57:21+00:00
-**Scraped:** 2026-12-08T18:35:44.963241+00:00
+**Scraped:** 2026-12-09T20:52:17.150013+00:00
 
 Netskope Release Notes Hotfix Version 122.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 122.1.0
@@ -15772,7 +15769,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 122.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-122-1-0
 **Last Modified:** 2025-08-31T01:57:22+00:00
-**Scraped:** 2026-12-08T18:35:46.058592+00:00
+**Scraped:** 2026-12-09T20:52:18.196675+00:00
 
 Netskope Release Notes Hotfix Version 122.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 122.1.0
@@ -15800,7 +15797,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 122.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-122-1-0
 **Last Modified:** 2025-08-31T01:57:23+00:00
-**Scraped:** 2026-12-08T18:35:47.166789+00:00
+**Scraped:** 2026-12-09T20:52:19.244192+00:00
 
 Netskope Release Notes Hotfix Version 122.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 122.1.0
@@ -15828,7 +15825,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 25.01
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-25-01
 **Last Modified:** 2025-08-31T02:04:32+00:00
-**Scraped:** 2026-12-08T18:35:48.261510+00:00
+**Scraped:** 2026-12-09T20:52:20.620930+00:00
 
 Netskope Device Intelligence Release Notes in Version 25.01 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 25.01
@@ -15843,7 +15840,7 @@ What's New
 ## Netskope One DSPM 10.1 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-10-1-release-notes
 **Last Modified:** 2025-08-31T02:05:24+00:00
-**Scraped:** 2026-12-08T18:35:50.437770+00:00
+**Scraped:** 2026-12-09T20:52:22.755916+00:00
 
 Netskope One DSPM 10.1 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 10.1 Release Notes
@@ -15867,7 +15864,7 @@ article within the legacy DSPM knowledge base (for access, please reach out to y
 ## Netskope Adapter Release Notes  212.251.11
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-212-251-11
 **Last Modified:** 2025-08-31T02:05:51+00:00
-**Scraped:** 2026-12-08T18:35:52.599790+00:00
+**Scraped:** 2026-12-09T20:52:24.878890+00:00
 
 Netskope Adapter Release Notes 212.251.11 - Netskope Technical Documentation
 Netskope Adapter Release Notes  212.251.11
@@ -15885,7 +15882,7 @@ Directory Importer
 ## Netskope Release Notes Version 123.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-123-0-0
 **Last Modified:** 2025-08-31T09:58:42+00:00
-**Scraped:** 2026-12-08T18:35:53.699963+00:00
+**Scraped:** 2026-12-09T20:52:25.930872+00:00
 
 Netskope Release Notes Version 123.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 123.0.0
@@ -15920,7 +15917,7 @@ Deprecated
 ## Netskope Release Notes Version 123.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-123-0-0
 **Last Modified:** 2025-08-31T01:57:16+00:00
-**Scraped:** 2026-12-08T18:35:54.783205+00:00
+**Scraped:** 2026-12-09T20:52:26.985331+00:00
 
 Netskope Release Notes Version 123.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 123.0.0
@@ -15955,9 +15952,8 @@ Deprecated
 ## Netskope Release Notes Version 123.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-123-0-0
 **Last Modified:** 2025-08-31T01:57:18+00:00
-**Scraped:** 2026-12-08T18:35:55.886438+00:00
+**Scraped:** 2026-12-09T20:52:28.044252+00:00
 
-Netskope Release Notes Version 123.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 123.0.0
 Published on: February 3
 rd
@@ -15990,9 +15986,8 @@ Deprecated
 ## Netskope Release Notes Version 123.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-123-0-0
 **Last Modified:** 2025-08-31T01:57:19+00:00
-**Scraped:** 2026-12-08T18:35:56.986156+00:00
+**Scraped:** 2026-12-09T20:52:29.097155+00:00
 
-Netskope Release Notes Version 123.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 123.0.0
 Published on: February 3
 rd
@@ -16025,7 +16020,7 @@ Deprecated
 ## Netskope Release Notes Version 123.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-123-0-0
 **Last Modified:** 2025-08-31T01:57:20+00:00
-**Scraped:** 2026-12-08T18:35:58.279197+00:00
+**Scraped:** 2026-12-09T20:52:30.167040+00:00
 
 Netskope Release Notes Version 123.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 123.0.0
@@ -16060,7 +16055,7 @@ Deprecated
 ## Netskope Release Notes Version 124.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-124-0-0
 **Last Modified:** 2025-08-31T09:58:37+00:00
-**Scraped:** 2026-12-08T18:36:03.854061+00:00
+**Scraped:** 2026-12-09T20:52:35.462313+00:00
 
 Netskope Release Notes Version 124.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 124.0.0
@@ -16087,8 +16082,9 @@ Deprecated
 ## Netskope Release Notes Version 124.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-124-0-0
 **Last Modified:** 2026-03-14T04:50:18+00:00
-**Scraped:** 2026-12-08T18:36:04.936033+00:00
+**Scraped:** 2026-12-09T20:52:36.514222+00:00
 
+Netskope Release Notes Version 124.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 124.0.0
 Published on: March 5, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -16113,7 +16109,7 @@ Deprecated
 ## Netskope Release Notes Version 124.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-124-0-0
 **Last Modified:** 2025-08-31T01:57:09+00:00
-**Scraped:** 2026-12-08T18:36:06.017658+00:00
+**Scraped:** 2026-12-09T20:52:37.565715+00:00
 
 Netskope Release Notes Version 124.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 124.0.0
@@ -16140,7 +16136,7 @@ Deprecated
 ## Netskope Release Notes Version 124.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-124-0-0
 **Last Modified:** 2025-08-31T01:57:10+00:00
-**Scraped:** 2026-12-08T18:36:07.118344+00:00
+**Scraped:** 2026-12-09T20:52:38.615875+00:00
 
 Netskope Release Notes Version 124.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 124.0.0
@@ -16167,7 +16163,7 @@ Deprecated
 ## Netskope Release Notes Version 124.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-124-0-0
 **Last Modified:** 2025-09-02T17:56:51+00:00
-**Scraped:** 2026-12-08T18:36:08.220327+00:00
+**Scraped:** 2026-12-09T20:52:39.669402+00:00
 
 Netskope Release Notes Version 124.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 124.0.0
@@ -16194,7 +16190,7 @@ Deprecated
 ## Netskope One DSPM 10.2 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-10-2-release-notes
 **Last Modified:** 2025-08-31T02:05:23+00:00
-**Scraped:** 2026-12-08T18:36:09.302766+00:00
+**Scraped:** 2026-12-09T20:52:40.720329+00:00
 
 Netskope One DSPM 10.2 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 10.2 Release Notes
@@ -16243,7 +16239,7 @@ Service principals are often used to provide API-only access to your automated t
 ## Netskope Release Notes Hotfix Version 124.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-124-1-0
 **Last Modified:** 2025-08-31T09:58:37+00:00
-**Scraped:** 2026-12-08T18:36:12.602460+00:00
+**Scraped:** 2026-12-09T20:52:43.891775+00:00
 
 Netskope Release Notes Hotfix Version 124.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 124.1.0
@@ -16269,7 +16265,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 124.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-124-1-0
 **Last Modified:** 2025-08-31T01:57:05+00:00
-**Scraped:** 2026-12-08T18:36:13.699843+00:00
+**Scraped:** 2026-12-09T20:52:44.953987+00:00
 
 Netskope Release Notes Hotfix Version 124.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 124.1.0
@@ -16295,7 +16291,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 124.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-124-1-0
 **Last Modified:** 2025-08-31T01:57:06+00:00
-**Scraped:** 2026-12-08T18:36:14.780517+00:00
+**Scraped:** 2026-12-09T20:52:46.002529+00:00
 
 Netskope Release Notes Hotfix Version 124.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 124.1.0
@@ -16321,7 +16317,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 25.03
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-25-03
 **Last Modified:** 2025-08-31T02:04:30+00:00
-**Scraped:** 2026-12-08T18:36:19.232154+00:00
+**Scraped:** 2026-12-09T20:52:50.249143+00:00
 
 Netskope Device Intelligence Release Notes in Version 25.03 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 25.03
@@ -16336,9 +16332,8 @@ What's New
 ## Netskope Release Notes Version 125.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-version-125-0-0
 **Last Modified:** 2025-08-31T09:58:36+00:00
-**Scraped:** 2026-12-08T18:36:21.397943+00:00
+**Scraped:** 2026-12-09T20:52:52.382132+00:00
 
-Netskope Release Notes Version 125.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 125.0.0
 Published on: April 1, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -16366,7 +16361,7 @@ Known Issues
 ## Netskope Release Notes Version 125.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-125-0-0
 **Last Modified:** 2025-10-15T09:01:31+00:00
-**Scraped:** 2026-12-08T18:36:22.479069+00:00
+**Scraped:** 2026-12-09T20:52:53.446341+00:00
 
 Netskope Release Notes Version 125.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 125.0.0
@@ -16396,7 +16391,7 @@ Known Issues
 ## Netskope Release Notes Version 125.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-125-0-0
 **Last Modified:** 2025-08-31T01:57:02+00:00
-**Scraped:** 2026-12-08T18:36:23.580186+00:00
+**Scraped:** 2026-12-09T20:52:54.496278+00:00
 
 Netskope Release Notes Version 125.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 125.0.0
@@ -16426,7 +16421,7 @@ Known Issues
 ## Netskope Release Notes Version 125.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-125-0-0
 **Last Modified:** 2025-08-31T01:57:03+00:00
-**Scraped:** 2026-12-08T18:36:24.678316+00:00
+**Scraped:** 2026-12-09T20:52:55.573133+00:00
 
 Netskope Release Notes Version 125.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 125.0.0
@@ -16456,7 +16451,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 120.1.9
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-120-1-9
 **Last Modified:** 2025-08-31T09:58:47+00:00
-**Scraped:** 2026-12-08T18:36:25.776632+00:00
+**Scraped:** 2026-12-09T20:52:56.618611+00:00
 
 Netskope Release Notes Hotfix Version 120.1.9 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.9
@@ -16477,7 +16472,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 120.1.9
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-120-1-9
 **Last Modified:** 2025-08-31T01:57:39+00:00
-**Scraped:** 2026-12-08T18:36:26.869461+00:00
+**Scraped:** 2026-12-09T20:52:57.684588+00:00
 
 Netskope Release Notes Hotfix Version 120.1.9 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 120.1.9
@@ -16498,7 +16493,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 123.0.5
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-123-0-5
 **Last Modified:** 2025-08-31T09:58:41+00:00
-**Scraped:** 2026-12-08T18:36:27.963166+00:00
+**Scraped:** 2026-12-09T20:52:58.734119+00:00
 
 Netskope Release Notes Hotfix Version 123.0.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 123.0.5
@@ -16520,7 +16515,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 123.0.5
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-123-0-5
 **Last Modified:** 2025-08-31T01:57:14+00:00
-**Scraped:** 2026-12-08T18:36:29.055213+00:00
+**Scraped:** 2026-12-09T20:52:59.781288+00:00
 
 Netskope Release Notes Hotfix Version 123.0.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 123.0.5
@@ -16542,9 +16537,8 @@ Known Issues
 ## Netskope Cloud Exchange Release Notes Version 5.1.1
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-5-1-1
 **Last Modified:** 2025-08-31T02:03:58+00:00
-**Scraped:** 2026-12-08T18:36:30.154186+00:00
+**Scraped:** 2026-12-09T20:53:00.829324+00:00
 
-Netskope Cloud Exchange Release Notes Version 5.1.1 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 5.1.1
 Release Date: April 7, 2025
 New Features and Enhancements
@@ -16616,7 +16610,7 @@ Error occurred while importing plugin netskope.plugin.***
 ## Netskope Release Notes Hotfix Version 125.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-note-hotfix-version-125-1-0
 **Last Modified:** 2025-08-31T09:58:35+00:00
-**Scraped:** 2026-12-08T18:36:31.253223+00:00
+**Scraped:** 2026-12-09T20:53:01.879982+00:00
 
 Netskope Release Notes Hotfix Version 125.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 125.1.0
@@ -16642,7 +16636,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 125.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-125-1-0
 **Last Modified:** 2025-08-31T01:56:57+00:00
-**Scraped:** 2026-12-08T18:36:32.349376+00:00
+**Scraped:** 2026-12-09T20:53:02.930358+00:00
 
 Netskope Release Notes Hotfix Version 125.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 125.1.0
@@ -16668,7 +16662,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 125.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-125-1-0
 **Last Modified:** 2025-08-31T01:56:58+00:00
-**Scraped:** 2026-12-08T18:36:33.468474+00:00
+**Scraped:** 2026-12-09T20:53:03.979249+00:00
 
 Netskope Release Notes Hotfix Version 125.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 125.1.0
@@ -16694,7 +16688,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 125.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-125-1-0
 **Last Modified:** 2025-08-31T01:56:59+00:00
-**Scraped:** 2026-12-08T18:36:34.565264+00:00
+**Scraped:** 2026-12-09T20:53:05.030351+00:00
 
 Netskope Release Notes Hotfix Version 125.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 125.1.0
@@ -16720,7 +16714,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 123.0.5
 **URL:** https://docs.netskope.com/en/known-issues-in-release-123-0-5
 **Last Modified:** 2025-08-31T01:57:15+00:00
-**Scraped:** 2026-12-08T18:36:35.662044+00:00
+**Scraped:** 2026-12-09T20:53:06.091934+00:00
 
 Netskope Release Notes Hotfix Version 123.0.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 123.0.5
@@ -16742,7 +16736,7 @@ Known Issues
 ## Netskope One DSPM 10.3 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-10-3-release-notes
 **Last Modified:** 2025-08-31T02:05:23+00:00
-**Scraped:** 2026-12-08T18:36:41.217686+00:00
+**Scraped:** 2026-12-09T20:53:11.397066+00:00
 
 Netskope One DSPM 10.3 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 10.3 Release Notes
@@ -16769,8 +16763,9 @@ connector, this expanded coverage for unstructured data provides enhanced visibi
 ## Virtual Appliance Release Notes Version 124.0.0.125
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-124-0-0-125
 **Last Modified:** 2025-08-31T02:06:10+00:00
-**Scraped:** 2026-12-08T18:36:43.427675+00:00
+**Scraped:** 2026-12-09T20:53:13.542614+00:00
 
+Virtual Appliance Release Notes Version 124.0.0.125 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 124.0.0.125
 Release Date: May 27, 2025
 This release provides several improvements for Netskope’s Virtual Appliance, such as new features, enhancements, known issues, and fixed issues.
@@ -16910,7 +16905,7 @@ Fixed Issues
 ## Netskope Device Intelligence Release Notes in Version 25.04
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-25-04
 **Last Modified:** 2025-08-31T02:04:28+00:00
-**Scraped:** 2026-12-08T18:36:45.629530+00:00
+**Scraped:** 2026-12-09T20:53:15.665759+00:00
 
 Netskope Device Intelligence Release Notes in Version 25.04 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 25.04
@@ -16941,8 +16936,9 @@ menu. Previously, a pencil icon was provided, which is removed now.
 ## Netskope Adapter Release Notes  213.252.10.11
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-213-252-10-11
 **Last Modified:** 2025-08-31T02:05:50+00:00
-**Scraped:** 2026-12-08T18:36:46.719900+00:00
+**Scraped:** 2026-12-09T20:53:16.727425+00:00
 
+Netskope Adapter Release Notes 213.252.10.11 - Netskope Technical Documentation
 Netskope Adapter Release Notes  213.252.10.11
 Published on: May 12, 2025
 We are excited to announce our Adapter 213.252.10.11 updates updates! Get the latest features, issues fixed, and other updates in this release.
@@ -16953,7 +16949,7 @@ Fixed Issues
 ## Netskope Adapter Release Notes  213.252.10.11
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-213-252-10-11
 **Last Modified:** 2025-08-31T02:05:48+00:00
-**Scraped:** 2026-12-08T18:36:47.811223+00:00
+**Scraped:** 2026-12-09T20:53:17.788979+00:00
 
 Netskope Adapter Release Notes 213.252.10.11 - Netskope Technical Documentation
 Netskope Adapter Release Notes  213.252.10.11
@@ -16966,7 +16962,7 @@ Fixed Issues
 ## Netskope Adapter Release Notes  213.252.10.11
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-213-252-10-11
 **Last Modified:** 2025-08-31T02:05:49+00:00
-**Scraped:** 2026-12-08T18:36:48.995739+00:00
+**Scraped:** 2026-12-09T20:53:18.848662+00:00
 
 Netskope Adapter Release Notes 213.252.10.11 - Netskope Technical Documentation
 Netskope Adapter Release Notes  213.252.10.11
@@ -16979,9 +16975,8 @@ Fixed Issues
 ## Netskope Release Notes Version 126.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-126-0-0
 **Last Modified:** 2025-08-31T09:58:34+00:00
-**Scraped:** 2026-12-08T18:36:51.179416+00:00
+**Scraped:** 2026-12-09T20:53:21.154251+00:00
 
-Netskope Release Notes Version 126.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 126.0.0
 Published on: May 12, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -17005,7 +17000,7 @@ Known Issues
 ## Netskope Release Notes Version 126.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-126-0-0
 **Last Modified:** 2025-11-17T09:04:36+00:00
-**Scraped:** 2026-12-08T18:36:52.261020+00:00
+**Scraped:** 2026-12-09T20:53:22.209601+00:00
 
 Netskope Release Notes Version 126.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 126.0.0
@@ -17031,7 +17026,7 @@ Known Issues
 ## Netskope Release Notes Version 126.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-126-0-0
 **Last Modified:** 2025-08-31T01:56:55+00:00
-**Scraped:** 2026-12-08T18:36:53.383352+00:00
+**Scraped:** 2026-12-09T20:53:23.259939+00:00
 
 Netskope Release Notes Version 126.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 126.0.0
@@ -17057,7 +17052,7 @@ Known Issues
 ## Netskope Release Notes Version 126.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-126-0-0
 **Last Modified:** 2025-08-31T01:56:56+00:00
-**Scraped:** 2026-12-08T18:36:54.575854+00:00
+**Scraped:** 2026-12-09T20:53:24.311409+00:00
 
 Netskope Release Notes Version 126.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 126.0.0
@@ -17083,7 +17078,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for April 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-april-2025
 **Last Modified:** 2025-08-31T02:03:17+00:00
-**Scraped:** 2026-12-08T18:36:56.767205+00:00
+**Scraped:** 2026-12-09T20:53:26.436922+00:00
 
 Netskope Digital Experience Management Release Notes for April 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for April 2025
@@ -17113,7 +17108,7 @@ For customers managing their own virtual machines with Docker, you now have the 
 ## Netskope Digital Experience Management Release Notes for March 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-march-2025
 **Last Modified:** 2025-08-31T02:03:18+00:00
-**Scraped:** 2026-12-08T18:36:57.864988+00:00
+**Scraped:** 2026-12-09T20:53:27.503013+00:00
 
 Netskope Digital Experience Management Release Notes for March 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for March 2025
@@ -17127,7 +17122,7 @@ Enhancements have been made to the timeseries legend to provide improved readabi
 ## Netskope Digital Experience Management Release Notes for February 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-february-2025
 **Last Modified:** 2025-08-31T02:03:18+00:00
-**Scraped:** 2026-12-08T18:36:59.059192+00:00
+**Scraped:** 2026-12-09T20:53:28.570321+00:00
 
 Netskope Digital Experience Management Release Notes for February 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for February 2025
@@ -17140,7 +17135,7 @@ The visualization of routers, POPs, and latency within a graph has always been a
 ## Netskope Device Intelligence Release Notes in Version 25.05
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-25-05
 **Last Modified:** 2025-09-01T14:27:59+00:00
-**Scraped:** 2026-12-08T18:37:00.169368+00:00
+**Scraped:** 2026-12-09T20:53:29.619325+00:00
 
 Netskope Device Intelligence Release Notes in Version 25.05 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 25.05
@@ -17155,7 +17150,7 @@ What's New
 ## Netskope One DSPM 11.0 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-11-0-release-notes
 **Last Modified:** 2025-08-31T02:05:22+00:00
-**Scraped:** 2026-12-08T18:37:02.361668+00:00
+**Scraped:** 2026-12-09T20:53:31.718543+00:00
 
 Netskope One DSPM 11.0 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 11.0 Release Notes
@@ -17179,7 +17174,7 @@ Existing customers will require an upgrade to access this new experience. Your a
 ## Netskope Release Notes Version 127.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-127-0-0
 **Last Modified:** 2025-08-31T09:58:32+00:00
-**Scraped:** 2026-12-08T18:37:03.455286+00:00
+**Scraped:** 2026-12-09T20:53:32.770248+00:00
 
 Netskope Release Notes Version 127.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 127.0.0
@@ -17218,7 +17213,7 @@ Deprecated
 ## Netskope Release Notes Version 127.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-127-0-0
 **Last Modified:** 2026-06-23T06:20:49+00:00
-**Scraped:** 2026-12-08T18:37:04.555318+00:00
+**Scraped:** 2026-12-09T20:53:33.841309+00:00
 
 Netskope Release Notes Version 127.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 127.0.0
@@ -17257,7 +17252,7 @@ Deprecated
 ## Netskope Release Notes Version 127.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-127-0-0
 **Last Modified:** 2025-08-31T01:56:49+00:00
-**Scraped:** 2026-12-08T18:37:05.638086+00:00
+**Scraped:** 2026-12-09T20:53:34.910051+00:00
 
 Netskope Release Notes Version 127.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 127.0.0
@@ -17296,7 +17291,7 @@ Deprecated
 ## Netskope Release Notes Version 127.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-127-0-0
 **Last Modified:** 2025-08-31T01:56:50+00:00
-**Scraped:** 2026-12-08T18:37:06.736539+00:00
+**Scraped:** 2026-12-09T20:53:35.961952+00:00
 
 Netskope Release Notes Version 127.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 127.0.0
@@ -17335,8 +17330,9 @@ Deprecated
 ## Netskope Release Notes Version 127.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-127-0-0
 **Last Modified:** 2025-08-31T01:56:51+00:00
-**Scraped:** 2026-12-08T18:37:07.817930+00:00
+**Scraped:** 2026-12-09T20:53:37.014687+00:00
 
+Netskope Release Notes Version 127.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 127.0.0
 Published on: June 3, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -17373,7 +17369,7 @@ Deprecated
 ## Inline App Connector Release AC-127.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-127-0-0
 **Last Modified:** 2026-06-25T02:45:05+00:00
-**Scraped:** 2026-12-08T18:37:09.993181+00:00
+**Scraped:** 2026-12-09T20:53:39.114271+00:00
 
 Inline App Connector Release AC-127.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-127.0.0
@@ -17405,7 +17401,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 127.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-127-1-0
 **Last Modified:** 2025-08-31T09:58:31+00:00
-**Scraped:** 2026-12-08T18:37:14.362245+00:00
+**Scraped:** 2026-12-09T20:53:43.356182+00:00
 
 Netskope Release Notes Hotfix Version 127.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 127.1.0
@@ -17431,7 +17427,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 127.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-127-1-0
 **Last Modified:** 2025-08-31T01:56:45+00:00
-**Scraped:** 2026-12-08T18:37:15.464865+00:00
+**Scraped:** 2026-12-09T20:53:44.419173+00:00
 
 Netskope Release Notes Hotfix Version 127.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 127.1.0
@@ -17457,7 +17453,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 127.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-127-1-0
 **Last Modified:** 2025-08-31T01:56:46+00:00
-**Scraped:** 2026-12-08T18:37:16.565001+00:00
+**Scraped:** 2026-12-09T20:53:45.468736+00:00
 
 Netskope Release Notes Hotfix Version 127.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 127.1.0
@@ -17483,7 +17479,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 127.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-127-1-0
 **Last Modified:** 2025-08-31T01:56:47+00:00
-**Scraped:** 2026-12-08T18:37:17.666237+00:00
+**Scraped:** 2026-12-09T20:53:46.534783+00:00
 
 Netskope Release Notes Hotfix Version 127.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 127.1.0
@@ -17509,7 +17505,7 @@ Known Issues
 ## Netskope Cloud Exchange Release Notes Version 5.1.2
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-5-1-2
 **Last Modified:** 2025-08-31T02:03:58+00:00
-**Scraped:** 2026-12-08T18:37:20.924339+00:00
+**Scraped:** 2026-12-09T20:53:49.724495+00:00
 
 Netskope Cloud Exchange Release Notes Version 5.1.2 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 5.1.2
@@ -17579,7 +17575,7 @@ If you migrate from 5.0.1 to 5.1.2, User Risk Exchange and Application Risk Exch
 ## Netskope Release Notes Version 128.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-128-0-0
 **Last Modified:** 2025-08-31T09:58:31+00:00
-**Scraped:** 2026-12-08T18:37:23.121684+00:00
+**Scraped:** 2026-12-09T20:53:51.853282+00:00
 
 Netskope Release Notes Version 128.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 128.0.0
@@ -17611,7 +17607,7 @@ Known Issues
 ## Netskope Release Notes Version 128.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-128-0-0
 **Last Modified:** 2025-08-31T01:56:39+00:00
-**Scraped:** 2026-12-08T18:37:24.228380+00:00
+**Scraped:** 2026-12-09T20:53:52.908116+00:00
 
 Netskope Release Notes Version 128.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 128.0.0
@@ -17643,7 +17639,7 @@ Known Issues
 ## Netskope Release Notes Version 128.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-128-0-0
 **Last Modified:** 2025-09-04T19:41:27+00:00
-**Scraped:** 2026-12-08T18:37:25.336948+00:00
+**Scraped:** 2026-12-09T20:53:53.978529+00:00
 
 Netskope Release Notes Version 128.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 128.0.0
@@ -17675,7 +17671,7 @@ Known Issues
 ## Netskope Release Notes Version 128.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-128-0-0
 **Last Modified:** 2025-08-31T01:56:41+00:00
-**Scraped:** 2026-12-08T18:37:26.442228+00:00
+**Scraped:** 2026-12-09T20:53:55.030875+00:00
 
 Netskope Release Notes Version 128.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 128.0.0
@@ -17707,7 +17703,7 @@ Known Issues
 ## Inline App Connector Release AC-128.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-128-0-0
 **Last Modified:** 2026-06-25T02:43:56+00:00
-**Scraped:** 2026-12-08T18:37:27.540574+00:00
+**Scraped:** 2026-12-09T20:53:56.094470+00:00
 
 Inline App Connector Release AC-128.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-128.0.0
@@ -17741,7 +17737,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 128.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-128-1-0
 **Last Modified:** 2025-08-31T09:58:30+00:00
-**Scraped:** 2026-12-08T18:37:34.191946+00:00
+**Scraped:** 2026-12-09T20:54:02.498235+00:00
 
 Netskope Release Notes Hotfix Version 128.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 128.1.0
@@ -17766,7 +17762,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 128.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-128-1-0
 **Last Modified:** 2025-08-31T01:56:43+00:00
-**Scraped:** 2026-12-08T18:37:35.294316+00:00
+**Scraped:** 2026-12-09T20:54:03.561916+00:00
 
 Netskope Release Notes Hotfix Version 128.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 128.1.0
@@ -17791,7 +17787,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 128.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-128-1-0
 **Last Modified:** 2025-08-31T01:56:43+00:00
-**Scraped:** 2026-12-08T18:37:36.391628+00:00
+**Scraped:** 2026-12-09T20:54:04.642618+00:00
 
 Netskope Release Notes Hotfix Version 128.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 128.1.0
@@ -17816,7 +17812,7 @@ Known Issues
 ## Netskope One DSPM 11.1 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-11-1-release-notes
 **Last Modified:** 2025-08-31T02:05:22+00:00
-**Scraped:** 2026-12-08T18:37:37.492160+00:00
+**Scraped:** 2026-12-09T20:54:05.710423+00:00
 
 Netskope One DSPM 11.1 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 11.1 Release Notes
@@ -17832,7 +17828,7 @@ Netskope One DSPM now supports classifying data within On-prem IBM DB2 databases
 ## Virtual Appliance Release Notes Version 128.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-128-0-0
 **Last Modified:** 2025-08-31T02:06:00+00:00
-**Scraped:** 2026-12-08T18:37:38.605808+00:00
+**Scraped:** 2026-12-09T20:54:06.789143+00:00
 
 Virtual Appliance Release Notes Version 128.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 128.0.0
@@ -17977,7 +17973,7 @@ Known Issues
 ## Netskope Release Notes Version 129.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-129-0-0
 **Last Modified:** 2025-08-31T09:58:29+00:00
-**Scraped:** 2026-12-08T18:37:43.033027+00:00
+**Scraped:** 2026-12-09T20:54:11.118416+00:00
 
 Netskope Release Notes Version 129.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 129.0.0
@@ -18011,7 +18007,7 @@ Deprecated
 ## Netskope Release Notes Version 129.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-129-0-0
 **Last Modified:** 2025-09-30T20:18:51+00:00
-**Scraped:** 2026-12-08T18:37:44.115619+00:00
+**Scraped:** 2026-12-09T20:54:12.188120+00:00
 
 Netskope Release Notes Version 129.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 129.0.0
@@ -18045,7 +18041,7 @@ Deprecated
 ## Netskope Release Notes Version 129.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-129-0-0
 **Last Modified:** 2025-10-01T12:35:08+00:00
-**Scraped:** 2026-12-08T18:37:45.219460+00:00
+**Scraped:** 2026-12-09T20:54:13.257462+00:00
 
 Netskope Release Notes Version 129.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 129.0.0
@@ -18079,7 +18075,7 @@ Deprecated
 ## Netskope Release Notes Version 129.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-129-0-0
 **Last Modified:** 2025-08-31T01:56:36+00:00
-**Scraped:** 2026-12-08T18:37:46.414047+00:00
+**Scraped:** 2026-12-09T20:54:14.328615+00:00
 
 Netskope Release Notes Version 129.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 129.0.0
@@ -18113,7 +18109,7 @@ Deprecated
 ## Netskope Release Notes Version 129.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-129-0-0
 **Last Modified:** 2025-08-31T01:56:37+00:00
-**Scraped:** 2026-12-08T18:37:47.515073+00:00
+**Scraped:** 2026-12-09T20:54:15.379863+00:00
 
 Netskope Release Notes Version 129.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 129.0.0
@@ -18147,7 +18143,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 126.0.9
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-126-0-9
 **Last Modified:** 2025-08-31T09:58:33+00:00
-**Scraped:** 2026-12-08T18:37:48.615413+00:00
+**Scraped:** 2026-12-09T20:54:16.429237+00:00
 
 Netskope Release Notes Hotfix Version 126.0.9 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 126.0.9
@@ -18171,7 +18167,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 126.0.9
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-126-0-9
 **Last Modified:** 2025-08-31T01:56:52+00:00
-**Scraped:** 2026-12-08T18:37:49.706539+00:00
+**Scraped:** 2026-12-09T20:54:17.492070+00:00
 
 Netskope Release Notes Hotfix Version 126.0.9 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 126.0.9
@@ -18195,7 +18191,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 123.0.15
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-123-0-15
 **Last Modified:** 2025-08-31T09:58:38+00:00
-**Scraped:** 2026-12-08T18:37:50.788545+00:00
+**Scraped:** 2026-12-09T20:54:18.543941+00:00
 
 Netskope Release Notes Hotfix Version 123.0.15 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 123.0.15
@@ -18219,7 +18215,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 123.0.15
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-123-0-15
 **Last Modified:** 2025-08-31T01:57:12+00:00
-**Scraped:** 2026-12-08T18:37:51.880149+00:00
+**Scraped:** 2026-12-09T20:54:19.615194+00:00
 
 Netskope Release Notes Hotfix Version 123.0.15 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 123.0.15
@@ -18243,7 +18239,7 @@ Fixed Issues
 ## Netskope Digital Experience Management Release Notes for August 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-august-2025
 **Last Modified:** 2025-11-03T19:36:12+00:00
-**Scraped:** 2026-12-08T18:37:53.069449+00:00
+**Scraped:** 2026-12-09T20:54:21.051533+00:00
 
 Netskope Digital Experience Management Release Notes for August 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for August 2025
@@ -18272,7 +18268,7 @@ Traceroute paths and latency are now derived from backend APIs for improved accu
 ## Inline App Connector Release AC-129.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-129-0-0
 **Last Modified:** 2026-06-25T02:42:52+00:00
-**Scraped:** 2026-12-08T18:37:57.425112+00:00
+**Scraped:** 2026-12-09T20:54:25.296225+00:00
 
 Inline App Connector Release AC-129.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-129.0.0
@@ -18306,7 +18302,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 129.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-129-1-0
 **Last Modified:** 2025-08-31T10:03:14+00:00
-**Scraped:** 2026-12-08T18:38:01.898805+00:00
+**Scraped:** 2026-12-09T20:54:29.535144+00:00
 
 Netskope Release Notes Hotfix Version 129.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 129.1.0
@@ -18331,7 +18327,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 129.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-129-1-0
 **Last Modified:** 2025-08-31T01:56:32+00:00
-**Scraped:** 2026-12-08T18:38:02.995290+00:00
+**Scraped:** 2026-12-09T20:54:30.600398+00:00
 
 Netskope Release Notes Hotfix Version 129.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 129.1.0
@@ -18356,7 +18352,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 129.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-129-1-0
 **Last Modified:** 2025-08-31T01:56:33+00:00
-**Scraped:** 2026-12-08T18:38:04.094557+00:00
+**Scraped:** 2026-12-09T20:54:31.681657+00:00
 
 Netskope Release Notes Hotfix Version 129.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 129.1.0
@@ -18381,7 +18377,7 @@ Known Issues
 ## Netskope Device Intelligence Release Notes in Version 25.08
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-25-08
 **Last Modified:** 2025-09-01T14:25:08+00:00
-**Scraped:** 2026-12-08T18:38:05.207637+00:00
+**Scraped:** 2026-12-09T20:54:32.755749+00:00
 
 Netskope Device Intelligence Release Notes in Version 25.08 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 25.08
@@ -18396,7 +18392,7 @@ What's New
 ## Netskope One DSPM 11.2 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-11-2-release-notes
 **Last Modified:** 2025-09-02T15:56:30+00:00
-**Scraped:** 2026-12-08T18:38:07.402274+00:00
+**Scraped:** 2026-12-09T20:54:34.893171+00:00
 
 Netskope One DSPM 11.2 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 11.2 Release Notes
@@ -18412,7 +18408,7 @@ DSPM for SaaS Applications now supports the ability to select custom DLP Profile
 ## Netskope Release Notes Version 130.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-130-0-0
 **Last Modified:** 2025-10-16T05:58:45+00:00
-**Scraped:** 2026-12-08T18:38:08.510145+00:00
+**Scraped:** 2026-12-09T20:54:35.945428+00:00
 
 Netskope Release Notes Version 130.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 130.0.0
@@ -18450,7 +18446,7 @@ Deprecated
 ## Netskope Release Notes Version 130.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-130-0-0
 **Last Modified:** 2025-11-20T06:43:33+00:00
-**Scraped:** 2026-12-08T18:38:09.592307+00:00
+**Scraped:** 2026-12-09T20:54:37.025008+00:00
 
 Netskope Release Notes Version 130.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 130.0.0
@@ -18488,7 +18484,7 @@ Deprecated
 ## Netskope Release Notes Version 130.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-130-0-0
 **Last Modified:** 2025-10-02T17:05:47+00:00
-**Scraped:** 2026-12-08T18:38:10.693275+00:00
+**Scraped:** 2026-12-09T20:54:38.104200+00:00
 
 Netskope Release Notes Version 130.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 130.0.0
@@ -18526,7 +18522,7 @@ Deprecated
 ## Netskope Release Notes Version 130.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-130-0-0
 **Last Modified:** 2025-08-31T01:56:30+00:00
-**Scraped:** 2026-12-08T18:38:11.792034+00:00
+**Scraped:** 2026-12-09T20:54:39.193126+00:00
 
 Netskope Release Notes Version 130.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 130.0.0
@@ -18564,7 +18560,7 @@ Deprecated
 ## Netskope Release Notes Version 130.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-130-0-0
 **Last Modified:** 2025-09-02T14:57:13+00:00
-**Scraped:** 2026-12-08T18:38:12.921891+00:00
+**Scraped:** 2026-12-09T20:54:40.244249+00:00
 
 Netskope Release Notes Version 130.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 130.0.0
@@ -18602,8 +18598,9 @@ Deprecated
 ## Netskope Adapter Release Notes  214.253.15.1
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-214-253-15-1-2
 **Last Modified:** 2025-10-07T10:07:53+00:00
-**Scraped:** 2026-12-08T18:38:14.017942+00:00
+**Scraped:** 2026-12-09T20:54:41.306095+00:00
 
+Netskope Adapter Release Notes 214.253.15.1 - Netskope Technical Documentation
 Netskope Adapter Release Notes  214.253.15.1
 Published on: September 2, 2025
 We are excited to announce our Adapter 214.253.15.1 updates! Get the latest features, issues fixed, and other updates in this release.
@@ -18613,7 +18610,7 @@ What's New
 ## Netskope Adapter Release Notes  214.253.15.1
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-214-253-15-1
 **Last Modified:** 2025-09-03T02:17:34+00:00
-**Scraped:** 2026-12-08T18:38:15.111990+00:00
+**Scraped:** 2026-12-09T20:54:42.371458+00:00
 
 Netskope Adapter Release Notes 214.253.15.1 - Netskope Technical Documentation
 Netskope Adapter Release Notes  214.253.15.1
@@ -18625,7 +18622,7 @@ What's New
 ## Netskope Digital Experience Management Release Notes for September 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-september-2025
 **Last Modified:** 2025-11-03T19:48:31+00:00
-**Scraped:** 2026-12-08T18:38:16.215182+00:00
+**Scraped:** 2026-12-09T20:54:43.435066+00:00
 
 Netskope Digital Experience Management Release Notes for September 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for September 2025
@@ -18677,8 +18674,9 @@ Terminology changes have been made to the DEM Alerts “Platform > Service Statu
 ## Netskope Release Notes Hotfix Version 130.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-130-1-0
 **Last Modified:** 2025-10-16T22:27:27+00:00
-**Scraped:** 2026-12-08T18:38:21.661090+00:00
+**Scraped:** 2026-12-09T20:54:48.762183+00:00
 
+Netskope Release Notes Hotfix Version 130.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 130.1.0
 Published on: September 23, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -18702,7 +18700,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 130.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-130-1-0
 **Last Modified:** 2025-10-29T06:06:04+00:00
-**Scraped:** 2026-12-08T18:38:22.758989+00:00
+**Scraped:** 2026-12-09T20:54:49.827598+00:00
 
 Netskope Release Notes Hotfix Version 130.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 130.1.0
@@ -18728,7 +18726,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 130.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-130-1-0
 **Last Modified:** 2025-09-23T10:15:24+00:00
-**Scraped:** 2026-12-08T18:38:23.857517+00:00
+**Scraped:** 2026-12-09T20:54:50.877868+00:00
 
 Netskope Release Notes Hotfix Version 130.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 130.1.0
@@ -18754,7 +18752,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 130.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-130-1-0
 **Last Modified:** 2025-10-17T10:15:31+00:00
-**Scraped:** 2026-12-08T18:38:24.955849+00:00
+**Scraped:** 2026-12-09T20:54:51.943334+00:00
 
 Netskope Release Notes Hotfix Version 130.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 130.1.0
@@ -18780,7 +18778,7 @@ Known Issues
 ## Inline App Connector Release AC-130.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-130-0-0
 **Last Modified:** 2026-06-25T03:23:11+00:00
-**Scraped:** 2026-12-08T18:38:26.051721+00:00
+**Scraped:** 2026-12-09T20:54:52.993911+00:00
 
 Inline App Connector Release AC-130.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-130.0.0
@@ -18815,7 +18813,7 @@ Known Issues
 ## Netskope Adapter Release Notes  214.253.15.10
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-214-253-15-10
 **Last Modified:** 2025-10-07T17:49:59+00:00
-**Scraped:** 2026-12-08T18:38:30.436179+00:00
+**Scraped:** 2026-12-09T20:54:57.253883+00:00
 
 Netskope Adapter Release Notes 214.253.15.10 - Netskope Technical Documentation
 Netskope Adapter Release Notes  214.253.15.10
@@ -18827,7 +18825,7 @@ What's New
 ## Netskope Adapter Release Notes  214.253.15.10
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-214-253-15-10
 **Last Modified:** 2025-10-07T18:13:48+00:00
-**Scraped:** 2026-12-08T18:38:31.536177+00:00
+**Scraped:** 2026-12-09T20:54:58.318726+00:00
 
 Netskope Adapter Release Notes 214.253.15.10 - Netskope Technical Documentation
 Netskope Adapter Release Notes  214.253.15.10
@@ -18839,9 +18837,8 @@ What's New
 ## Netskope Release Notes Version 131.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-131-0-0
 **Last Modified:** 2026-02-02T03:45:25+00:00
-**Scraped:** 2026-12-08T18:38:33.813656+00:00
+**Scraped:** 2026-12-09T20:55:00.455306+00:00
 
-Netskope Release Notes Version 131.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 131.0.0
 Published on: October 8, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -18882,7 +18879,7 @@ Deprecated
 ## Netskope Release Notes Version 131.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-131-0-0
 **Last Modified:** 2026-02-02T03:48:39+00:00
-**Scraped:** 2026-12-08T18:38:34.918904+00:00
+**Scraped:** 2026-12-09T20:55:01.553360+00:00
 
 Netskope Release Notes Version 131.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 131.0.0
@@ -18925,7 +18922,7 @@ Deprecated
 ## Netskope Release Notes Version 131.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-131-0-0
 **Last Modified:** 2025-10-17T10:13:30+00:00
-**Scraped:** 2026-12-08T18:38:36.020456+00:00
+**Scraped:** 2026-12-09T20:55:02.629578+00:00
 
 Netskope Release Notes Version 131.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 131.0.0
@@ -18968,7 +18965,7 @@ Deprecated
 ## Netskope Release Notes Version 131.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-131-0-0
 **Last Modified:** 2025-10-17T10:13:44+00:00
-**Scraped:** 2026-12-08T18:38:37.129497+00:00
+**Scraped:** 2026-12-09T20:55:03.703500+00:00
 
 Netskope Release Notes Version 131.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 131.0.0
@@ -19011,7 +19008,7 @@ Deprecated
 ## Inline App Connector Release AC-131.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-131-0-0
 **Last Modified:** 2026-06-25T02:40:39+00:00
-**Scraped:** 2026-12-08T18:38:40.438169+00:00
+**Scraped:** 2026-12-09T20:55:06.931852+00:00
 
 Inline App Connector Release AC-131.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-131.0.0
@@ -19042,7 +19039,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 131.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-131-1-0
 **Last Modified:** 2025-10-24T06:06:15+00:00
-**Scraped:** 2026-12-08T18:38:44.790512+00:00
+**Scraped:** 2026-12-09T20:55:11.134751+00:00
 
 Netskope Release Notes Hotfix Version 131.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 131.1.0
@@ -19068,7 +19065,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version129.1.4
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-129-1-4
 **Last Modified:** 2025-10-24T15:04:59+00:00
-**Scraped:** 2026-12-08T18:38:47.074343+00:00
+**Scraped:** 2026-12-09T20:55:13.234982+00:00
 
 Netskope Release Notes Hotfix Version129.1.4 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version129.1.4
@@ -19089,7 +19086,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version129.1.4
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-cloud-netskope-release-notes-hotfix-version-129-1-4
 **Last Modified:** 2025-10-24T15:02:36+00:00
-**Scraped:** 2026-12-08T18:38:48.155748+00:00
+**Scraped:** 2026-12-09T20:55:14.285105+00:00
 
 Netskope Release Notes Hotfix Version129.1.4
 Published on: October 24, 2025
@@ -19109,7 +19106,7 @@ Fixed Issues
 ## Netskope Digital Experience Management Release Notes for October 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-october-2025
 **Last Modified:** 2025-11-14T18:01:47+00:00
-**Scraped:** 2026-12-08T18:38:49.253748+00:00
+**Scraped:** 2026-12-09T20:55:15.354560+00:00
 
 Netskope Digital Experience Management Release Notes for October 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for October 2025
@@ -19172,7 +19169,7 @@ Terminology changes have been made to the DEM Alerts “Platform > Service Statu
 ## Netskope Cloud Exchange Release Notes Version 6.0.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-6-0-0
 **Last Modified:** 2025-10-30T20:03:09+00:00
-**Scraped:** 2026-12-08T18:38:51.474698+00:00
+**Scraped:** 2026-12-09T20:55:17.451663+00:00
 
 Netskope Cloud Exchange Release Notes Version 6.0.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 6.0.0
@@ -19186,7 +19183,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 131.1.1
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-131-1-1
 **Last Modified:** 2025-11-05T03:03:52+00:00
-**Scraped:** 2026-12-08T18:38:55.927771+00:00
+**Scraped:** 2026-12-09T20:55:22.005110+00:00
 
 Netskope Release Notes Hotfix Version 131.1.1 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 131.1.1
@@ -19211,7 +19208,7 @@ Fixed Issues
 ## Netskope Release Notes Version 132.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-132-0-0
 **Last Modified:** 2026-01-30T14:01:55+00:00
-**Scraped:** 2026-12-08T18:38:58.159347+00:00
+**Scraped:** 2026-12-09T20:55:24.101456+00:00
 
 Netskope Release Notes Version 132.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 132.0.0
@@ -19244,9 +19241,8 @@ Known Issues
 ## Netskope Release Notes Version 132.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-132-0-0
 **Last Modified:** 2026-03-31T06:58:05+00:00
-**Scraped:** 2026-12-08T18:38:59.240888+00:00
+**Scraped:** 2026-12-09T20:55:25.150575+00:00
 
-Netskope Release Notes Version 132.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 132.0.0
 Published on: November 5, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -19277,7 +19273,7 @@ Known Issues
 ## Netskope Release Notes Version 132.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-132-0-0
 **Last Modified:** 2025-11-05T04:33:30+00:00
-**Scraped:** 2026-12-08T18:39:00.557585+00:00
+**Scraped:** 2026-12-09T20:55:26.223272+00:00
 
 Netskope Release Notes Version 132.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 132.0.0
@@ -19310,7 +19306,7 @@ Known Issues
 ## Netskope Release Notes Version 132.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-132-0-0
 **Last Modified:** 2025-11-24T11:14:59+00:00
-**Scraped:** 2026-12-08T18:39:01.672957+00:00
+**Scraped:** 2026-12-09T20:55:27.288995+00:00
 
 Netskope Release Notes Version 132.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 132.0.0
@@ -19343,9 +19339,8 @@ Known Issues
 ## Inline App Connector Release AC-132.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-132-0-0
 **Last Modified:** 2026-06-25T02:40:02+00:00
-**Scraped:** 2026-12-08T18:39:06.045271+00:00
+**Scraped:** 2026-12-09T20:55:31.478103+00:00
 
-Inline App Connector Release AC-132.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-132.0.0
 Published on: November 11, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -19375,7 +19370,7 @@ Known Issues
 ## Netskope One DSPM 11.3 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-11-3-release-notes
 **Last Modified:** 2026-03-03T16:57:57+00:00
-**Scraped:** 2026-12-08T18:39:07.141324+00:00
+**Scraped:** 2026-12-09T20:55:32.540144+00:00
 
 Netskope One DSPM 11.3 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 11.3 Release Notes
@@ -19407,7 +19402,7 @@ In addition, special character support has been added for SMB file share / mount
 ## Netskope Digital Experience Management Release Notes for November 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-november-2025
 **Last Modified:** 2025-11-14T18:08:38+00:00
-**Scraped:** 2026-12-08T18:39:08.234428+00:00
+**Scraped:** 2026-12-09T20:55:33.609428+00:00
 
 Netskope Digital Experience Management Release Notes for November 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for November 2025
@@ -19421,7 +19416,7 @@ There was an issue with the DEM User Drill Down dashboard. It would show devices
 ## Netskope Release Notes Hotfix Version 132.0.7
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-132-0-7
 **Last Modified:** 2026-01-30T14:02:31+00:00
-**Scraped:** 2026-12-08T18:39:10.408279+00:00
+**Scraped:** 2026-12-09T20:55:35.720731+00:00
 
 Netskope Release Notes Hotfix Version 132.0.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 132.0.7
@@ -19442,7 +19437,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 132.0.7
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-132-0-7
 **Last Modified:** 2025-11-18T13:51:04+00:00
-**Scraped:** 2026-12-08T18:39:11.514099+00:00
+**Scraped:** 2026-12-09T20:55:36.780923+00:00
 
 Netskope Release Notes Hotfix Version 132.0.7 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 132.0.7
@@ -19463,7 +19458,7 @@ Fixed Issues
 ## Netskope Device Intelligence Release Notes in Version 25.11
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-25-11
 **Last Modified:** 2025-11-26T03:43:00+00:00
-**Scraped:** 2026-12-08T18:39:12.595190+00:00
+**Scraped:** 2026-12-09T20:55:37.843276+00:00
 
 Netskope Device Intelligence Release Notes in Version 25.11 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 25.11
@@ -19478,7 +19473,7 @@ What's New
 ## Netskope Release Notes Version 133.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-133-0-0
 **Last Modified:** 2026-01-30T14:02:03+00:00
-**Scraped:** 2026-12-08T18:39:14.875017+00:00
+**Scraped:** 2026-12-09T20:55:39.993974+00:00
 
 Netskope Release Notes Version 133.0.0
 Published on: December 2, 2025
@@ -19521,9 +19516,8 @@ Deprecated
 ## Netskope Release Notes Version 133.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-133-0-0
 **Last Modified:** 2026-04-17T03:58:10+00:00
-**Scraped:** 2026-12-08T18:39:16.026046+00:00
+**Scraped:** 2026-12-09T20:55:41.045828+00:00
 
-Netskope Release Notes Version 133.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 133.0.0
 Published on: December 2, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -19565,7 +19559,7 @@ Deprecated
 ## Netskope Release Notes Version 133.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-133-0-0
 **Last Modified:** 2026-02-16T04:30:50+00:00
-**Scraped:** 2026-12-08T18:39:17.130205+00:00
+**Scraped:** 2026-12-09T20:55:42.122257+00:00
 
 Netskope Release Notes Version 133.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 133.0.0
@@ -19609,7 +19603,7 @@ Deprecated
 ## Netskope Release Notes Version 133.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-133-0-0
 **Last Modified:** 2025-12-04T04:42:48+00:00
-**Scraped:** 2026-12-08T18:39:18.239008+00:00
+**Scraped:** 2026-12-09T20:55:43.181181+00:00
 
 Netskope Release Notes Version 133.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 133.0.0
@@ -19653,7 +19647,7 @@ Deprecated
 ## Netskope Release Notes Version 133.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-133-0-0
 **Last Modified:** 2025-12-02T08:58:43+00:00
-**Scraped:** 2026-12-08T18:39:19.341778+00:00
+**Scraped:** 2026-12-09T20:55:44.255556+00:00
 
 Netskope Release Notes Version 133.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 133.0.0
@@ -19697,7 +19691,7 @@ Deprecated
 ## Virtual Appliance Release Notes Version 132.0.1
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-132-0-1
 **Last Modified:** 2026-02-04T17:30:32+00:00
-**Scraped:** 2026-12-08T18:39:24.768438+00:00
+**Scraped:** 2026-12-09T20:55:49.592908+00:00
 
 Virtual Appliance Release Notes Version 132.0.1 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 132.0.1
@@ -19791,7 +19785,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 133.0.4
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-133-0-4
 **Last Modified:** 2026-01-30T13:57:55+00:00
-**Scraped:** 2026-12-08T18:39:29.141199+00:00
+**Scraped:** 2026-12-09T20:55:53.838897+00:00
 
 Netskope Release Notes Hotfix Version 133.0.4 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 133.0.4
@@ -19812,7 +19806,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 133.0.4
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-133-0-4
 **Last Modified:** 2025-12-10T12:46:21+00:00
-**Scraped:** 2026-12-08T18:39:30.233143+00:00
+**Scraped:** 2026-12-09T20:55:54.887349+00:00
 
 Netskope Release Notes Hotfix Version 133.0.4 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 133.0.4
@@ -19833,7 +19827,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 132.0.13
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-132-0-13
 **Last Modified:** 2026-01-30T14:02:11+00:00
-**Scraped:** 2026-12-08T18:39:31.339126+00:00
+**Scraped:** 2026-12-09T20:55:55.934682+00:00
 
 Netskope Release Notes Hotfix Version 132.0.13 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 132.0.13
@@ -19854,9 +19848,8 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 132.0.13
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-132-0-13
 **Last Modified:** 2025-12-10T12:40:41+00:00
-**Scraped:** 2026-12-08T18:39:32.436909+00:00
+**Scraped:** 2026-12-09T20:55:56.981805+00:00
 
-Netskope Release Notes Hotfix Version 132.0.13 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 132.0.13
 Published on: December 10, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -19875,7 +19868,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 129.1.6
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-129-1-6
 **Last Modified:** 2025-12-10T12:33:45+00:00
-**Scraped:** 2026-12-08T18:39:33.530560+00:00
+**Scraped:** 2026-12-09T20:55:58.046320+00:00
 
 Netskope Release Notes Hotfix Version 129.1.6 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 129.1.6
@@ -19896,7 +19889,7 @@ Fixed Issues
 ## Netskope Release Notes Hotfix Version 129.1.6
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-129-1-6
 **Last Modified:** 2025-12-10T12:33:57+00:00
-**Scraped:** 2026-12-08T18:39:34.625253+00:00
+**Scraped:** 2026-12-09T20:55:59.107470+00:00
 
 Netskope Release Notes Hotfix Version 129.1.6 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 129.1.6
@@ -19917,9 +19910,8 @@ Fixed Issues
 ## Inline App Connector Release AC-133.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-133-0-0
 **Last Modified:** 2026-06-25T02:37:39+00:00
-**Scraped:** 2026-12-08T18:39:40.210093+00:00
+**Scraped:** 2026-12-09T20:56:04.377907+00:00
 
-Inline App Connector Release AC-133.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-133.0.0
 Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
 To check your tenant software version, navigate to
@@ -19946,7 +19938,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 132.0.1
 **URL:** https://docs.netskope.com/en/deprecated-features-in-virtual-appliance-release-notes-132-0-0
 **Last Modified:** 2026-01-05T20:29:59+00:00
-**Scraped:** 2026-12-08T18:39:42.406921+00:00
+**Scraped:** 2026-12-09T20:56:06.483320+00:00
 
 Virtual Appliance Release Notes Version 132.0.1 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 132.0.1
@@ -20040,7 +20032,7 @@ Deprecated
 ## Virtual Appliance Release Notes Version 132.0.1
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-virtual-appliance-release-notes-132-0-0
 **Last Modified:** 2026-04-21T17:29:11+00:00
-**Scraped:** 2026-12-08T18:39:43.494950+00:00
+**Scraped:** 2026-12-09T20:56:07.551818+00:00
 
 Virtual Appliance Release Notes Version 132.0.1 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 132.0.1
@@ -20134,7 +20126,7 @@ Deprecated
 ## Virtual Appliance Release Notes Version 132.0.1
 **URL:** https://docs.netskope.com/en/fixed-issues-in-virtual-appliance-release-notes-132-0-0
 **Last Modified:** 2026-02-03T21:13:05+00:00
-**Scraped:** 2026-12-08T18:39:44.597418+00:00
+**Scraped:** 2026-12-09T20:56:08.645091+00:00
 
 Virtual Appliance Release Notes Version 132.0.1 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 132.0.1
@@ -20228,7 +20220,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 133.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-133-1-0
 **Last Modified:** 2026-01-30T13:50:03+00:00
-**Scraped:** 2026-12-08T18:39:45.682430+00:00
+**Scraped:** 2026-12-09T20:56:09.707133+00:00
 
 Netskope Release Notes Hotfix Version 133.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 133.1.0
@@ -20254,7 +20246,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 133.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-133-1-0
 **Last Modified:** 2026-02-04T06:24:57+00:00
-**Scraped:** 2026-12-08T18:39:46.764479+00:00
+**Scraped:** 2026-12-09T20:56:10.782422+00:00
 
 Netskope Release Notes Hotfix Version 133.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 133.1.0
@@ -20280,9 +20272,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 133.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-133-1-0
 **Last Modified:** 2026-01-15T19:58:23+00:00
-**Scraped:** 2026-12-08T18:39:47.861892+00:00
+**Scraped:** 2026-12-09T20:56:11.831771+00:00
 
-Netskope Release Notes Hotfix Version 133.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 133.1.0
 Published on: January 15, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -20306,9 +20297,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 133.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-133-1-0
 **Last Modified:** 2026-01-19T19:51:19+00:00
-**Scraped:** 2026-12-08T18:39:48.958780+00:00
+**Scraped:** 2026-12-09T20:56:12.879928+00:00
 
-Netskope Release Notes Hotfix Version 133.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 133.1.0
 Published on: January 15, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -20332,7 +20322,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for December 2025
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-december-2025
 **Last Modified:** 2026-01-27T04:37:24+00:00
-**Scraped:** 2026-12-08T18:39:50.050702+00:00
+**Scraped:** 2026-12-09T20:56:13.927443+00:00
 
 Netskope Digital Experience Management Release Notes for December 2025 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for December 2025
@@ -20348,7 +20338,7 @@ Having less than 10% of disk availability
 ## Netskope Cloud Exchange Release Notes Version 6.0.1
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-6-0-1
 **Last Modified:** 2026-02-24T02:35:08+00:00
-**Scraped:** 2026-12-08T18:39:51.153353+00:00
+**Scraped:** 2026-12-09T20:56:14.988682+00:00
 
 Netskope Cloud Exchange Release Notes Version 6.0.1 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 6.0.1
@@ -20362,7 +20352,7 @@ Known Issues
 ## AI Gateway Release Notes Version - 1.0
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-0
 **Last Modified:** 2026-01-29T05:15:08+00:00
-**Scraped:** 2026-12-08T18:39:55.554892+00:00
+**Scraped:** 2026-12-09T20:56:19.255159+00:00
 
 AI Gateway Release Notes Version - 1.0 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.0
@@ -20378,9 +20368,8 @@ Fixed Issues
 ## Netskope Release Notes Version 134.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-release-134-0-0
 **Last Modified:** 2026-05-18T21:24:18+00:00
-**Scraped:** 2026-12-08T18:39:57.742452+00:00
+**Scraped:** 2026-12-09T20:56:21.711881+00:00
 
-Netskope Release Notes Version 134.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 134.0.0
 Published on: February 2, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -20416,7 +20405,7 @@ Deprecated
 ## Netskope Release Notes Version 134.0.0
 **URL:** https://docs.netskope.com/en/known-issues-in-release-134-0-0
 **Last Modified:** 2026-02-17T22:12:39+00:00
-**Scraped:** 2026-12-08T18:39:58.826716+00:00
+**Scraped:** 2026-12-09T20:56:22.771288+00:00
 
 Netskope Release Notes Version 134.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 134.0.0
@@ -20454,9 +20443,8 @@ Deprecated
 ## Netskope Release Notes Version 134.0.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-release-134-0-0
 **Last Modified:** 2026-02-25T09:17:58+00:00
-**Scraped:** 2026-12-08T18:40:00.159069+00:00
+**Scraped:** 2026-12-09T20:56:23.827425+00:00
 
-Netskope Release Notes Version 134.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 134.0.0
 Published on: February 2, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -20492,9 +20480,8 @@ Deprecated
 ## Netskope Release Notes Version 134.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-134-0-0
 **Last Modified:** 2026-02-03T06:03:45+00:00
-**Scraped:** 2026-12-08T18:40:01.243853+00:00
+**Scraped:** 2026-12-09T20:56:24.881052+00:00
 
-Netskope Release Notes Version 134.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 134.0.0
 Published on: February 2, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -20530,7 +20517,7 @@ Deprecated
 ## Netskope Release Notes Version 134.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-134-0-0
 **Last Modified:** 2026-10-12T09:30:13+00:00
-**Scraped:** 2026-12-08T18:40:02.340455+00:00
+**Scraped:** 2026-12-09T20:56:25.935702+00:00
 
 Netskope Release Notes Version 134.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 134.0.0
@@ -20568,7 +20555,7 @@ Deprecated
 ## Netskope Digital Experience Management Release Notes for February 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-february-2026
 **Last Modified:** 2026-03-31T15:05:03+00:00
-**Scraped:** 2026-12-08T18:40:03.436513+00:00
+**Scraped:** 2026-12-09T20:56:26.998811+00:00
 
 Netskope Digital Experience Management Release Notes for February 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for February 2026
@@ -20603,7 +20590,7 @@ Previous behavior: These actions formerly redirected users to separate pages.
 ## Inline App Connector Release AC-134.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-134-0-0
 **Last Modified:** 2026-06-25T02:36:01+00:00
-**Scraped:** 2026-12-08T18:40:08.925917+00:00
+**Scraped:** 2026-12-09T20:56:32.290297+00:00
 
 Inline App Connector Release AC-134.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-134.0.0
@@ -20635,7 +20622,7 @@ Deprecated
 ## Netskope Release Notes Hotfix Version 134.0.5
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-134-0-5
 **Last Modified:** 2026-02-15T14:21:34+00:00
-**Scraped:** 2026-12-08T18:40:16.713031+00:00
+**Scraped:** 2026-12-09T20:56:39.742781+00:00
 
 Netskope Release Notes Hotfix Version 134.0.5 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 134.0.5
@@ -20659,7 +20646,7 @@ What's New
 ## Netskope Release Notes Hotfix Version 134.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-134-1-0
 **Last Modified:** 2026-03-16T09:54:11+00:00
-**Scraped:** 2026-12-08T18:40:18.889327+00:00
+**Scraped:** 2026-12-09T20:56:41.856798+00:00
 
 Netskope Release Notes Hotfix Version 134.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 134.1.0
@@ -20684,7 +20671,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 134.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-134-1-0
 **Last Modified:** 2026-02-17T04:36:24+00:00
-**Scraped:** 2026-12-08T18:40:19.986269+00:00
+**Scraped:** 2026-12-09T20:56:42.937404+00:00
 
 Netskope Release Notes Hotfix Version 134.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 134.1.0
@@ -20709,7 +20696,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 134.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-134-1-0
 **Last Modified:** 2026-02-17T04:37:42+00:00
-**Scraped:** 2026-12-08T18:40:21.083671+00:00
+**Scraped:** 2026-12-09T20:56:43.987191+00:00
 
 Netskope Release Notes Hotfix Version 134.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 134.1.0
@@ -20734,9 +20721,8 @@ Known Issues
 ## Netskope One DSPM 12.0 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-0-release-notes
 **Last Modified:** 2026-03-03T16:42:29+00:00
-**Scraped:** 2026-12-08T18:40:22.182222+00:00
+**Scraped:** 2026-12-09T20:56:45.039204+00:00
 
-Netskope One DSPM 12.0 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.0 Release Notes
 Major New Features
 DSPM integration with DLP
@@ -20781,7 +20767,7 @@ backup
 ## Netskope Adapter Release Notes  215.254.18.1
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-215-254-18-1
 **Last Modified:** 2026-02-25T04:53:24+00:00
-**Scraped:** 2026-12-08T18:40:23.304124+00:00
+**Scraped:** 2026-12-09T20:56:46.088878+00:00
 
 Netskope Adapter Release Notes  215.254.18.1
 Published on: February 25, 2026
@@ -20793,7 +20779,7 @@ Fixed Issues
 ## AI Gateway Release Notes Version - 1.1
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-1
 **Last Modified:** 2026-02-27T15:17:57+00:00
-**Scraped:** 2026-12-08T18:40:28.776071+00:00
+**Scraped:** 2026-12-09T20:56:51.383960+00:00
 
 AI Gateway Release Notes Version - 1.1 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.1
@@ -20810,7 +20796,7 @@ Fixed Issues
 ## Netskope Release Notes Version 135.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-135-0-0
 **Last Modified:** 2026-03-12T21:24:48+00:00
-**Scraped:** 2026-12-08T18:40:29.859857+00:00
+**Scraped:** 2026-12-09T20:56:52.436347+00:00
 
 Netskope Release Notes Version 135.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 135.0.0
@@ -20849,7 +20835,7 @@ Known Issues
 ## Netskope Release Notes Version 135.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-release-135-0-0
 **Last Modified:** 2026-09-16T04:54:01+00:00
-**Scraped:** 2026-12-08T18:40:30.941074+00:00
+**Scraped:** 2026-12-09T20:56:53.489551+00:00
 
 Netskope Release Notes Version 135.0.0
 Published on: March 2, 2026
@@ -20887,7 +20873,7 @@ Known Issues
 ## AI Gateway Release Notes Version - 1.2
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-2
 **Last Modified:** 2026-03-10T12:09:49+00:00
-**Scraped:** 2026-12-08T18:40:36.474023+00:00
+**Scraped:** 2026-12-09T20:56:58.818078+00:00
 
 AI Gateway Release Notes Version - 1.2 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.2
@@ -20902,7 +20888,7 @@ What's New
 ## Netskope Digital Experience Management Release Notes for March 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-march-2026
 **Last Modified:** 2026-03-31T14:57:46+00:00
-**Scraped:** 2026-12-08T18:40:37.556830+00:00
+**Scraped:** 2026-12-09T20:56:59.880449+00:00
 
 Netskope Digital Experience Management Release Notes for March 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for March 2026
@@ -20974,9 +20960,8 @@ DEM User Experience Score alerts now support additional configuration options fo
 ## Inline App Connector Release AC-135.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-135-0-0
 **Last Modified:** 2026-06-25T02:33:12+00:00
-**Scraped:** 2026-12-08T18:40:39.746215+00:00
+**Scraped:** 2026-12-09T20:57:01.994705+00:00
 
-Inline App Connector Release AC-135.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-135.0.0
 Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
 To check your tenant software version, navigate to
@@ -21003,7 +20988,7 @@ Known Issues
 ## Netskope One DSPM 12.1 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-1-release-notes
 **Last Modified:** 2026-03-17T20:18:56+00:00
-**Scraped:** 2026-12-08T18:40:45.205536+00:00
+**Scraped:** 2026-12-09T20:57:07.276623+00:00
 
 Netskope One DSPM 12.1 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.1 Release Notes
@@ -21031,9 +21016,8 @@ As part of our ongoing integration with Netskope Advanced Analytics (NAA), the s
 ## Netskope Release Notes Hotfix Version 135.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-135-1-0
 **Last Modified:** 2026-03-16T13:02:14+00:00
-**Scraped:** 2026-12-08T18:40:47.398188+00:00
+**Scraped:** 2026-12-09T20:57:09.392283+00:00
 
-Netskope Release Notes Hotfix Version 135.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 135.1.0
 Published on: March 23, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -21056,7 +21040,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 135.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-135-1-0
 **Last Modified:** 2026-03-24T17:08:34+00:00
-**Scraped:** 2026-12-08T18:40:48.493996+00:00
+**Scraped:** 2026-12-09T20:57:10.443995+00:00
 
 Netskope Release Notes Hotfix Version 135.1.0 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 135.1.0
@@ -21081,9 +21065,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 135.1.4
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-135-1-4
 **Last Modified:** 2026-03-24T06:02:06+00:00
-**Scraped:** 2026-12-08T18:40:50.666253+00:00
+**Scraped:** 2026-12-09T20:57:12.560638+00:00
 
-Netskope Release Notes Hotfix Version 135.1.4 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 135.1.4
 Published on: March 23, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -21105,9 +21088,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 132.0.23
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-132-0-23
 **Last Modified:** 2026-03-24T06:04:27+00:00
-**Scraped:** 2026-12-08T18:40:53.967349+00:00
+**Scraped:** 2026-12-09T20:57:15.727578+00:00
 
-Netskope Release Notes Hotfix Version 132.0.23 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 132.0.23
 Published on: March 23, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -21128,7 +21110,7 @@ Fixed Issues
 ## Netskope One DSPM 12.2 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-2-release-notes
 **Last Modified:** 2026-06-24T20:49:35+00:00
-**Scraped:** 2026-12-08T18:40:56.154624+00:00
+**Scraped:** 2026-12-09T20:57:17.849301+00:00
 
 Netskope One DSPM 12.2 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.2 Release Notes
@@ -21159,7 +21141,7 @@ Users can now select which DLP Profiles should be used when fetching snippets fo
 ## Virtual Appliance Release Notes Version 135.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-135-0-0
 **Last Modified:** 2026-03-31T15:22:53+00:00
-**Scraped:** 2026-12-08T18:41:00.745069+00:00
+**Scraped:** 2026-12-09T20:57:22.394049+00:00
 
 Virtual Appliance Release Notes Version 135.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 135.0.0
@@ -21251,9 +21233,8 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 135.1.10
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-135-1-10
 **Last Modified:** 2026-04-02T06:36:33+00:00
-**Scraped:** 2026-12-08T18:41:06.231799+00:00
+**Scraped:** 2026-12-09T20:57:27.687083+00:00
 
-Netskope Release Notes Hotfix Version 135.1.10 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 135.1.10
 Published on: April 1, 2026
 Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
@@ -21273,7 +21254,7 @@ Fixed Issues
 ## Netskope Release Notes Version 136.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-136-0-0
 **Last Modified:** 2026-04-06T18:58:31+00:00
-**Scraped:** 2026-12-08T18:41:08.488423+00:00
+**Scraped:** 2026-12-09T20:57:29.789130+00:00
 
 Netskope Release Notes Version 136.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 136.0.0
@@ -21308,8 +21289,9 @@ Known Issues
 ## Inline App Connector Release AC-136.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-136-0-0
 **Last Modified:** 2026-06-25T02:31:43+00:00
-**Scraped:** 2026-12-08T18:41:14.029722+00:00
+**Scraped:** 2026-12-09T20:57:35.126477+00:00
 
+Inline App Connector Release AC-136.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-136.0.0
 Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
 To check your tenant software version, navigate to
@@ -21335,7 +21317,7 @@ Known Issues
 ## Netskope Release Notes Version 136.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-136-1-0
 **Last Modified:** 2026-04-28T17:15:55+00:00
-**Scraped:** 2026-12-08T18:41:22.735552+00:00
+**Scraped:** 2026-12-09T20:57:43.572805+00:00
 
 Netskope Release Notes Version 136.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 136.1.0
@@ -21361,7 +21343,7 @@ Known Issues
 ## Netskope Release Notes Version 136.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-136-1-0
 **Last Modified:** 2026-04-28T17:18:39+00:00
-**Scraped:** 2026-12-08T18:41:23.829997+00:00
+**Scraped:** 2026-12-09T20:57:44.624455+00:00
 
 Netskope Release Notes Version 136.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 136.1.0
@@ -21387,7 +21369,7 @@ Known Issues
 ## Netskope Release Notes Version 136.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-hotfix-release-136-1-0
 **Last Modified:** 2026-04-20T06:06:51+00:00
-**Scraped:** 2026-12-08T18:41:24.921035+00:00
+**Scraped:** 2026-12-09T20:57:45.692103+00:00
 
 Netskope Release Notes Version 136.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 136.1.0
@@ -21413,7 +21395,7 @@ Known Issues
 ## Netskope Release Notes Version 136.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-136-1-0
 **Last Modified:** 2026-04-20T06:06:34+00:00
-**Scraped:** 2026-12-08T18:41:26.110942+00:00
+**Scraped:** 2026-12-09T20:57:46.768327+00:00
 
 Netskope Release Notes Version 136.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 136.1.0
@@ -21439,7 +21421,7 @@ Known Issues
 ## AI Gateway Release Notes Version - 1.3
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-3
 **Last Modified:** 2026-04-21T06:33:03+00:00
-**Scraped:** 2026-12-08T18:41:28.283419+00:00
+**Scraped:** 2026-12-09T20:57:48.887190+00:00
 
 AI Gateway Release Notes Version - 1.3 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.3
@@ -21454,9 +21436,8 @@ What's New
 ## Netskope Release Notes Version 136.1.5
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-136-1-5
 **Last Modified:** 2026-10-09T05:00:50+00:00
-**Scraped:** 2026-12-08T18:41:30.459993+00:00
+**Scraped:** 2026-12-09T20:57:51.010113+00:00
 
-Netskope Release Notes Version 136.1.5 - Netskope Technical Documentation
 Netskope Release Notes Version 136.1.5
 Published on: April 21, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -21478,7 +21459,7 @@ Fixed Issues
 ## Netskope Cloud Exchange Release Notes Version 6.1.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-6-1-0
 **Last Modified:** 2026-04-27T18:58:23+00:00
-**Scraped:** 2026-12-08T18:41:33.716222+00:00
+**Scraped:** 2026-12-09T20:57:54.195782+00:00
 
 Netskope Cloud Exchange Release Notes Version 6.1.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 6.1.0
@@ -21492,7 +21473,7 @@ Known Issues
 ## Netskope One DSPM 12.3 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-3-release-notes
 **Last Modified:** 2026-06-24T20:49:23+00:00
-**Scraped:** 2026-12-08T18:41:38.195928+00:00
+**Scraped:** 2026-12-09T20:57:58.471326+00:00
 
 Netskope One DSPM 12.3 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.3 Release Notes
@@ -21542,7 +21523,7 @@ scan stage while the clustering algorithm is processing file metadata prior to s
 ## Enterprise Browser Release Notes April 30, 2026
 **URL:** https://docs.netskope.com/en/enterprise-browser-release-notes-april-30-2026
 **Last Modified:** 2026-04-30T15:52:53+00:00
-**Scraped:** 2026-12-08T18:41:40.373064+00:00
+**Scraped:** 2026-12-09T20:58:00.588144+00:00
 
 Enterprise Browser Release Notes April 30, 2026 - Netskope Technical Documentation
 Enterprise Browser Release Notes April 30, 2026
@@ -21552,9 +21533,8 @@ What's New
 ## Netskope Release Notes Version 137.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-137-0-0
 **Last Modified:** 2026-05-04T14:43:04+00:00
-**Scraped:** 2026-12-08T18:41:41.506227+00:00
+**Scraped:** 2026-12-09T20:58:01.641868+00:00
 
-Netskope Release Notes Version 137.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 137.0.0
 Published on: May 4, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -21584,7 +21564,7 @@ Known Issues
 ## Netskope Release Notes Hotfix Version 135.1.13
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-135-1-13
 **Last Modified:** 2026-05-05T04:05:04+00:00
-**Scraped:** 2026-12-08T18:41:45.870195+00:00
+**Scraped:** 2026-12-09T20:58:05.907815+00:00
 
 Netskope Release Notes Hotfix Version 135.1.13 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 135.1.13
@@ -21602,7 +21582,7 @@ Fixed Issues
 ## Netskope Release Notes Version 137.0.1
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-137-0-1
 **Last Modified:** 2026-10-09T04:59:45+00:00
-**Scraped:** 2026-12-08T18:41:48.066999+00:00
+**Scraped:** 2026-12-09T20:58:08.022534+00:00
 
 Netskope Release Notes Version 137.0.1 - Netskope Technical Documentation
 Netskope Release Notes Version 137.0.1
@@ -21627,7 +21607,7 @@ Fixed Issues
 ## AI Gateway Release Notes Version - 1.4
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-4
 **Last Modified:** 2026-05-08T04:45:56+00:00
-**Scraped:** 2026-12-08T18:41:55.785426+00:00
+**Scraped:** 2026-12-09T20:58:15.453294+00:00
 
 AI Gateway Release Notes Version - 1.4 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.4
@@ -21642,7 +21622,7 @@ What's New
 ## Inline App Connector Release AC-137.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-137-0-0
 **Last Modified:** 2026-06-25T02:30:05+00:00
-**Scraped:** 2026-12-08T18:41:57.984996+00:00
+**Scraped:** 2026-12-09T20:58:17.553714+00:00
 
 Inline App Connector Release AC-137.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-137.0.0
@@ -21670,7 +21650,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for April 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-april-2026
 **Last Modified:** 2026-07-16T21:53:04+00:00
-**Scraped:** 2026-12-08T18:42:01.554254+00:00
+**Scraped:** 2026-12-09T20:58:20.816330+00:00
 
 Netskope Digital Experience Management Release Notes for April 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for April 2026
@@ -21688,7 +21668,7 @@ Fixed an issue where selecting the Good (green) donut segment and using the View
 ## Netskope Release Notes Hotfix Version 135.1.14
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-135-1-14
 **Last Modified:** 2026-05-14T17:33:19+00:00
-**Scraped:** 2026-12-08T18:42:03.754068+00:00
+**Scraped:** 2026-12-09T20:58:22.956203+00:00
 
 Netskope Release Notes Hotfix Version 135.1.14 - Netskope Technical Documentation
 Netskope Release Notes Hotfix Version 135.1.14
@@ -21709,7 +21689,7 @@ Fixed Issues
 ## Netskope Release Notes Version 137.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-hotfix-version-137-1-0
 **Last Modified:** 2026-05-18T11:18:38+00:00
-**Scraped:** 2026-12-08T18:42:09.204914+00:00
+**Scraped:** 2026-12-09T20:58:28.251112+00:00
 
 Netskope Release Notes Version 137.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 137.1.0
@@ -21734,7 +21714,7 @@ Known Issues
 ## Netskope Release Notes Version 137.1.0
 **URL:** https://docs.netskope.com/en/known-issues-in-hotfix-release-137-1-0
 **Last Modified:** 2026-05-18T17:02:16+00:00
-**Scraped:** 2026-12-08T18:42:10.311950+00:00
+**Scraped:** 2026-12-09T20:58:29.318521+00:00
 
 Netskope Release Notes Version 137.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 137.1.0
@@ -21759,7 +21739,7 @@ Known Issues
 ## Netskope Release Notes Version 137.1.3
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-137-1-3
 **Last Modified:** 2026-05-19T10:16:42+00:00
-**Scraped:** 2026-12-08T18:42:11.492005+00:00
+**Scraped:** 2026-12-09T20:58:30.366810+00:00
 
 Netskope Release Notes Version 137.1.3 - Netskope Technical Documentation
 Netskope Release Notes Version 137.1.3
@@ -21781,9 +21761,8 @@ Known Issues
 ## Netskope Release Notes Version 137.1.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-hotfix-release-137-1-0
 **Last Modified:** 2026-05-21T17:02:51+00:00
-**Scraped:** 2026-12-08T18:42:14.781972+00:00
+**Scraped:** 2026-12-09T20:58:33.528132+00:00
 
-Netskope Release Notes Version 137.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 137.1.0
 Published on: May 18, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -21806,7 +21785,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for May 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-may-2026
 **Last Modified:** 2026-06-06T04:22:07+00:00
-**Scraped:** 2026-12-08T18:42:15.878182+00:00
+**Scraped:** 2026-12-09T20:58:34.577897+00:00
 
 Netskope Digital Experience Management Release Notes for May 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for May 2026
@@ -21820,7 +21799,7 @@ Previously, using the zoom in feature on the User Details page would not expand 
 ## AI Gateway Release Notes Version - 1.5
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-5
 **Last Modified:** 2026-06-08T04:32:29+00:00
-**Scraped:** 2026-12-08T18:42:19.147708+00:00
+**Scraped:** 2026-12-09T20:58:37.739022+00:00
 
 AI Gateway Release Notes Version - 1.5 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.5
@@ -21836,7 +21815,7 @@ Fixed Issues
 ## Netskope Release Notes Version 138.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-0-0
 **Last Modified:** 2026-07-09T16:41:48+00:00
-**Scraped:** 2026-12-08T18:42:20.231466+00:00
+**Scraped:** 2026-12-09T20:58:38.797095+00:00
 
 Netskope Release Notes Version 138.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 138.0.0
@@ -21866,7 +21845,7 @@ Known Issues
 ## Netskope Release Notes Version 138.0.2
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-0-2
 **Last Modified:** 2026-06-10T01:55:59+00:00
-**Scraped:** 2026-12-08T18:42:25.848414+00:00
+**Scraped:** 2026-12-09T20:58:44.105187+00:00
 
 Netskope Release Notes Version 138.0.2 - Netskope Technical Documentation
 Netskope Release Notes Version 138.0.2
@@ -21890,7 +21869,7 @@ Fixed Issues
 ## Inline App Connector Release AC-138.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-138-0-0
 **Last Modified:** 2026-06-25T02:26:47+00:00
-**Scraped:** 2026-12-08T18:42:28.043366+00:00
+**Scraped:** 2026-12-09T20:58:46.222376+00:00
 
 Inline App Connector Release AC-138.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-138.0.0
@@ -21920,7 +21899,7 @@ Deprecated
 ## Netskope Digital Experience Management Release Notes for June 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-june-2026
 **Last Modified:** 2026-06-16T01:26:05+00:00
-**Scraped:** 2026-12-08T18:42:34.604665+00:00
+**Scraped:** 2026-12-09T20:58:52.594173+00:00
 
 Netskope Digital Experience Management Release Notes for June 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for June 2026
@@ -21941,7 +21920,7 @@ Previously, using the zoom in feature on the User Details page did not expand co
 ## Netskope Adapter Release Notes  215.255.20261.23
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-215-255-20261-23
 **Last Modified:** 2026-06-19T00:19:51+00:00
-**Scraped:** 2026-12-08T18:42:39.101708+00:00
+**Scraped:** 2026-12-09T20:58:56.819161+00:00
 
 Netskope Adapter Release Notes 215.255.20261.23 - Netskope Technical Documentation
 Netskope Adapter Release Notes  215.255.20261.23
@@ -21954,7 +21933,7 @@ Fixed Issues
 ## Netskope Release Notes Version 138.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-0
 **Last Modified:** 2026-06-22T08:01:33+00:00
-**Scraped:** 2026-12-08T18:42:42.396388+00:00
+**Scraped:** 2026-12-09T20:58:59.963480+00:00
 
 Netskope Release Notes Version 138.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.0
@@ -21979,7 +21958,7 @@ Known Issues
 ## Netskope One DSPM 12.4 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-4-release-notes
 **Last Modified:** 2026-06-24T20:51:59+00:00
-**Scraped:** 2026-12-08T18:42:44.572043+00:00
+**Scraped:** 2026-12-09T20:59:02.102523+00:00
 
 Netskope One DSPM 12.4 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.4 Release Notes
@@ -22008,9 +21987,8 @@ When DB Role Count analysis is unavailable for a data store, the UI now displays
 ## Netskope Release Notes Version 138.1.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-in-hotfix-release-138-1-0
 **Last Modified:** 2026-06-25T15:49:04+00:00
-**Scraped:** 2026-12-08T18:42:45.665719+00:00
+**Scraped:** 2026-12-09T20:59:03.171188+00:00
 
-Netskope Release Notes Version 138.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.0
 Published on: June 23, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -22033,7 +22011,7 @@ Known Issues
 ## Netskope Release Notes Version 139.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-139-0-0
 **Last Modified:** 2026-07-06T06:00:53+00:00
-**Scraped:** 2026-12-08T18:42:46.766314+00:00
+**Scraped:** 2026-12-09T20:59:04.223254+00:00
 
 Netskope Release Notes Version 139.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 139.0.0
@@ -22067,8 +22045,9 @@ Deprecated
 ## Netskope Release Notes Version 138.1.5
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-5
 **Last Modified:** 2026-07-08T04:28:05+00:00
-**Scraped:** 2026-12-08T18:42:52.209765+00:00
+**Scraped:** 2026-12-09T20:59:09.496434+00:00
 
+Netskope Release Notes Version 138.1.5 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.5
 Published on: July 7, 2026
 We are excited to announce our release updates! Get the issues fixed and other updates in this release.
@@ -22089,9 +22068,8 @@ Fixed Issues
 ## Netskope Release Notes Version 135.1.20
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-135-1-20
 **Last Modified:** 2026-07-08T04:30:59+00:00
-**Scraped:** 2026-12-08T18:42:54.412489+00:00
+**Scraped:** 2026-12-09T20:59:11.610881+00:00
 
-Netskope Release Notes Version 135.1.20 - Netskope Technical Documentation
 Netskope Release Notes Version 135.1.20
 Published on: July 7, 2026
 We are excited to announce our release updates! Get the issues fixed and other updates in this release.
@@ -22112,9 +22090,8 @@ Fixed Issues
 ## Netskope Release Notes Version 132.0.28
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-132-0-28
 **Last Modified:** 2026-07-08T04:33:58+00:00
-**Scraped:** 2026-12-08T18:42:56.588048+00:00
+**Scraped:** 2026-12-09T20:59:13.722959+00:00
 
-Netskope Release Notes Version 132.0.28 - Netskope Technical Documentation
 Netskope Release Notes Version 132.0.28
 Published on: July 7, 2026
 We are excited to announce our release updates! Get the issues fixed and other updates in this release.
@@ -22135,9 +22112,8 @@ Fixed Issues
 ## Inline App Connector Release AC-139.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-139-0-0
 **Last Modified:** 2026-07-13T07:09:38+00:00
-**Scraped:** 2026-12-08T18:42:58.767308+00:00
+**Scraped:** 2026-12-09T20:59:15.850876+00:00
 
-Inline App Connector Release AC-139.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-139.0.0
 Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
 To check your tenant software version, navigate to
@@ -22162,7 +22138,7 @@ Fixed Issues
 ## AI Gateway Release Notes Version - 1.6
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-6
 **Last Modified:** 2026-07-15T19:46:01+00:00
-**Scraped:** 2026-12-08T18:43:02.136048+00:00
+**Scraped:** 2026-12-09T20:59:19.017466+00:00
 
 AI Gateway Release Notes Version - 1.6 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.6
@@ -22178,7 +22154,7 @@ Fixed Issues
 ## Enterprise Browser Release Notes July 15, 2026
 **URL:** https://docs.netskope.com/en/enterprise-browser-release-notes-july-15-2026
 **Last Modified:** 2026-07-21T17:34:12+00:00
-**Scraped:** 2026-12-08T18:43:11.010348+00:00
+**Scraped:** 2026-12-09T20:59:27.736210+00:00
 
 Enterprise Browser Release Notes July 15, 2026 - Netskope Technical Documentation
 Enterprise Browser Release Notes July 15, 2026
@@ -22188,7 +22164,7 @@ What's New
 ## AI Security Ops Release Notes Version - July 2026
 **URL:** https://docs.netskope.com/en/ai-security-ops-release-notes-version-july-2026
 **Last Modified:** 2026-07-27T20:47:39+00:00
-**Scraped:** 2026-12-08T18:43:12.202906+00:00
+**Scraped:** 2026-12-09T20:59:28.814030+00:00
 
 AI Security Ops Release Notes Version - July 2026 - Netskope Technical Documentation
 AI Security Ops Release Notes Version - July 2026
@@ -22199,7 +22175,7 @@ What's New
 ## Virtual Appliance Release Notes Version 139.0.0
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-139-0-0
 **Last Modified:** 2026-07-31T06:21:03+00:00
-**Scraped:** 2026-12-08T18:43:14.402879+00:00
+**Scraped:** 2026-12-09T20:59:30.931020+00:00
 
 Virtual Appliance Release Notes Version 139.0.0 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 139.0.0
@@ -22290,8 +22266,9 @@ Known Issues
 ## Netskope Release Notes Version 140.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-140-0-0
 **Last Modified:** 2026-10-02T22:47:50+00:00
-**Scraped:** 2026-12-08T18:43:17.691642+00:00
+**Scraped:** 2026-12-09T20:59:34.101325+00:00
 
+Netskope Release Notes Version 140.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 140.0.0
 Published on: August 3, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -22319,7 +22296,7 @@ Known Issues
 ## Netskope Release Notes Version 132.0.29
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-132-0-29
 **Last Modified:** 2026-08-04T04:57:17+00:00
-**Scraped:** 2026-12-08T18:43:23.158341+00:00
+**Scraped:** 2026-12-09T20:59:39.425931+00:00
 
 Netskope Release Notes Version 132.0.29 - Netskope Technical Documentation
 Netskope Release Notes Version 132.0.29
@@ -22342,7 +22319,7 @@ Fixed Issues
 ## Netskope Release Notes Version 135.1.22
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-135-1-22
 **Last Modified:** 2026-08-04T05:00:59+00:00
-**Scraped:** 2026-12-08T18:43:25.347381+00:00
+**Scraped:** 2026-12-09T20:59:41.520597+00:00
 
 Netskope Release Notes Version 135.1.22 - Netskope Technical Documentation
 Netskope Release Notes Version 135.1.22
@@ -22365,7 +22342,7 @@ Fixed Issues
 ## Netskope Release Notes Version 138.1.10
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-10
 **Last Modified:** 2026-08-07T15:53:16+00:00
-**Scraped:** 2026-12-08T18:43:27.525833+00:00
+**Scraped:** 2026-12-09T20:59:43.616996+00:00
 
 Netskope Release Notes Version 138.1.10 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.10
@@ -22388,7 +22365,7 @@ Fixed Issues
 ## Netskope Release Notes Version 140.0.2
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-140-0-2
 **Last Modified:** 2026-08-07T15:48:23+00:00
-**Scraped:** 2026-12-08T18:43:30.818108+00:00
+**Scraped:** 2026-12-09T20:59:46.805463+00:00
 
 Netskope Release Notes Version 140.0.2 - Netskope Technical Documentation
 Netskope Release Notes Version 140.0.2
@@ -22411,7 +22388,7 @@ Fixed Issues
 ## AI Gateway Release Notes Version - 1.7
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-7
 **Last Modified:** 2026-08-13T10:19:53+00:00
-**Scraped:** 2026-12-08T18:43:33.012809+00:00
+**Scraped:** 2026-12-09T20:59:48.921570+00:00
 
 AI Gateway Release Notes Version - 1.7 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.7
@@ -22427,7 +22404,7 @@ Fixed Issues
 ## Inline App Connector Release AC-140.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-140-0-0
 **Last Modified:** 2026-08-17T15:52:52+00:00
-**Scraped:** 2026-12-08T18:43:36.292767+00:00
+**Scraped:** 2026-12-09T20:59:52.094237+00:00
 
 Inline App Connector Release AC-140.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-140.0.0
@@ -22457,7 +22434,7 @@ Known Issues
 ## Netskope Release Notes Version 140.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-140-1-0
 **Last Modified:** 2026-08-17T06:01:45+00:00
-**Scraped:** 2026-12-08T18:43:40.670543+00:00
+**Scraped:** 2026-12-09T20:59:56.323251+00:00
 
 Netskope Release Notes Version 140.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 140.1.0
@@ -22483,7 +22460,7 @@ Known Issues
 ## Netskope Digital Experience Management Release Notes for August 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-july-2026
 **Last Modified:** 2026-08-28T18:13:21+00:00
-**Scraped:** 2026-12-08T18:43:49.952450+00:00
+**Scraped:** 2026-12-09T21:00:04.799285+00:00
 
 Netskope Digital Experience Management Release Notes for August 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for August 2026
@@ -22519,8 +22496,9 @@ in the Underlay (Hop by Hop) traceroute widget to accurately reflect that it sho
 ## Netskope One DSPM 12.5 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-5-release-notes
 **Last Modified:** 2026-08-21T16:22:22+00:00
-**Scraped:** 2026-12-08T18:43:51.032455+00:00
+**Scraped:** 2026-12-09T21:00:05.882781+00:00
 
+Netskope One DSPM 12.5 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.5 Release Notes
 Major New Features
 Bulk Connect for Data Store Connections
@@ -22541,7 +22519,7 @@ DLP appliances — both standalone (DLP-only) and the Single Appliance — can n
 ## AI Security Ops Release Notes Version - August 2026
 **URL:** https://docs.netskope.com/en/ai-security-ops-release-notes-version-august-2026
 **Last Modified:** 2026-08-31T05:49:59+00:00
-**Scraped:** 2026-12-08T18:43:52.124651+00:00
+**Scraped:** 2026-12-09T21:00:06.931866+00:00
 
 AI Security Ops Release Notes Version - August 2026 - Netskope Technical Documentation
 AI Security Ops Release Notes Version - August 2026
@@ -22552,8 +22530,9 @@ What's New
 ## Netskope Release Notes Version 141.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-141-0-0
 **Last Modified:** 2026-09-01T11:55:27+00:00
-**Scraped:** 2026-12-08T18:43:54.287438+00:00
+**Scraped:** 2026-12-09T21:00:09.052162+00:00
 
+Netskope Release Notes Version 141.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 141.0.0
 Published on: September 1, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -22582,7 +22561,7 @@ Deprecated
 ## Netskope Release Notes Version 138.1.13
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-13
 **Last Modified:** 2026-09-02T02:37:22+00:00
-**Scraped:** 2026-12-08T18:43:59.908430+00:00
+**Scraped:** 2026-12-09T21:00:14.375108+00:00
 
 Netskope Release Notes Version 138.1.13 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.13
@@ -22605,7 +22584,7 @@ Fixed Issues
 ## Netskope Release Notes Version 135.1.24
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-135-1-24
 **Last Modified:** 2026-09-02T02:46:10+00:00
-**Scraped:** 2026-12-08T18:44:02.183779+00:00
+**Scraped:** 2026-12-09T21:00:16.492394+00:00
 
 Netskope Release Notes Version 135.1.24 - Netskope Technical Documentation
 Netskope Release Notes Version 135.1.24
@@ -22628,8 +22607,9 @@ Fixed Issues
 ## Netskope One DSPM 12.6 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-6-release-notes
 **Last Modified:** 2026-09-02T18:31:01+00:00
-**Scraped:** 2026-12-08T18:44:04.362470+00:00
+**Scraped:** 2026-12-09T21:00:18.602342+00:00
 
+Netskope One DSPM 12.6 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.6 Release Notes
 Major New Features
 Ideal Onboarding UX: Standalone Sidecar & DLP-Only Appliance Management
@@ -22642,7 +22622,7 @@ Similar to how Single Appliances are handled, you can access both DLP-only appli
 ## Netskope Digital Experience Management Release Notes for September 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-september-2026
 **Last Modified:** 2026-09-21T18:07:47+00:00
-**Scraped:** 2026-12-08T18:44:05.447364+00:00
+**Scraped:** 2026-12-09T21:00:19.650971+00:00
 
 Netskope Digital Experience Management Release Notes for September 2026 - Netskope Technical Documentation
 Netskope Digital Experience Management Release Notes for September 2026
@@ -22661,8 +22641,9 @@ here
 ## AI Gateway Release Notes Version - 1.8
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-8
 **Last Modified:** 2026-09-10T04:11:44+00:00
-**Scraped:** 2026-12-08T18:44:11.032476+00:00
+**Scraped:** 2026-12-09T21:00:25.244412+00:00
 
+AI Gateway Release Notes Version - 1.8 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.8
 AI Gateway 1.8 adds real-time threat scanning to keep AI traffic fast, secure, and simple to manage.
 We are excited to announce our recent updates on the product.
@@ -22676,7 +22657,7 @@ Fixed Issues
 ## Inline App Connector Release AC-141.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-141-0-0
 **Last Modified:** 2026-09-16T09:02:16+00:00
-**Scraped:** 2026-12-08T18:44:14.278141+00:00
+**Scraped:** 2026-12-09T21:00:28.433782+00:00
 
 Inline App Connector Release AC-141.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-141.0.0
@@ -22706,8 +22687,9 @@ Deprecated
 ## Netskope Release Notes Version 141.1.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-platform-release-notes-version-141-1-0
 **Last Modified:** 2026-09-29T04:57:57+00:00
-**Scraped:** 2026-12-08T18:44:19.781868+00:00
+**Scraped:** 2026-12-09T21:00:33.793892+00:00
 
+Netskope Release Notes Version 141.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 141.1.0
 Published on: September 16, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -22731,8 +22713,9 @@ Known Issues
 ## Netskope One DSPM 12.7 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-7-release-notes
 **Last Modified:** 2026-09-17T15:54:04+00:00
-**Scraped:** 2026-12-08T18:44:28.439235+00:00
+**Scraped:** 2026-12-09T21:00:42.318738+00:00
 
+Netskope One DSPM 12.7 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.7 Release Notes
 Major New Features
 De-Identification for Structured Data
@@ -22756,8 +22739,9 @@ We have increased timeouts and improved error messages for AWS EFS/EBS scan init
 ## DataSec Command Center (DCC) Release Notes Version - 1.0
 **URL:** https://docs.netskope.com/en/datasec-command-center-dcc-release-notes-version-1-0
 **Last Modified:** 2026-09-28T15:36:10+00:00
-**Scraped:** 2026-12-08T18:44:30.603430+00:00
+**Scraped:** 2026-12-09T21:00:44.447626+00:00
 
+DataSec Command Center (DCC) Release Notes Version - 1.0 - Netskope Technical Documentation
 DataSec Command Center (DCC) Release Notes Version - 1.0
 Introducing the launch of DataSec Command Center (DCC), a Netskope capability that provides unified visibility, risk assessment, and remediation for data security across your organization. As sensitive data spreads across SaaS applications, IaaS and PaaS environments, and on-premises infrastructure, DCC enables security teams to discover, assess, and remediate data security risks from a single console.
 See the DCC documentation here:
@@ -22776,9 +22760,8 @@ What's New
 ## Netskope Release Notes Version 141.1.7
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-141-1-7
 **Last Modified:** 2026-09-29T13:47:30+00:00
-**Scraped:** 2026-12-08T18:44:31.700593+00:00
+**Scraped:** 2026-12-09T21:00:45.498600+00:00
 
-Netskope Release Notes Version 141.1.7 - Netskope Technical Documentation
 Netskope Release Notes Version 141.1.7
 Published on: September 29, 2026
 We are excited to announce our release updates! Get the issues fixed and other updates in this release.
@@ -22799,7 +22782,7 @@ Fixed Issues
 ## Netskope Release Notes Version 135.1.26
 **URL:** https://docs.netskope.com/netskope-release-notes-version-135-1-26
 **Last Modified:** 2026-09-29T14:23:25+00:00
-**Scraped:** 2026-12-08T18:44:34.995597+00:00
+**Scraped:** 2026-12-09T21:00:48.716700+00:00
 
 Netskope Release Notes Version 135.1.26 - Netskope Technical Documentation
 Netskope Release Notes Version 135.1.26
@@ -22822,8 +22805,9 @@ Fixed Issues
 ## Netskope Release Notes Version 138.1.15
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-15
 **Last Modified:** 2026-09-29T14:31:58+00:00
-**Scraped:** 2026-12-08T18:44:37.227095+00:00
+**Scraped:** 2026-12-09T21:00:50.840866+00:00
 
+Netskope Release Notes Version 138.1.15 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.15
 Published on: September 29, 2026
 We are excited to announce our release updates! Get the issues fixed and other updates in this release.
@@ -22844,8 +22828,9 @@ Fixed Issues
 ## Netskope Device Intelligence Release Notes in Version 26.09
 **URL:** https://docs.netskope.com/en/netskope-device-intelligence-release-notes-in-version-26-09
 **Last Modified:** 2026-09-30T06:17:04+00:00
-**Scraped:** 2026-12-08T18:44:38.308003+00:00
+**Scraped:** 2026-12-09T21:00:51.907453+00:00
 
+Netskope Device Intelligence Release Notes in Version 26.09 - Netskope Technical Documentation
 Netskope Device Intelligence Release Notes in Version 26.09
 We are excited to announce our recent updates on the product! Get the features, issues fixed, and other updates published recently as part of 26.09 version release notes.
 Release Notes Subscription
@@ -22858,7 +22843,7 @@ What's New
 ## Netskope Digital Experience Management Release Notes for October 2026
 **URL:** https://docs.netskope.com/en/netskope-digital-experience-management-release-notes-for-october-2026
 **Last Modified:** 2026-10-29T19:20:06+00:00
-**Scraped:** 2026-12-08T18:44:41.561194+00:00
+**Scraped:** 2026-12-09T21:00:55.094438+00:00
 
 Netskope Digital Experience Management Release Notes for October 2026
 We are excited to announce our release updates! Here are the latest features and other changes this month.
@@ -22869,9 +22854,8 @@ Known Issues
 ## Netskope Release Notes Version 142.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-142-0-0
 **Last Modified:** 2026-09-29T06:06:38+00:00
-**Scraped:** 2026-12-08T18:44:42.646371+00:00
+**Scraped:** 2026-12-09T21:00:56.157567+00:00
 
-Netskope Release Notes Version 142.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 142.0.0
 Published on: October 5, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -22901,7 +22885,7 @@ Deprecated
 ## AI Gateway Release Notes Version - 1.9
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-9
 **Last Modified:** 2026-10-14T08:40:21+00:00
-**Scraped:** 2026-12-08T18:44:52.551403+00:00
+**Scraped:** 2026-12-09T21:01:05.785460+00:00
 
 AI Gateway Release Notes Version - 1.9 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.9
@@ -22917,7 +22901,7 @@ Fixed Issues
 ## Netskope One DSPM 12.8 Release Notes
 **URL:** https://docs.netskope.com/en/netskope-one-dspm-12-8-release-notes
 **Last Modified:** 2026-10-15T16:29:40+00:00
-**Scraped:** 2026-12-08T18:44:55.814029+00:00
+**Scraped:** 2026-12-09T21:01:08.977022+00:00
 
 Netskope One DSPM 12.8 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.8 Release Notes
@@ -22946,7 +22930,7 @@ In addition to their existing options, Microsoft SQL Server data stores now perm
 ## Netskope Release Notes Version 142.1.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-142-1-0
 **Last Modified:** 2026-10-20T03:11:22+00:00
-**Scraped:** 2026-12-08T18:44:56.895504+00:00
+**Scraped:** 2026-12-09T21:01:10.026841+00:00
 
 Netskope Release Notes Version 142.1.0 - Netskope Technical Documentation
 Netskope Release Notes Version 142.1.0
@@ -22971,7 +22955,7 @@ Known Issues
 ## Netskope Cloud Exchange Release Notes Version 7.0.0
 **URL:** https://docs.netskope.com/en/netskope-cloud-exchange-release-notes-version-7-0-0
 **Last Modified:** 2026-10-27T18:14:45+00:00
-**Scraped:** 2026-12-08T18:45:00.257457+00:00
+**Scraped:** 2026-12-09T21:01:13.217470+00:00
 
 Netskope Cloud Exchange Release Notes Version 7.0.0 - Netskope Technical Documentation
 Netskope Cloud Exchange Release Notes Version 7.0.0
@@ -22985,7 +22969,7 @@ Known Issues
 ## Inline App Connector Release AC-142.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-142-0-0
 **Last Modified:** 2026-10-29T09:04:16+00:00
-**Scraped:** 2026-12-08T18:45:04.730405+00:00
+**Scraped:** 2026-12-09T21:01:17.431049+00:00
 
 Inline App Connector Release AC-142.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-142.0.0
@@ -23018,7 +23002,7 @@ Deprecated
 ## Virtual Appliance Release Notes Version 132.0.3
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-132-0-3
 **Last Modified:** 2026-10-30T05:36:50+00:00
-**Scraped:** 2026-12-08T18:45:10.344634+00:00
+**Scraped:** 2026-12-09T21:01:23.053860+00:00
 
 Virtual Appliance Release Notes Version 132.0.3 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 132.0.3
@@ -23096,9 +23080,8 @@ Known Issues
 ## Virtual Appliance Release Notes Version 135.0.2
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-135-0-2
 **Last Modified:** 2026-10-30T05:22:45+00:00
-**Scraped:** 2026-12-08T18:45:12.532352+00:00
+**Scraped:** 2026-12-09T21:01:25.167912+00:00
 
-Virtual Appliance Release Notes Version 135.0.2 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 135.0.2
 Published on: October 29, 2026
 This release provides several improvements for Netskope’s Virtual Appliance, such as new features, enhancements, and fixed issues.
@@ -23174,7 +23157,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 139.0.1
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-139-0-1
 **Last Modified:** 2026-10-30T05:18:32+00:00
-**Scraped:** 2026-12-08T18:45:14.715291+00:00
+**Scraped:** 2026-12-09T21:01:27.295307+00:00
 
 Virtual Appliance Release Notes Version 139.0.1 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 139.0.1
@@ -23252,7 +23235,7 @@ Known Issues
 ## Virtual Private Edge Release Notes Version - 2.0.49
 **URL:** https://docs.netskope.com/en/virtual-private-edge-release-notes-version-2-0-49
 **Last Modified:** 2026-10-30T15:32:57+00:00
-**Scraped:** 2026-12-08T18:45:22.382599+00:00
+**Scraped:** 2026-12-09T21:01:34.701644+00:00
 
 Virtual Private Edge Release Notes Version - 2.0.49 - Netskope Technical Documentation
 Virtual Private Edge Release Notes Version - 2.0.49
@@ -23289,8 +23272,9 @@ What's New
 ## Netskope Adapter Release Notes  216.0.20263.22
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-216-0-20263-22
 **Last Modified:** 2026-11-02T17:23:46+00:00
-**Scraped:** 2026-12-08T18:45:24.543583+00:00
+**Scraped:** 2026-12-09T21:01:36.821915+00:00
 
+Netskope Adapter Release Notes 216.0.20263.22 - Netskope Technical Documentation
 Netskope Adapter Release Notes  216.0.20263.22
 Published on: November 2, 2026
 We are excited to announce our Adapter 216.0.20263.22 updates! Get the latest features, issues fixed, and other updates in this release.
@@ -23300,7 +23284,7 @@ What's New
 ## Netskope Adapter Release Notes  215.255.20263.29
 **URL:** https://docs.netskope.com/en/netskope-adapter-release-notes-215-255-20263-29
 **Last Modified:** 2026-11-02T17:30:46+00:00
-**Scraped:** 2026-12-08T18:45:26.723708+00:00
+**Scraped:** 2026-12-09T21:01:38.932287+00:00
 
 Netskope Adapter Release Notes 215.255.20263.29 - Netskope Technical Documentation
 Netskope Adapter Release Notes  215.255.20263.29
@@ -23311,7 +23295,7 @@ Fixed Issues
 ## Netskope Release Notes Version 143.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-143-0-0
 **Last Modified:** 2026-11-03T03:21:14+00:00
-**Scraped:** 2026-12-08T18:45:28.886213+00:00
+**Scraped:** 2026-12-09T21:01:41.042630+00:00
 
 Netskope Release Notes Version 143.0.0
 Published on: November 2, 2026
@@ -23338,7 +23322,7 @@ Deprecated
 ## Netskope One DSPM 12.9 Release Notes
 **URL:** https://docs.netskope.com/netskope-one-dspm-12-9-release-notes
 **Last Modified:** 2026-11-11T04:04:39+00:00
-**Scraped:** 2026-12-08T18:45:38.870938+00:00
+**Scraped:** 2026-12-09T21:01:50.635267+00:00
 
 Netskope One DSPM 12.9 Release Notes - Netskope Technical Documentation
 Netskope One DSPM 12.9 Release Notes
@@ -23377,7 +23361,7 @@ To enable this feature, please contact your account representative or Netskope s
 ## Netskope Release Notes Version 143.0.7
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-143-0-7
 **Last Modified:** 2026-11-12T06:51:10+00:00
-**Scraped:** 2026-12-08T18:45:39.953794+00:00
+**Scraped:** 2026-12-09T21:01:51.683881+00:00
 
 Netskope Release Notes Version 143.0.7 - Netskope Technical Documentation
 Netskope Release Notes Version 143.0.7
@@ -23401,7 +23385,7 @@ Fixed Issues
 ## AI Gateway Release Notes Version - 1.10
 **URL:** https://docs.netskope.com/en/ai-gateway-release-notes-version-1-10
 **Last Modified:** 2026-11-16T09:32:00+00:00
-**Scraped:** 2026-12-08T18:45:42.127926+00:00
+**Scraped:** 2026-12-09T21:01:53.784028+00:00
 
 AI Gateway Release Notes Version - 1.10 - Netskope Technical Documentation
 AI Gateway Release Notes Version - 1.10
@@ -23416,7 +23400,7 @@ What's New
 ## Virtual Appliance Release Notes Version 139.0.2
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-139-0-2
 **Last Modified:** 2026-11-19T17:22:37+00:00
-**Scraped:** 2026-12-08T18:45:46.499461+00:00
+**Scraped:** 2026-12-09T21:01:57.993190+00:00
 
 Virtual Appliance Release Notes Version 139.0.2 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 139.0.2
@@ -23496,7 +23480,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 135.0.3
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-135-0-3
 **Last Modified:** 2026-11-19T17:24:00+00:00
-**Scraped:** 2026-12-08T18:45:49.785388+00:00
+**Scraped:** 2026-12-09T21:02:01.225366+00:00
 
 Virtual Appliance Release Notes Version 135.0.3 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 135.0.3
@@ -23574,7 +23558,7 @@ Known Issues
 ## Virtual Appliance Release Notes Version 132.0.4
 **URL:** https://docs.netskope.com/en/virtual-appliance-release-notes-version-132-0-4
 **Last Modified:** 2026-11-19T18:08:56+00:00
-**Scraped:** 2026-12-08T18:45:53.176272+00:00
+**Scraped:** 2026-12-09T21:02:04.443153+00:00
 
 Virtual Appliance Release Notes Version 132.0.4 - Netskope Technical Documentation
 Virtual Appliance Release Notes Version 132.0.4
@@ -23650,7 +23634,7 @@ Known Issues
 ## Virtual Private Edge Release Notes Version - 3.0.65
 **URL:** https://docs.netskope.com/en/virtual-private-edge-release-notes-version-3-0-65
 **Last Modified:** 2026-11-24T06:15:57+00:00
-**Scraped:** 2026-12-08T18:45:56.459780+00:00
+**Scraped:** 2026-12-09T21:02:07.612858+00:00
 
 Virtual Private Edge Release Notes Version - 3.0.65 - Netskope Technical Documentation
 Virtual Private Edge Release Notes Version - 3.0.65
@@ -23682,7 +23666,7 @@ Known Issues
 ## Enterprise Browser Release Notes September 28, 2026
 **URL:** https://docs.netskope.com/en/enterprise-browser-release-notes-september-28-2026
 **Last Modified:** 2026-11-26T04:10:35+00:00
-**Scraped:** 2026-12-08T18:46:03.416053+00:00
+**Scraped:** 2026-12-09T21:02:13.973482+00:00
 
 Enterprise Browser Release Notes September 28, 2026 - Netskope Technical Documentation
 Enterprise Browser Release Notes September 28, 2026
@@ -23700,7 +23684,7 @@ Fixed Issues
 ## Enterprise Browser Release Notes October 21, 2026
 **URL:** https://docs.netskope.com/en/enterprise-browser-release-notes-october-21-2026
 **Last Modified:** 2026-11-26T06:41:13+00:00
-**Scraped:** 2026-12-08T18:46:05.730173+00:00
+**Scraped:** 2026-12-09T21:02:16.083022+00:00
 
 Enterprise Browser Release Notes October 21, 2026 - Netskope Technical Documentation
 Enterprise Browser Release Notes October 21, 2026
@@ -23718,7 +23702,7 @@ Fixed Issues
 ## Enterprise Browser Release Notes November 16, 2026
 **URL:** https://docs.netskope.com/en/enterprise-browser-release-notes-november-16-2026
 **Last Modified:** 2026-11-26T07:23:25+00:00
-**Scraped:** 2026-12-08T18:46:09.285412+00:00
+**Scraped:** 2026-12-09T21:02:19.259180+00:00
 
 Enterprise Browser Release Notes November 16, 2026 - Netskope Technical Documentation
 Enterprise Browser Release Notes November 16, 2026
@@ -23736,8 +23720,9 @@ Fixed Issues
 ## Inline App Connector Release AC-144.0.0
 **URL:** https://docs.netskope.com/en/inline-app-connector-release-ac-144-0-0
 **Last Modified:** 2026-12-01T11:20:01+00:00
-**Scraped:** 2026-12-08T18:46:11.585026+00:00
+**Scraped:** 2026-12-09T21:02:21.353151+00:00
 
+Inline App Connector Release AC-144.0.0 - Netskope Technical Documentation
 Inline App Connector Release AC-144.0.0
 Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
 To check your tenant software version, navigate to
@@ -23765,10 +23750,9 @@ Deprecated
 ---
 ## Netskope Release Notes Version 144.0.0
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-144-0-0
-**Last Modified:** 2026-12-02T19:38:39+00:00
-**Scraped:** 2026-12-08T18:46:17.321176+00:00
+**Last Modified:** 2026-12-08T04:34:17+00:00
+**Scraped:** 2026-12-09T21:02:26.632310+00:00
 
-Netskope Release Notes Version 144.0.0 - Netskope Technical Documentation
 Netskope Release Notes Version 144.0.0
 Published on: December 1, 2026
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -23805,7 +23789,7 @@ Known Issues
 ## Netskope Release Notes Version 138.1.18
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-18
 **Last Modified:** 2026-12-02T09:30:39+00:00
-**Scraped:** 2026-12-08T18:46:22.071501+00:00
+**Scraped:** 2026-12-09T21:02:30.834144+00:00
 
 Netskope Release Notes Version 138.1.18 - Netskope Technical Documentation
 Netskope Release Notes Version 138.1.18
@@ -23829,7 +23813,7 @@ Fixed Issues
 ## Netskope Release Notes Version 141.1.15
 **URL:** https://docs.netskope.com/en/netskope-release-notes-version-141-1-15
 **Last Modified:** 2026-12-02T09:32:50+00:00
-**Scraped:** 2026-12-08T18:46:24.345630+00:00
+**Scraped:** 2026-12-09T21:02:32.928735+00:00
 
 Netskope Release Notes Version 141.1.15 - Netskope Technical Documentation
 Netskope Release Notes Version 141.1.15
@@ -23848,3 +23832,95 @@ To preview some of what's coming in the next release, see:
 Product Change Notification
 .
 Fixed Issues
+
+---
+## Netskope Release Notes Version 138.1.19
+**URL:** https://docs.netskope.com/en/netskope-release-notes-version-138-1-19
+**Last Modified:** 2026-12-08T05:59:36+00:00
+**Scraped:** 2026-12-09T21:02:35.021743+00:00
+
+Netskope Release Notes Version 138.1.19
+Published on: December 7, 2026
+We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
+The Netskope Cloud release includes API Data Protection, Behavior Analytics, CASB Inline Protection, CCI, CFW, CT, Data Lineage, DLP, DNSaaS, EB, Forensics, Log Streaming, NAA, Chrome Extension, NG SWG, NPA, RBAC, RBI, Reports, REST API, Skope IT, SSPM, Steering, Threat Protection, Transaction Events, User Provisioning and Authentication.
+Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
+To check your tenant software version, navigate to
+Settings > General
+.
+Release Notes Subscription
+Would you like to subscribe to our release notes? To learn more:
+Release Notes Subscription
+Upcoming Product Changes
+To preview some of what's coming in the next release, see:
+Product Change Notification
+.
+Fixed Issues
+
+---
+## Netskope Release Notes Version 141.1.16
+**URL:** https://docs.netskope.com/en/netskope-release-notes-version-141-1-16
+**Last Modified:** 2026-12-08T06:02:38+00:00
+**Scraped:** 2026-12-09T21:02:37.117402+00:00
+
+Netskope Release Notes Version 141.1.16
+Published on: December 7, 2026
+We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
+The Netskope Cloud release includes API Data Protection, Behavior Analytics, CASB Inline Protection, CCI, CFW, CT, Data Lineage, DLP, DNSaaS, EB, Forensics, Log Streaming, NAA, Chrome Extension, NG SWG, NPA, RBAC, RBI, Reports, REST API, Skope IT, SSPM, Steering, Threat Protection, Transaction Events, User Provisioning and Authentication.
+Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
+To check your tenant software version, navigate to
+Settings > General
+.
+Release Notes Subscription
+Would you like to subscribe to our release notes? To learn more:
+Release Notes Subscription
+Upcoming Product Changes
+To preview some of what's coming in the next release, see:
+Product Change Notification
+.
+Fixed Issues
+
+---
+## Netskope Release Notes Version 144.0.1
+**URL:** https://docs.netskope.com/en/netskope-release-notes-version-144-0-1
+**Last Modified:** 2026-12-08T06:08:05+00:00
+**Scraped:** 2026-12-09T21:02:39.237802+00:00
+
+Netskope Release Notes Version 144.0.1
+Published on: December 7, 2026
+We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
+The Netskope Cloud release includes API Data Protection, Behavior Analytics, CASB Inline Protection, CCI, CFW, CT, Data Lineage, DLP, DNSaaS, EB, Forensics, Log Streaming, NAA, Chrome Extension, NG SWG, NPA, RBAC, RBI, Reports, REST API, Skope IT, SSPM, Steering, Threat Protection, Transaction Events, User Provisioning and Authentication.
+Deployments occur over a one-week window. If you do not see this feature in your tenant immediately, please wait until the deployment period has concluded.
+To check your tenant software version, navigate to
+Settings > General
+.
+Release Notes Subscription
+Would you like to subscribe to our release notes? To learn more:
+Release Notes Subscription
+Upcoming Product Changes
+To preview some of what's coming in the next release, see:
+Product Change Notification
+.
+Fixed Issues
+
+---
+## Netskope One DSPM 12.10 Release Notes
+**URL:** https://docs.netskope.com/netskope-one-dspm-12-10-release-notes
+**Last Modified:** 2026-12-08T16:31:58+00:00
+**Scraped:** 2026-12-09T21:02:41.393537+00:00
+
+Netskope One DSPM 12.10 Release Notes - Netskope Technical Documentation
+Netskope One DSPM 12.10 Release Notes
+Major New Features
+In-File Content Sampling
+In-file content sampling speeds up scans and lets you inspect files larger than the 128 MB DLP inspection limit instead of skipping them. When enabled, DSPM inspects whole files at or below the Sample Size and, for larger files up to 2 GB, only the first portion of the file (equal to the Sample Size). Sampling is off by default and applies tenant-wide; when enabled, the Sample Size defaults to 1 MB. Use the new RBAC-controlled settings page, accessible from the
+Classification
+menu, to turn sampling on or off and set the Sample Size. Because files above the Sample Size are only partially inspected, sampling trades completeness for speed and coverage. Files larger than 2 GB, and images larger than 128 MB, are still skipped.
+Improvements and Updates
+De-Identification Rule Version History and Rollback
+The De-Identification (DEID) Rule Management page now includes a
+Rule History
+button. Use it to view the history of changes to a DEID rule and to roll back to a previous version.
+Cross-Account AWS Role Support for Sidecar S3 Scans
+Sidecars can now scan S3 buckets in other AWS accounts by assuming the role configured for the cloud account, using the sidecar’s own instance role as the base credential. This is off by default and must be enabled in the sidecar’s configuration. The role to be assumed must trust the sidecar’s instance role, and the sidecar must have
+sts:AssumeRole
+permission.
