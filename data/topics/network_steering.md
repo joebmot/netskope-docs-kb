@@ -1,12 +1,12 @@
 # Netskope Docs — Network Steering
-_Generated: 2026-12-09 21:02 UTC_
+_Generated: 2026-12-10 23:06 UTC_
 _Pages: 46_
 
 ---
 ## Apply policies based on the source of traffic, forward, or reverse proxy
 **URL:** https://docs.netskope.com/en/apply-policies-based-on-the-source-of-traffic-forward-or-reverse-proxy
 **Last Modified:** 2025-12-11T04:03:12+00:00
-**Scraped:** 2026-12-09T19:54:11.020266+00:00
+**Scraped:** 2026-12-10T21:55:05.489376+00:00
 
 Apply policies based on the source of traffic, forward, or reverse proxy - Netskope Technical Documentation
 Apply policies based on the source of traffic, forward, or reverse proxy
@@ -43,7 +43,7 @@ Apply policies based on the source of traffic, forward, or reverse proxy
 ## Apply policies based on the source of traffic
 **URL:** https://docs.netskope.com/en/apply-policies-based-on-the-source-of-traffic
 **Last Modified:** 2025-09-01T13:08:32+00:00
-**Scraped:** 2026-12-09T19:54:13.121156+00:00
+**Scraped:** 2026-12-10T21:55:07.665891+00:00
 
 Apply policies based on the source of traffic - Netskope Technical Documentation
 Apply policies based on the source of traffic
@@ -80,7 +80,7 @@ Apply policies based on the source of traffic
 ## Apply policies based on the source of traffic, trusted, or untrusted networks
 **URL:** https://docs.netskope.com/en/apply-policies-based-on-the-source-of-traffic-trusted-or-untrusted-networks
 **Last Modified:** 2025-09-01T13:08:34+00:00
-**Scraped:** 2026-12-09T19:54:15.233448+00:00
+**Scraped:** 2026-12-10T21:55:09.842522+00:00
 
 Apply policies based on the source of traffic, trusted, or untrusted networks - Netskope Technical Documentation
 Apply policies based on the source of traffic, trusted, or untrusted networks
@@ -117,9 +117,8 @@ Apply policies based on the source of traffic, trusted, or untrusted networks
 ## Configure a Steering Profile
 **URL:** https://docs.netskope.com/en/configure-a-steering-profile
 **Last Modified:** 2026-01-30T20:41:32+00:00
-**Scraped:** 2026-12-09T19:54:30.018749+00:00
+**Scraped:** 2026-12-10T21:55:25.211360+00:00
 
-Configure a Steering Profile - Netskope Technical Documentation
 Configure a Steering Profile
 A Steering Profile tells the Netskope Client
 what
@@ -213,7 +212,7 @@ Configure a Steering Profile
 ## Filtering Traffic to High-Risk Countries
 **URL:** https://docs.netskope.com/en/filtering-traffic-to-high-risk-countries
 **Last Modified:** 2025-08-31T01:51:22+00:00
-**Scraped:** 2026-12-09T19:55:00.985341+00:00
+**Scraped:** 2026-12-10T21:55:57.448198+00:00
 
 Filtering Traffic to High-Risk Countries - Netskope Technical Documentation
 Filtering Traffic to High-Risk Countries
@@ -246,7 +245,7 @@ Filtering Traffic to High-Risk Countries
 ## Protect against network-based attacks
 **URL:** https://docs.netskope.com/en/protect-against-network-based-attacks
 **Last Modified:** 2025-08-31T01:51:25+00:00
-**Scraped:** 2026-12-09T19:55:30.707015+00:00
+**Scraped:** 2026-12-10T21:56:28.540184+00:00
 
 Protect against network-based attacks - Netskope Technical Documentation
 Protect against network-based attacks
@@ -263,7 +262,7 @@ Protect against network-based attacks
 ## Validate Traffic Steering
 **URL:** https://docs.netskope.com/en/validate-traffic-steering
 **Last Modified:** 2025-08-31T01:50:51+00:00
-**Scraped:** 2026-12-09T19:55:59.636961+00:00
+**Scraped:** 2026-12-10T21:56:58.825532+00:00
 
 Validate Traffic Steering - Netskope Technical Documentation
 Validate Traffic Steering
@@ -341,7 +340,7 @@ Validate Traffic Steering
 ## Add New Network Location for SSL Decryption
 **URL:** https://docs.netskope.com/en/add-new-network-location-for-ssl-decryption
 **Last Modified:** 2026-08-18T17:43:25+00:00
-**Scraped:** 2026-12-09T19:56:37.013659+00:00
+**Scraped:** 2026-12-10T21:57:37.565628+00:00
 
 Add New Network Location for SSL Decryption - Netskope Technical Documentation
 Add New Network Location for SSL Decryption
@@ -374,9 +373,8 @@ Add New Network Location for SSL Decryption
 ## Choose a Traffic Steering Method
 **URL:** https://docs.netskope.com/en/choose-a-traffic-steering-method
 **Last Modified:** 2026-08-18T17:43:28+00:00
-**Scraped:** 2026-12-09T19:57:39.308926+00:00
+**Scraped:** 2026-12-10T21:58:42.442046+00:00
 
-Choose a Traffic Steering Method - Netskope Technical Documentation
 Choose a Traffic Steering Method
 There are notable differences between Netskope Cloud Access Security Broker and Netskope Secure Web Gateway traffic steering modes.
 For CASB mode, enforcement points (for example, Client, Secure Forwarder, data plane on-premises, etc.) check if the traffic is destined to any of the applications that Netskope tracks in the CCI database. If yes, the steering mechanisms either steers it towards Netskope’s cloud or processes it (data plane on-premises). If no, Netskope passes the traffic to the regular next-hop/destination based on your environment.
@@ -396,8 +394,9 @@ Choose a Traffic Steering Method
 ## Integrating Palo Alto Networks WildFire for Cloud Sandbox
 **URL:** https://docs.netskope.com/en/integrating-palo-alto-networks-wildfire-for-cloud-sandbox
 **Last Modified:** 2025-09-03T18:23:13+00:00
-**Scraped:** 2026-12-09T20:01:33.150074+00:00
+**Scraped:** 2026-12-10T22:02:41.860845+00:00
 
+Integrating Palo Alto Networks WildFire for Cloud Sandbox - Netskope Technical Documentation
 Integrating Palo Alto Networks WildFire for Cloud Sandbox
 Note
 Contact your Netskope representative to enable this integration.
@@ -463,9 +462,8 @@ Integrating Palo Alto Networks WildFire for Cloud Sandbox
 ## Network Location Profile
 **URL:** https://docs.netskope.com/en/network-location-profile
 **Last Modified:** 2026-08-18T17:42:32+00:00
-**Scraped:** 2026-12-09T20:02:30.238478+00:00
+**Scraped:** 2026-12-10T22:03:40.800591+00:00
 
-Network Location Profile - Netskope Technical Documentation
 Network Location Profile
 You can add a single object or multiple object network location.
 Go to
@@ -525,7 +523,7 @@ Network Location Profile
 ## Network Location
 **URL:** https://docs.netskope.com/en/network-location
 **Last Modified:** 2026-10-01T09:05:38+00:00
-**Scraped:** 2026-12-09T20:02:32.346361+00:00
+**Scraped:** 2026-12-10T22:03:43.026657+00:00
 
 Network Location - Netskope Technical Documentation
 Network Location
@@ -561,7 +559,7 @@ Network Location
 ## Steer Traffic through the Appliance
 **URL:** https://docs.netskope.com/en/steer-traffic-through-the-appliance
 **Last Modified:** 2026-08-18T17:40:11+00:00
-**Scraped:** 2026-12-09T20:04:46.113927+00:00
+**Scraped:** 2026-12-10T22:06:02.326925+00:00
 
 Steer Traffic through the Appliance - Netskope Technical Documentation
 Steer Traffic through the Appliance
@@ -574,9 +572,8 @@ Steer Traffic through the Appliance
 ## View Private App Segments and Network Events in Skope IT
 **URL:** https://docs.netskope.com/en/view-private-apps-and-network-events-in-skope-it
 **Last Modified:** 2026-10-09T20:29:04+00:00
-**Scraped:** 2026-12-09T20:05:57.699032+00:00
+**Scraped:** 2026-12-10T22:07:17.483635+00:00
 
-View Private App Segments and Network Events in Skope IT - Netskope Technical Documentation
 View Private App Segments and Network Events in Skope IT
 Skope IT provides insight into private app usage by tracking Private Apps and Network Events, which can be compiled into a report. Skope IT pages have filters to refine search results, and you can save a filter for future use. There’s also a dropdown to sort by, plus a button to export data.
 The options on Skope IT pages vary. For example, you can create an app and a policy, plus see events on the Private App Skope IT page, but not on the Network Events page. To learn more, go to
@@ -610,7 +607,7 @@ View Private App Segments and Network Events in Skope IT
 ## Adding Steering Exceptions for macOS Upgrade
 **URL:** https://docs.netskope.com/en/adding-steering-exceptions-for-macos-upgrade
 **Last Modified:** 2025-08-31T01:49:06+00:00
-**Scraped:** 2026-12-09T20:06:31.859208+00:00
+**Scraped:** 2026-12-10T22:07:53.059041+00:00
 
 Adding Steering Exceptions for macOS Upgrade - Netskope Technical Documentation
 Adding Steering Exceptions for macOS Upgrade
@@ -666,8 +663,9 @@ Adding Steering Exceptions for macOS Upgrade
 ## Configuring the Steering Preferences
 **URL:** https://docs.netskope.com/en/configuring-the-steering-preferences
 **Last Modified:** 2025-08-31T01:49:06+00:00
-**Scraped:** 2026-12-09T20:06:44.571533+00:00
+**Scraped:** 2026-12-10T22:08:06.307303+00:00
 
+Configuring the Steering Preferences - Netskope Technical Documentation
 Configuring the Steering Preferences
 To configure the traffic steering preferences:
 Go to
@@ -737,7 +735,7 @@ Configuring the Steering Preferences
 ## Downloading Steering Configurations
 **URL:** https://docs.netskope.com/en/downloading-steering-configurations
 **Last Modified:** 2025-08-31T01:49:07+00:00
-**Scraped:** 2026-12-09T20:06:50.952717+00:00
+**Scraped:** 2026-12-10T22:08:13.115132+00:00
 
 Downloading Steering Configurations - Netskope Technical Documentation
 Downloading Steering Configurations
@@ -790,8 +788,9 @@ Downloading Steering Configurations
 ## Editing the Default Steering Configuration
 **URL:** https://docs.netskope.com/en/editing-the-default-steering-configuration
 **Last Modified:** 2025-08-31T01:49:05+00:00
-**Scraped:** 2026-12-09T20:06:53.049630+00:00
+**Scraped:** 2026-12-10T22:08:15.339774+00:00
 
+Editing the Default Steering Configuration - Netskope Technical Documentation
 Editing the Default Steering Configuration
 The default steering configuration (i.e., Default tenant config) applies to all users in your organization. If some users in your organization require a different configuration, you can
 create
@@ -834,7 +833,7 @@ Editing the Default Steering Configuration
 ## Netskope GRE with Palo Alto Networks NGFW
 **URL:** https://docs.netskope.com/en/netskope-gre-with-palo-alto-networks-ngfw
 **Last Modified:** 2026-05-26T19:51:16+00:00
-**Scraped:** 2026-12-09T20:09:35.370392+00:00
+**Scraped:** 2026-12-10T22:11:05.401872+00:00
 
 Netskope GRE with Palo Alto Networks NGFW - Netskope Technical Documentation
 Netskope GRE with Palo Alto Networks NGFW
@@ -1359,8 +1358,9 @@ Netskope GRE with Palo Alto Networks NGFW
 ## Send Traffic from Netskope back to Exchange
 **URL:** https://docs.netskope.com/en/send-traffic-from-netskope-back-to-exchange
 **Last Modified:** 2026-05-19T18:16:30+00:00
-**Scraped:** 2026-12-09T20:10:17.528206+00:00
+**Scraped:** 2026-12-10T22:11:49.088235+00:00
 
+Send Traffic from Netskope back to Exchange - Netskope Technical Documentation
 Send Traffic from Netskope back to Exchange
 This guide details how to route outbound email traffic from Microsoft 365 Exchange Online to the Netskope SMTP Proxy for Data Loss Prevention (DLP) and policy inspection, and safely route it back to Exchange for external delivery. This architecture is known as a loopback deployment.
 Mail Flow Process Overview
@@ -1527,9 +1527,8 @@ Send Traffic from Netskope back to Exchange
 ## Send Traffic from Netskope back to Gmail
 **URL:** https://docs.netskope.com/en/send-traffic-from-netskope-back-to-gmail
 **Last Modified:** 2026-06-25T19:19:26+00:00
-**Scraped:** 2026-12-09T20:10:20.746575+00:00
+**Scraped:** 2026-12-10T22:11:52.619541+00:00
 
-Send Traffic from Netskope back to Gmail - Netskope Technical Documentation
 Send Traffic from Netskope back to Gmail
 Netskope offers a loopback solution to send traffic from the Netskope SMTP proxy back to the Gmail server.
 To enable this solution, you must configure the following:
@@ -1595,9 +1594,8 @@ Send Traffic from Netskope back to Gmail
 ## Network Events
 **URL:** https://docs.netskope.com/en/about-network-events
 **Last Modified:** 2026-08-13T07:18:22+00:00
-**Scraped:** 2026-12-09T20:11:03.986862+00:00
+**Scraped:** 2026-12-10T22:12:38.008900+00:00
 
-Network Events - Netskope Technical Documentation
 Network Events
 About Network Events
 Network events enable you to monitor private app traffic and view relevant details, like who has access to what, from where, and for how long. To view Network Events, go to
@@ -1671,7 +1669,7 @@ Network Events
 ## Get a Steering Configuration List
 **URL:** https://docs.netskope.com/en/get-a-steering-configuration-list
 **Last Modified:** 2025-08-31T01:39:21+00:00
-**Scraped:** 2026-12-09T20:12:43.201423+00:00
+**Scraped:** 2026-12-10T22:14:21.813257+00:00
 
 Get a Steering Configuration List - Netskope Technical Documentation
 Get a Steering Configuration List
@@ -1716,7 +1714,7 @@ Get a Steering Configuration List
 ## Get Steering Configuration Information
 **URL:** https://docs.netskope.com/en/get-steering-configuration-information
 **Last Modified:** 2025-08-31T01:39:21+00:00
-**Scraped:** 2026-12-09T20:12:53.849700+00:00
+**Scraped:** 2026-12-10T22:14:32.970804+00:00
 
 Get Steering Configuration Information - Netskope Technical Documentation
 Get Steering Configuration Information
@@ -2279,7 +2277,7 @@ Get Steering Configuration Information
 ## Network Steering
 **URL:** https://docs.netskope.com/en/network-steering
 **Last Modified:** 2026-10-30T17:41:14+00:00
-**Scraped:** 2026-12-09T20:13:30.252817+00:00
+**Scraped:** 2026-12-10T22:15:10.582231+00:00
 
 Network Steering - Netskope Technical Documentation
 Network Steering
@@ -2429,7 +2427,7 @@ Network Steering
 ## Additional Network Configurations
 **URL:** https://docs.netskope.com/en/additional-network-configurations
 **Last Modified:** 2026-08-18T17:02:47+00:00
-**Scraped:** 2026-12-09T20:14:33.254287+00:00
+**Scraped:** 2026-12-10T22:16:16.146003+00:00
 
 Additional Network Configurations - Netskope Technical Documentation
 Additional Network Configurations
@@ -2933,9 +2931,8 @@ Additional Network Configurations
 ## Configure Network Destinations per Interface
 **URL:** https://docs.netskope.com/en/configure-network-destinations-per-interface
 **Last Modified:** 2026-08-18T17:02:51+00:00
-**Scraped:** 2026-12-09T20:15:02.514322+00:00
+**Scraped:** 2026-12-10T22:16:45.991537+00:00
 
-Configure Network Destinations per Interface - Netskope Technical Documentation
 Configure Network Destinations per Interface
 You can route DNS, SNMP, and RADIUS traffic destined for a specific server IP or network to the management plane of a virtual appliance.
 To configure network destinations per interface:
@@ -2993,9 +2990,8 @@ Configure Network Destinations per Interface
 ## Configure Palo Alto Networks Decrypt Mirror
 **URL:** https://docs.netskope.com/en/configure-palo-alto-networks-decrypt-mirror
 **Last Modified:** 2026-08-18T17:15:11+00:00
-**Scraped:** 2026-12-09T20:15:04.757305+00:00
+**Scraped:** 2026-12-10T22:16:48.184423+00:00
 
-Configure Palo Alto Networks Decrypt Mirror - Netskope Technical Documentation
 Configure Palo Alto Networks Decrypt Mirror
 The Palo Alto Networks configuration is built upon objects that come together in a Policy. This section describes one possible configuration; under the assumption the device is already inspecting SSL traffic correctly. Please note that this configuration relies on a free license available for most PAN devices running PAN-OS 6.0 or later; and that you can either configure it directly on the device or via Panorama.
 Create a Target Interface
@@ -3016,7 +3012,7 @@ Configure Palo Alto Networks Decrypt Mirror
 ## EOL for the Secure Forwarder Steering Function
 **URL:** https://docs.netskope.com/en/eol-for-the-secure-forwarder-steering-function-440153
 **Last Modified:** 2026-08-18T17:37:20+00:00
-**Scraped:** 2026-12-09T20:15:36.807686+00:00
+**Scraped:** 2026-12-10T22:17:20.355145+00:00
 
 EOL for the Secure Forwarder Steering Function - Netskope Technical Documentation
 EOL for the Secure Forwarder Steering Function
@@ -3032,7 +3028,7 @@ EOL for the Secure Forwarder Steering Function
 ## Steer Traffic through the Appliance
 **URL:** https://docs.netskope.com/en/steer-traffic-through-the-appliance-115992
 **Last Modified:** 2026-08-18T17:14:04+00:00
-**Scraped:** 2026-12-09T20:16:21.804107+00:00
+**Scraped:** 2026-12-10T22:18:05.819262+00:00
 
 Steer Traffic through the Appliance - Netskope Technical Documentation
 Steer Traffic through the Appliance
@@ -3045,9 +3041,8 @@ Steer Traffic through the Appliance
 ## EOL for the Secure Forwarder Steering Function
 **URL:** https://docs.netskope.com/en/eol-for-the-secure-forwarder-steering-function-440154
 **Last Modified:** 2026-08-18T17:22:02+00:00
-**Scraped:** 2026-12-09T20:17:15.584894+00:00
+**Scraped:** 2026-12-10T22:19:01.696260+00:00
 
-EOL for the Secure Forwarder Steering Function - Netskope Technical Documentation
 EOL for the Secure Forwarder Steering Function
 Netskope announces the end-of-life and support for the Secure Forwarder steering function. The Secure Forwarder steering function will not be available on physical and virtual appliances effective October 31, 2023. After this date, all support services for the product are unavailable and the product becomes obsolete. Netskope Appliance version 103.0.0.338 is the last version to support the Secure Forwarder steering function.
 Netskope recommends that you migrate to other steering mechanisms that are suitable for your use case as outlined in Netskope’s Traffic Steering documentation. Please contact your Customer Success Manager to discuss your migration plans or for any guidance. We value your feedback and are happy to learn about your migration plan and provide assistance.
@@ -3061,8 +3056,9 @@ EOL for the Secure Forwarder Steering Function
 ## Allowing Unauthenticated Traffic from IP Addresses
 **URL:** https://docs.netskope.com/en/allowing-unauthenticated-traffic-from-ip-addresses-1
 **Last Modified:** 2025-08-31T01:49:14+00:00
-**Scraped:** 2026-12-09T20:18:52.579898+00:00
+**Scraped:** 2026-12-10T22:20:41.960531+00:00
 
+Allowing Unauthenticated Traffic from IP Addresses - Netskope Technical Documentation
 Allowing Unauthenticated Traffic from IP Addresses
 For
 Cloud Explicit Proxy
@@ -3100,7 +3096,7 @@ Allowing Unauthenticated Traffic from IP Addresses
 ## Steering Configuration
 **URL:** https://docs.netskope.com/en/steering-configuration
 **Last Modified:** 2026-03-17T09:43:06+00:00
-**Scraped:** 2026-12-09T20:19:12.095892+00:00
+**Scraped:** 2026-12-10T22:21:04.368271+00:00
 
 Steering Configuration
 Steering Configurations control what kind of traffic gets steered to Netskope for real-time deep analysis and what kind of traffic gets bypassed. Moreover admins can configure a set of firewall apps to bypass processing using the Exceptions feature. It’s for endpoints using the Netskope Client and directs traffic from end users to the Netskope Cloud. A Netskope account steers thousands of apps by default, but to ensure the correct type of traffic is steered, you can modify the
@@ -3248,7 +3244,7 @@ Steering Configuration
 ## Netskope IPSec with F5 BIG-IP Local Traffic Manager
 **URL:** https://docs.netskope.com/en/netskope-ipsec-with-f5-big-ip-local-traffic-manager
 **Last Modified:** 2025-08-31T01:55:25+00:00
-**Scraped:** 2026-12-09T20:19:18.507261+00:00
+**Scraped:** 2026-12-10T22:21:11.012644+00:00
 
 Netskope IPSec with F5 BIG-IP Local Traffic Manager - Netskope Technical Documentation
 Netskope IPSec with F5 BIG-IP Local Traffic Manager
@@ -3526,7 +3522,7 @@ Netskope IPSec with F5 BIG-IP Local Traffic Manager
 ## Steer Traffic for Private App Segments
 **URL:** https://docs.netskope.com/en/steer-traffic-for-private-apps
 **Last Modified:** 2026-03-03T01:17:24+00:00
-**Scraped:** 2026-12-09T20:24:40.362547+00:00
+**Scraped:** 2026-12-10T22:26:44.602081+00:00
 
 Steer Traffic for Private App Segments - Netskope Technical Documentation
 Steer Traffic for Private App Segments
@@ -3589,7 +3585,7 @@ Steer Traffic for Private App Segments
 ## DNSaaS Steering Configurations Cases
 **URL:** https://docs.netskope.com/en/dnsaas-steering-configurations-cases
 **Last Modified:** 2026-11-11T03:57:27+00:00
-**Scraped:** 2026-12-09T20:24:42.479863+00:00
+**Scraped:** 2026-12-10T22:26:46.794004+00:00
 
 DNSaaS Steering Configurations Cases - Netskope Technical Documentation
 DNSaaS Steering Configurations Cases
@@ -3666,7 +3662,7 @@ DNSaaS Steering Configurations Cases
 ## Palo Alto Networks Cortex XDR Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/palo-alto-networks-cortex-xdr-v1-0-0-plugin-for-risk-exchange
 **Last Modified:** 2026-05-28T22:41:22+00:00
-**Scraped:** 2026-12-09T20:25:50.716812+00:00
+**Scraped:** 2026-12-10T22:27:57.837293+00:00
 
 Palo Alto Networks Cortex XDR Plugin for Risk Exchange - Netskope Technical Documentation
 Palo Alto Networks Cortex XDR Plugin for Risk Exchange
@@ -4574,8 +4570,9 @@ Palo Alto Networks Cortex XDR Plugin for Risk Exchange
 ## IPv6 Traffic Steering
 **URL:** https://docs.netskope.com/en/ipv6-traffic-steering
 **Last Modified:** 2026-08-31T00:25:05+00:00
-**Scraped:** 2026-12-09T20:29:04.559802+00:00
+**Scraped:** 2026-12-10T22:31:21.005909+00:00
 
+IPv6 Traffic Steering - Netskope Technical Documentation
 IPv6 Traffic Steering
 Netskope supports enterprises who have dual stack (IPv6 and IPv4) environments where internal networks have IPv6 and IPv4 implemented. All native IPv6 enterprises can use Netskope’s client steering technology to reach the Netskope Cloud Platform. Users who want to connect to an IPv6 website will have their IPv6 traffic steered by the Netskope Client to the Netskope cloud where v6 to v4 translation is done and policies are applied to that traffic. After policy enforcement is done, any allowed traffic is forwarded to its destination using IPv4 address.
 Netskope supports websites resolving to IPv6 and IPv4 addresses. It doesn’t support websites that only resolve to IPv6 addresses.
@@ -4611,7 +4608,7 @@ IPv6 Traffic Steering
 ## Broad Access Control to Block all MCP Traffic with RTP
 **URL:** https://docs.netskope.com/en/broad-access-control-to-block-all-mcp-traffic-with-rtp
 **Last Modified:** 2026-06-11T19:07:51+00:00
-**Scraped:** 2026-12-09T20:31:53.323076+00:00
+**Scraped:** 2026-12-10T22:34:16.680202+00:00
 
 Broad Access Control to Block all MCP Traffic with RTP - Netskope Technical Documentation
 Broad Access Control to Block all MCP Traffic with RTP
@@ -4646,9 +4643,8 @@ Broad Access Control to Block all MCP Traffic with RTP
 ## Decoupling Steering Configuration from Proxy Processing
 **URL:** https://docs.netskope.com/en/migration-guide-for-steering-configurations
 **Last Modified:** 2026-11-03T10:22:34+00:00
-**Scraped:** 2026-12-09T20:33:01.599812+00:00
+**Scraped:** 2026-12-10T22:35:24.468251+00:00
 
-Decoupling Steering Configuration from Proxy Processing - Netskope Technical Documentation
 Decoupling Steering Configuration from Proxy Processing
 To simplify proxy processing, Netskope is decoupling Steering Configuration from proxy processing.
 Netskope enabled this behavior for new tenants in 2025 and is now rolling out a migration so that existing tenants can take advantage of this new feature.
@@ -5050,7 +5046,7 @@ Decoupling Steering Configuration from Proxy Processing
 ## Enabling Dynamic Steering
 **URL:** https://docs.netskope.com/en/enabling-dynamic-steering
 **Last Modified:** 2026-07-24T17:00:36+00:00
-**Scraped:** 2026-12-09T20:33:30.913355+00:00
+**Scraped:** 2026-12-10T22:35:54.852127+00:00
 
 Enabling Dynamic Steering - Netskope Technical Documentation
 Enabling Dynamic Steering
@@ -5321,7 +5317,7 @@ Enabling Dynamic Steering
 ## Adding Network Targets to Destination Profiles
 **URL:** https://docs.netskope.com/en/adding-network-targets-to-destination-profiles
 **Last Modified:** 2026-08-18T17:01:47+00:00
-**Scraped:** 2026-12-09T20:34:11.471268+00:00
+**Scraped:** 2026-12-10T22:36:37.457603+00:00
 
 Adding Network Targets to Destination Profiles - Netskope Technical Documentation
 Adding Network Targets to Destination Profiles
@@ -5851,7 +5847,7 @@ Adding Network Targets to Destination Profiles
 ## Creating a Steering Configuration
 **URL:** https://docs.netskope.com/en/creating-a-steering-configuration
 **Last Modified:** 2026-12-01T15:53:44+00:00
-**Scraped:** 2026-12-09T20:34:38.221020+00:00
+**Scraped:** 2026-12-10T22:37:05.641584+00:00
 
 Creating a Steering Configuration
 The
@@ -6149,8 +6145,9 @@ Creating a Steering Configuration
 ## Route Traffic to a Single AI Gateway Endpoint
 **URL:** https://docs.netskope.com/en/route-traffic-to-a-single-ai-gateway-endpoint
 **Last Modified:** 2026-08-13T10:30:07+00:00
-**Scraped:** 2026-12-09T20:35:29.951868+00:00
+**Scraped:** 2026-12-10T22:37:59.380447+00:00
 
+Route Traffic to a Single AI Gateway Endpoint - Netskope Technical Documentation
 Route Traffic to a Single AI Gateway Endpoint
 AI Gateway lets you send traffic for every AI provider and MCP server to a single AI Gateway address. You tell AI Gateway which provider to route each request to using a request header, instead of relying on a separate endpoint per provider.
 Routing requests before and after single-endpoint support
@@ -6194,7 +6191,7 @@ Route Traffic to a Single AI Gateway Endpoint
 ## Local Loopback Address AI Traffic Observability
 **URL:** https://docs.netskope.com/en/local-loopback-address-ai-traffic-observability
 **Last Modified:** 2026-11-18T05:42:58+00:00
-**Scraped:** 2026-12-09T20:39:33.512099+00:00
+**Scraped:** 2026-12-10T22:42:10.008305+00:00
 
 Local Loopback Address AI Traffic Observability - Netskope Technical Documentation
 Local Loopback Address AI Traffic Observability
@@ -6225,7 +6222,7 @@ Local Loopback Address AI Traffic Observability
 ## Traffic Steering
 **URL:** https://docs.netskope.com/en/traffic-steering
 **Last Modified:** 2026-10-27T04:03:39+00:00
-**Scraped:** 2026-12-09T20:40:53.038127+00:00
+**Scraped:** 2026-12-10T22:43:58.714521+00:00
 
 Traffic Steering
 To direct end-user traffic to the Netskope Cloud, go to
