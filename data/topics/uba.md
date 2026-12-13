@@ -1,14 +1,13 @@
 # Netskope Docs — Uba
-_Generated: 2026-12-12 22:40 UTC_
+_Generated: 2026-12-13 22:26 UTC_
 _Pages: 21_
 
 ---
 ## Deactivated User Behavior in Workplace from Meta
 **URL:** https://docs.netskope.com/en/deactivated-user-behavior-in-workplace-from-meta
 **Last Modified:** 2025-08-31T01:41:56+00:00
-**Scraped:** 2026-12-12T21:35:31.902522+00:00
+**Scraped:** 2026-12-13T20:59:06.491586+00:00
 
-Deactivated User Behavior in Workplace from Meta - Netskope Technical Documentation
 Deactivated User Behavior in Workplace from Meta
 This article describes how API Data Protection deals when a user is deactivated in “Workplace from Meta”.
 User State
@@ -21,14 +20,14 @@ Note
 A new “Workplace from Meta” user has to accept the invitation and log in at least once before user-listing kicks in.
 In this Topic
 Deactivated User Behavior in Workplace from Meta
+Deactivated User Behavior in Workplace from Meta - Netskope Technical Documentation
 
 ---
 ## Deleted/Deactivated User Behavior in Egnyte
 **URL:** https://docs.netskope.com/en/deleted-deactivated-user-behavior-in-egnyte
 **Last Modified:** 2025-08-31T01:40:17+00:00
-**Scraped:** 2026-12-12T21:35:38.801352+00:00
+**Scraped:** 2026-12-13T20:59:14.794909+00:00
 
-Deleted/Deactivated User Behavior in Egnyte - Netskope Technical Documentation
 Deleted/Deactivated User Behavior in Egnyte
 This article describes how API Data Protection deals when a user is either deleted or deactivated in Egnyte.
 User State
@@ -49,14 +48,14 @@ Note
 User listing will occur for a new user even if the user does not login. However, a new user is expected to log in at least once for API Data Protection to process any policy.
 In this Topic
 Deleted/Deactivated User Behavior in Egnyte
+Deleted/Deactivated User Behavior in Egnyte - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Dropbox
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-dropbox
 **Last Modified:** 2025-08-31T01:40:11+00:00
-**Scraped:** 2026-12-12T21:35:39.904724+00:00
+**Scraped:** 2026-12-13T20:59:16.261109+00:00
 
-Deleted/Suspended User Behavior in Dropbox - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Dropbox
 This article describes how API Data Protection deals when a user is either deleted or suspended in Dropbox.
 User State
@@ -71,14 +70,14 @@ Note
 A new Dropbox user has to log in at least once before user-listing kicks in.
 In this Topic
 Deleted/Suspended User Behavior in Dropbox
+Deleted/Suspended User Behavior in Dropbox - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Box
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-box
 **Last Modified:** 2025-08-31T01:39:55+00:00
-**Scraped:** 2026-12-12T21:35:41.005439+00:00
+**Scraped:** 2026-12-13T20:59:17.778228+00:00
 
-Deleted/Suspended User Behavior in Box - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Box
 This article describes how API Data Protection deals when a user is either deleted or suspended in Box.
 User State
@@ -93,14 +92,14 @@ Note
 A new Box user who does not accept the Box terms and conditions will be treated the same way as above.
 In this Topic
 Deleted/Suspended User Behavior in Box
+Deleted/Suspended User Behavior in Box - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Gmail
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-gmail
 **Last Modified:** 2025-08-31T01:40:31+00:00
-**Scraped:** 2026-12-12T21:35:42.087074+00:00
+**Scraped:** 2026-12-13T20:59:19.227870+00:00
 
-Deleted/Suspended User Behavior in Gmail - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Gmail
 This article describes how API Data Protection deals when a user is either deleted or suspended in Gmail.
 User State
@@ -112,14 +111,14 @@ Suspended
 Same behavior as above.
 In this Topic
 Deleted/Suspended User Behavior in Gmail
+Deleted/Suspended User Behavior in Gmail - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-sharepoint
 **Last Modified:** 2025-08-31T01:41:18+00:00
-**Scraped:** 2026-12-12T21:35:43.183291+00:00
+**Scraped:** 2026-12-13T20:59:20.352751+00:00
 
-Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint
 This article describes how API Data Protection deals when a user is either deleted or suspended in SharePoint.
 User State
@@ -139,9 +138,8 @@ Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint
 ## Deleted/Suspended User Behavior in Google Drive
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-google-drive
 **Last Modified:** 2025-08-31T01:40:41+00:00
-**Scraped:** 2026-12-12T21:35:44.268650+00:00
+**Scraped:** 2026-12-13T20:59:21.827425+00:00
 
-Deleted/Suspended User Behavior in Google Drive - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Google Drive
 This article describes how API Data Protection deals when a user is either deleted or suspended in Google Drive.
 User State
@@ -160,12 +158,13 @@ Upload a file on a shared folder followed by user deactivation: Policy processin
 Upload a file on a private folder followed by user deactivation: Policy processing will go ahead.
 In this Topic
 Deleted/Suspended User Behavior in Google Drive
+Deleted/Suspended User Behavior in Google Drive - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-onedrive
 **Last Modified:** 2025-08-31T01:40:55+00:00
-**Scraped:** 2026-12-12T21:35:45.355360+00:00
+**Scraped:** 2026-12-13T20:59:23.235861+00:00
 
 Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive
 This article describes how API Data Protection deals when a user is either deleted or suspended in OneDrive.
@@ -181,14 +180,14 @@ Note
 When a user is suspended, account suspension notification is generated as part of audit logs.
 In this Topic
 Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive
+Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Microsoft Office 365 Outlook
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-outlook
 **Last Modified:** 2025-08-31T01:41:02+00:00
-**Scraped:** 2026-12-12T21:35:46.458873+00:00
+**Scraped:** 2026-12-13T20:59:24.462779+00:00
 
-Deleted/Suspended User Behavior in Microsoft Office 365 Outlook - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 Outlook
 This article describes how API Data Protection deals when a user is either deleted or suspended in Outlook.
 User State
@@ -200,14 +199,14 @@ Suspended
 Same behavior as above.
 In this Topic
 Deleted/Suspended User Behavior in Microsoft Office 365 Outlook
+Deleted/Suspended User Behavior in Microsoft Office 365 Outlook - Netskope Technical Documentation
 
 ---
 ## Deleted/Suspended User Behavior in Microsoft Office 365 Teams
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-teams
 **Last Modified:** 2025-08-31T01:41:22+00:00
-**Scraped:** 2026-12-12T21:35:47.550789+00:00
+**Scraped:** 2026-12-13T20:59:25.981198+00:00
 
-Deleted/Suspended User Behavior in Microsoft Office 365 Teams - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 Teams
 This article describes how API Data Protection deals when a user is either deleted or suspended in Microsoft Teams.
 User State
@@ -221,14 +220,14 @@ Note
 When a user is suspended, account suspension notification is generated as part of audit logs.
 In this Topic
 Deleted/Suspended User Behavior in Microsoft Office 365 Teams
+Deleted/Suspended User Behavior in Microsoft Office 365 Teams - Netskope Technical Documentation
 
 ---
 ## Deleted User Behavior in Slack Teams
 **URL:** https://docs.netskope.com/en/deleted-user-behavior-in-slack-teams
 **Last Modified:** 2025-08-31T01:41:49+00:00
-**Scraped:** 2026-12-12T21:35:48.635176+00:00
+**Scraped:** 2026-12-13T20:59:27.455682+00:00
 
-Deleted User Behavior in Slack Teams - Netskope Technical Documentation
 Deleted User Behavior in Slack Teams
 This article describes how API Data Protection deals when a user is deleted in Slack for Teams.
 User State
@@ -238,14 +237,14 @@ Policy processing: Policy processing is based on Slack channels. Irrespective of
 API Data Protection Dashboard: Deleted users’ file attachments or messages may exist in dashboard, but in-actionable.
 In this Topic
 Deleted User Behavior in Slack Teams
+Deleted User Behavior in Slack Teams - Netskope Technical Documentation
 
 ---
 ## Deleted User Behavior in Cisco Webex Teams
 **URL:** https://docs.netskope.com/en/deleted-user-behavior-in-cisco-webex-teams
 **Last Modified:** 2025-08-31T01:40:02+00:00
-**Scraped:** 2026-12-12T21:35:50.814225+00:00
+**Scraped:** 2026-12-13T20:59:30.467399+00:00
 
-Deleted User Behavior in Cisco Webex Teams - Netskope Technical Documentation
 Deleted User Behavior in Cisco Webex Teams
 This article describes how API Data Protection deals when a user is deleted in Cisco Webex Teams.
 User State
@@ -257,14 +256,14 @@ Note
 A new user has to accept the invitation before user-listing kicks in.
 In this Topic
 Deleted User Behavior in Cisco Webex Teams
+Deleted User Behavior in Cisco Webex Teams - Netskope Technical Documentation
 
 ---
 ## Deleted User Behavior in Slack Enterprise
 **URL:** https://docs.netskope.com/en/deleted-user-behavior-in-slack-enterprise
 **Last Modified:** 2025-08-31T01:41:42+00:00
-**Scraped:** 2026-12-12T21:35:51.899460+00:00
+**Scraped:** 2026-12-13T20:59:31.888047+00:00
 
-Deleted User Behavior in Slack Enterprise - Netskope Technical Documentation
 Deleted User Behavior in Slack Enterprise
 This article describes how API Data Protection deals when a user is deleted in Slack for Enterprise.
 User State
@@ -274,12 +273,13 @@ Policy processing: Policy processing is based on Slack channels. Irrespective of
 API Data Protection Dashboard: Deleted users’ file attachments or messages may exist in dashboard, but in-actionable.
 In this Topic
 Deleted User Behavior in Slack Enterprise
+Deleted User Behavior in Slack Enterprise - Netskope Technical Documentation
 
 ---
 ## Inactive/Freeze User Behavior in Salesforce
 **URL:** https://docs.netskope.com/en/inactive-freeze-user-behavior-in-salesforce
 **Last Modified:** 2025-08-31T01:41:28+00:00
-**Scraped:** 2026-12-12T21:37:24.550297+00:00
+**Scraped:** 2026-12-13T21:01:35.977267+00:00
 
 Inactive/Freeze User Behavior in Salesforce - Netskope Technical Documentation
 Inactive/Freeze User Behavior in Salesforce
@@ -299,9 +299,8 @@ Inactive/Freeze User Behavior in Salesforce
 ## Removed/Blocked User Behavior in GitHub
 **URL:** https://docs.netskope.com/en/removed-blocked-user-behavior-in-github
 **Last Modified:** 2025-08-31T01:40:23+00:00
-**Scraped:** 2026-12-12T21:39:36.462927+00:00
+**Scraped:** 2026-12-13T21:04:41.269808+00:00
 
-Removed/Blocked User Behavior in GitHub - Netskope Technical Documentation
 Removed/Blocked User Behavior in GitHub
 This article describes how API Data Protection deals when a user is either removed or blocked in GitHub.
 User State
@@ -320,9 +319,8 @@ Removed/Blocked User Behavior in GitHub
 ## Quick Start
 **URL:** https://docs.netskope.com/en/advanced-ueba-quick-start
 **Last Modified:** 2026-10-08T00:28:10+00:00
-**Scraped:** 2026-12-12T21:54:56.655653+00:00
+**Scraped:** 2026-12-13T21:24:35.204581+00:00
 
-Quick Start - Netskope Technical Documentation
 Quick Start
 Once Insider Threats & Advanced Compromise is enabled in your account, the recommended next step is to disable the Standard UEBA policies.
 Machine Learning detections in Insider Threats & Advanced Compromise will automatically learn the baselines for different users and raise individual alerts if there is anomalous behavior. Therefore, best practice is to disable the Standard UEBA policies.
@@ -408,14 +406,14 @@ It restores the UCI deduction for the incident’s own day only, and for that us
 It doesn’t retroactively recalculate carryover deductions for subsequent days.
 In this Topic
 Quick Start
+Quick Start - Netskope Technical Documentation
 
 ---
 ## Troubleshooting
 **URL:** https://docs.netskope.com/en/advanced-ueba-troubleshooting
 **Last Modified:** 2026-07-31T22:15:17+00:00
-**Scraped:** 2026-12-12T21:54:57.757742+00:00
+**Scraped:** 2026-12-13T21:24:36.639126+00:00
 
-Troubleshooting - Netskope Technical Documentation
 Troubleshooting
 If there is a large amount of users with low UCI scores and the cause seems to be something upstream, like a DLP policy that is raising a large amount of violations, then the solution is to tune the upstream policy.
 If this does not appear to be an upstream issue but rather an issue in the UEBA policy itself – for example, an ML-based unusual user agent detection that is raising a large amount of alerts – then there are two possible courses of action.
@@ -423,14 +421,14 @@ If the volume is acceptable but the impact to the UCI is large, the recommended 
 If the volume and UCI impact are both unacceptable, then the remaining solution is to disable this policy and file a support ticket. This should be a rare course of action, since the policies have been pre-tuned so an average organization does not have a lot of alerts.
 In this Topic
 Troubleshooting
+Troubleshooting - Netskope Technical Documentation
 
 ---
 ## Third-Party Integrations
 **URL:** https://docs.netskope.com/en/third-party-integrations-with-advanced-ueba
 **Last Modified:** 2026-07-31T22:14:10+00:00
-**Scraped:** 2026-12-12T21:54:58.852535+00:00
+**Scraped:** 2026-12-13T21:24:38.040465+00:00
 
-Third-Party Integrations - Netskope Technical Documentation
 Third-Party Integrations
 Using the REST API to Ingest External Alerts
 By using the REST API, organizations that have detections from other platforms can consume the alerts to impact the UCI. The documentation for this API endpoint can be found
@@ -446,12 +444,13 @@ Cloud Risk Exchange
 . UCI can also drive CTO (Cloud Ticket Orchestrator) to automate workflow for investigations.
 In this Topic
 Third-Party Integrations
+Third-Party Integrations - Netskope Technical Documentation
 
 ---
 ## SOC Detections Pack
 **URL:** https://docs.netskope.com/en/advanced-ueba-soc-detections-pack
 **Last Modified:** 2026-07-31T22:00:37+00:00
-**Scraped:** 2026-12-12T22:01:39.073502+00:00
+**Scraped:** 2026-12-13T21:32:59.008024+00:00
 
 SOC Detections Pack - Netskope Technical Documentation
 SOC Detections Pack
@@ -470,9 +469,8 @@ SOC Detections Pack
 ## HPE Aruba Networking Central Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/hpe-aruba-networking-central-plugin-for-risk-exchange
 **Last Modified:** 2026-05-27T22:46:10+00:00
-**Scraped:** 2026-12-12T22:01:59.975626+00:00
+**Scraped:** 2026-12-13T21:33:24.387845+00:00
 
-HPE Aruba Networking Central Plugin for Risk Exchange - Netskope Technical Documentation
 HPE Aruba Networking Central Plugin for Risk Exchange
 This document explains how to configure the HPE Aruba Networking Central v1.0.0 plugin with the Risk Exchange module of the Netskope Cloud Exchange platform. This plugin is used to fetch Wired and Wireless clients data from Aruba Networking Central of HPE Greenlake. It retrieves the clients from the
 Aruba Networking Central > Clients
@@ -1139,14 +1137,14 @@ Validate in HPE Aruba Networking Central
 section.
 In this Topic
 HPE Aruba Networking Central Plugin for Risk Exchange
+HPE Aruba Networking Central Plugin for Risk Exchange - Netskope Technical Documentation
 
 ---
 ## Optional Tuning
 **URL:** https://docs.netskope.com/en/advanced-ueba-optional-tuning
 **Last Modified:** 2026-07-31T22:13:07+00:00
-**Scraped:** 2026-12-12T22:10:08.063845+00:00
+**Scraped:** 2026-12-13T21:43:12.295782+00:00
 
-Optional Tuning - Netskope Technical Documentation
 Optional Tuning
 The steps detailed in this section are optional and should be implemented based on organizational needs.
 Configure Insider Threats & Advanced Compromise Policies
@@ -1218,3 +1216,4 @@ User Exclusion List Edited
 The audit log captures the first time the exclusion list is created and each time it’s edited.
 In this Topic
 Optional Tuning
+Optional Tuning - Netskope Technical Documentation
