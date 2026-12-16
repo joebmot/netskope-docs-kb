@@ -1,12 +1,12 @@
 # Netskope Docs — Uba
-_Generated: 2026-12-15 01:31 UTC_
+_Generated: 2026-12-16 03:03 UTC_
 _Pages: 21_
 
 ---
 ## Deactivated User Behavior in Workplace from Meta
 **URL:** https://docs.netskope.com/en/deactivated-user-behavior-in-workplace-from-meta
 **Last Modified:** 2025-08-31T01:41:56+00:00
-**Scraped:** 2026-12-15T00:28:01.071452+00:00
+**Scraped:** 2026-12-16T01:57:37.837412+00:00
 
 Deactivated User Behavior in Workplace from Meta - Netskope Technical Documentation
 Deactivated User Behavior in Workplace from Meta
@@ -26,7 +26,7 @@ Deactivated User Behavior in Workplace from Meta
 ## Deleted/Deactivated User Behavior in Egnyte
 **URL:** https://docs.netskope.com/en/deleted-deactivated-user-behavior-in-egnyte
 **Last Modified:** 2025-08-31T01:40:17+00:00
-**Scraped:** 2026-12-15T00:28:07.415215+00:00
+**Scraped:** 2026-12-16T01:57:44.642051+00:00
 
 Deleted/Deactivated User Behavior in Egnyte - Netskope Technical Documentation
 Deleted/Deactivated User Behavior in Egnyte
@@ -54,7 +54,7 @@ Deleted/Deactivated User Behavior in Egnyte
 ## Deleted/Suspended User Behavior in Dropbox
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-dropbox
 **Last Modified:** 2025-08-31T01:40:11+00:00
-**Scraped:** 2026-12-15T00:28:08.512204+00:00
+**Scraped:** 2026-12-16T01:57:45.753459+00:00
 
 Deleted/Suspended User Behavior in Dropbox - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Dropbox
@@ -76,7 +76,7 @@ Deleted/Suspended User Behavior in Dropbox
 ## Deleted/Suspended User Behavior in Box
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-box
 **Last Modified:** 2025-08-31T01:39:55+00:00
-**Scraped:** 2026-12-15T00:28:09.630354+00:00
+**Scraped:** 2026-12-16T01:57:46.840106+00:00
 
 Deleted/Suspended User Behavior in Box - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Box
@@ -98,8 +98,9 @@ Deleted/Suspended User Behavior in Box
 ## Deleted/Suspended User Behavior in Gmail
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-gmail
 **Last Modified:** 2025-08-31T01:40:31+00:00
-**Scraped:** 2026-12-15T00:28:10.680245+00:00
+**Scraped:** 2026-12-16T01:57:47.925275+00:00
 
+Deleted/Suspended User Behavior in Gmail - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Gmail
 This article describes how API Data Protection deals when a user is either deleted or suspended in Gmail.
 User State
@@ -116,9 +117,8 @@ Deleted/Suspended User Behavior in Gmail
 ## Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-sharepoint
 **Last Modified:** 2025-08-31T01:41:18+00:00
-**Scraped:** 2026-12-15T00:28:12.062609+00:00
+**Scraped:** 2026-12-16T01:57:49.009295+00:00
 
-Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint
 This article describes how API Data Protection deals when a user is either deleted or suspended in SharePoint.
 User State
@@ -138,7 +138,7 @@ Deleted/Suspended User Behavior in Microsoft Office 365 SharePoint
 ## Deleted/Suspended User Behavior in Google Drive
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-google-drive
 **Last Modified:** 2025-08-31T01:40:41+00:00
-**Scraped:** 2026-12-15T00:28:13.147530+00:00
+**Scraped:** 2026-12-16T01:57:50.111314+00:00
 
 Deleted/Suspended User Behavior in Google Drive - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Google Drive
@@ -164,9 +164,8 @@ Deleted/Suspended User Behavior in Google Drive
 ## Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-onedrive
 **Last Modified:** 2025-08-31T01:40:55+00:00
-**Scraped:** 2026-12-15T00:28:14.198379+00:00
+**Scraped:** 2026-12-16T01:57:51.216112+00:00
 
-Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive
 This article describes how API Data Protection deals when a user is either deleted or suspended in OneDrive.
 User State
@@ -186,9 +185,8 @@ Deleted/Suspended User Behavior in Microsoft Office 365 OneDrive
 ## Deleted/Suspended User Behavior in Microsoft Office 365 Outlook
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-outlook
 **Last Modified:** 2025-08-31T01:41:02+00:00
-**Scraped:** 2026-12-15T00:28:15.295685+00:00
+**Scraped:** 2026-12-16T01:57:52.299855+00:00
 
-Deleted/Suspended User Behavior in Microsoft Office 365 Outlook - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 Outlook
 This article describes how API Data Protection deals when a user is either deleted or suspended in Outlook.
 User State
@@ -205,7 +203,7 @@ Deleted/Suspended User Behavior in Microsoft Office 365 Outlook
 ## Deleted/Suspended User Behavior in Microsoft Office 365 Teams
 **URL:** https://docs.netskope.com/en/deleted-suspended-user-behavior-in-microsoft-office-365-teams
 **Last Modified:** 2025-08-31T01:41:22+00:00
-**Scraped:** 2026-12-15T00:28:16.349851+00:00
+**Scraped:** 2026-12-16T01:57:53.382724+00:00
 
 Deleted/Suspended User Behavior in Microsoft Office 365 Teams - Netskope Technical Documentation
 Deleted/Suspended User Behavior in Microsoft Office 365 Teams
@@ -226,7 +224,7 @@ Deleted/Suspended User Behavior in Microsoft Office 365 Teams
 ## Deleted User Behavior in Slack Teams
 **URL:** https://docs.netskope.com/en/deleted-user-behavior-in-slack-teams
 **Last Modified:** 2025-08-31T01:41:49+00:00
-**Scraped:** 2026-12-15T00:28:17.430883+00:00
+**Scraped:** 2026-12-16T01:57:54.467350+00:00
 
 Deleted User Behavior in Slack Teams - Netskope Technical Documentation
 Deleted User Behavior in Slack Teams
@@ -243,7 +241,7 @@ Deleted User Behavior in Slack Teams
 ## Deleted User Behavior in Cisco Webex Teams
 **URL:** https://docs.netskope.com/en/deleted-user-behavior-in-cisco-webex-teams
 **Last Modified:** 2025-08-31T01:40:02+00:00
-**Scraped:** 2026-12-15T00:28:19.565870+00:00
+**Scraped:** 2026-12-16T01:57:56.636436+00:00
 
 Deleted User Behavior in Cisco Webex Teams - Netskope Technical Documentation
 Deleted User Behavior in Cisco Webex Teams
@@ -262,7 +260,7 @@ Deleted User Behavior in Cisco Webex Teams
 ## Deleted User Behavior in Slack Enterprise
 **URL:** https://docs.netskope.com/en/deleted-user-behavior-in-slack-enterprise
 **Last Modified:** 2025-08-31T01:41:42+00:00
-**Scraped:** 2026-12-15T00:28:20.625904+00:00
+**Scraped:** 2026-12-16T01:57:57.720383+00:00
 
 Deleted User Behavior in Slack Enterprise - Netskope Technical Documentation
 Deleted User Behavior in Slack Enterprise
@@ -279,7 +277,7 @@ Deleted User Behavior in Slack Enterprise
 ## Inactive/Freeze User Behavior in Salesforce
 **URL:** https://docs.netskope.com/en/inactive-freeze-user-behavior-in-salesforce
 **Last Modified:** 2025-08-31T01:41:28+00:00
-**Scraped:** 2026-12-15T00:29:51.071492+00:00
+**Scraped:** 2026-12-16T01:59:31.548296+00:00
 
 Inactive/Freeze User Behavior in Salesforce - Netskope Technical Documentation
 Inactive/Freeze User Behavior in Salesforce
@@ -299,7 +297,7 @@ Inactive/Freeze User Behavior in Salesforce
 ## Removed/Blocked User Behavior in GitHub
 **URL:** https://docs.netskope.com/en/removed-blocked-user-behavior-in-github
 **Last Modified:** 2025-08-31T01:40:23+00:00
-**Scraped:** 2026-12-15T00:31:59.463696+00:00
+**Scraped:** 2026-12-16T02:01:44.891443+00:00
 
 Removed/Blocked User Behavior in GitHub - Netskope Technical Documentation
 Removed/Blocked User Behavior in GitHub
@@ -320,7 +318,7 @@ Removed/Blocked User Behavior in GitHub
 ## Quick Start
 **URL:** https://docs.netskope.com/en/advanced-ueba-quick-start
 **Last Modified:** 2026-10-08T00:28:10+00:00
-**Scraped:** 2026-12-15T00:46:52.403385+00:00
+**Scraped:** 2026-12-16T02:17:12.503217+00:00
 
 Quick Start - Netskope Technical Documentation
 Quick Start
@@ -413,8 +411,9 @@ Quick Start
 ## Troubleshooting
 **URL:** https://docs.netskope.com/en/advanced-ueba-troubleshooting
 **Last Modified:** 2026-07-31T22:15:17+00:00
-**Scraped:** 2026-12-15T00:46:53.454819+00:00
+**Scraped:** 2026-12-16T02:17:13.586345+00:00
 
+Troubleshooting - Netskope Technical Documentation
 Troubleshooting
 If there is a large amount of users with low UCI scores and the cause seems to be something upstream, like a DLP policy that is raising a large amount of violations, then the solution is to tune the upstream policy.
 If this does not appear to be an upstream issue but rather an issue in the UEBA policy itself – for example, an ML-based unusual user agent detection that is raising a large amount of alerts – then there are two possible courses of action.
@@ -427,7 +426,7 @@ Troubleshooting
 ## Third-Party Integrations
 **URL:** https://docs.netskope.com/en/third-party-integrations-with-advanced-ueba
 **Last Modified:** 2026-07-31T22:14:10+00:00
-**Scraped:** 2026-12-15T00:46:54.507624+00:00
+**Scraped:** 2026-12-16T02:17:14.670674+00:00
 
 Third-Party Integrations - Netskope Technical Documentation
 Third-Party Integrations
@@ -450,8 +449,9 @@ Third-Party Integrations
 ## SOC Detections Pack
 **URL:** https://docs.netskope.com/en/advanced-ueba-soc-detections-pack
 **Last Modified:** 2026-07-31T22:00:37+00:00
-**Scraped:** 2026-12-15T00:53:25.102914+00:00
+**Scraped:** 2026-12-16T02:24:03.046183+00:00
 
+SOC Detections Pack - Netskope Technical Documentation
 SOC Detections Pack
 Additional licensing is required. Contact your Netskope account team to enable this feature.
 Netskope is expanding UEBA’s existing portfolio of 160 ML based policies with a new SOC Detections Pack that introduces a patented approach for C2 beacon detection. Command and Control (C2) tools, such as Cobalt Strike, employ malleable profiles (patterns that cannot be fingerprinted using tools such as IPS) to circumvent traditional defenses. The SOC Detections Pack enhances Advanced UEBA by providing early detection of compromised devices where C2 beacons have been deployed.
@@ -468,7 +468,7 @@ SOC Detections Pack
 ## HPE Aruba Networking Central Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/hpe-aruba-networking-central-plugin-for-risk-exchange
 **Last Modified:** 2026-05-27T22:46:10+00:00
-**Scraped:** 2026-12-15T00:53:45.359489+00:00
+**Scraped:** 2026-12-16T02:24:24.157403+00:00
 
 HPE Aruba Networking Central Plugin for Risk Exchange - Netskope Technical Documentation
 HPE Aruba Networking Central Plugin for Risk Exchange
@@ -1142,9 +1142,8 @@ HPE Aruba Networking Central Plugin for Risk Exchange
 ## Optional Tuning
 **URL:** https://docs.netskope.com/en/advanced-ueba-optional-tuning
 **Last Modified:** 2026-07-31T22:13:07+00:00
-**Scraped:** 2026-12-15T01:01:37.895637+00:00
+**Scraped:** 2026-12-16T02:32:38.015375+00:00
 
-Optional Tuning - Netskope Technical Documentation
 Optional Tuning
 The steps detailed in this section are optional and should be implemented based on organizational needs.
 Configure Insider Threats & Advanced Compromise Policies
