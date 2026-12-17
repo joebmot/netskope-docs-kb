@@ -1,13 +1,14 @@
 # Netskope Docs — Admin
-_Generated: 2026-12-16 17:51 UTC_
+_Generated: 2026-12-17 13:26 UTC_
 _Pages: 53_
 
 ---
 ## About the Admin Console
 **URL:** https://docs.netskope.com/en/about-the-admin-console
 **Last Modified:** 2025-08-31T01:50:45+00:00
-**Scraped:** 2026-12-16T16:39:04.139040+00:00
+**Scraped:** 2026-12-17T12:17:10.127560+00:00
 
+About the Admin Console - Netskope Technical Documentation
 About the Admin Console
 The Admin Console provides a central interface for configuring the settings of the Netskope Security Platform in addition to performing a variety of functions, like creating reports to managing incidents. To begin, log in your Netskope Tenant.
 There are two primary areas of the Admin Console: Settings and Functions.
@@ -56,7 +57,7 @@ About the Admin Console
 ## Access the Admin Console
 **URL:** https://docs.netskope.com/en/access-the-admin-console
 **Last Modified:** 2025-08-31T01:50:47+00:00
-**Scraped:** 2026-12-16T16:39:05.273196+00:00
+**Scraped:** 2026-12-17T12:17:11.187862+00:00
 
 Access the Admin Console - Netskope Technical Documentation
 Access the Admin Console
@@ -86,8 +87,9 @@ Access the Admin Console
 ## Create Local Administrators
 **URL:** https://docs.netskope.com/en/create-local-administrators
 **Last Modified:** 2025-08-31T01:50:47+00:00
-**Scraped:** 2026-12-16T16:40:13.278848+00:00
+**Scraped:** 2026-12-17T12:18:13.649626+00:00
 
+Create Local Administrators - Netskope Technical Documentation
 Create Local Administrators
 Go to
 Settings > Administration > Admins
@@ -121,7 +123,7 @@ Create Local Administrators
 ## Secure Tenant Configuration and Hardening
 **URL:** https://docs.netskope.com/en/secure-tenant-configuration-and-hardening
 **Last Modified:** 2026-11-10T22:19:59+00:00
-**Scraped:** 2026-12-16T16:41:11.849121+00:00
+**Scraped:** 2026-12-17T12:19:08.517618+00:00
 
 Secure Tenant Configuration and Hardening - Netskope Technical Documentation
 Secure Tenant Configuration and Hardening
@@ -747,9 +749,8 @@ Secure Tenant Configuration and Hardening
 ## Delete or Downgrade the Global Administrator Account
 **URL:** https://docs.netskope.com/en/delete-or-downgrade-the-global-administrator-account-326348
 **Last Modified:** 2025-08-31T01:41:20+00:00
-**Scraped:** 2026-12-16T16:45:15.880724+00:00
+**Scraped:** 2026-12-17T12:22:58.763503+00:00
 
-Delete or Downgrade the Global Administrator Account - Netskope Technical Documentation
 Delete or Downgrade the Global Administrator Account
 Netskope requires a global administrator account to grant rights to the Netskope Activity Feeds for Microsoft Office 365 Teams application. Post-grant, you can delete or downgrade the original service account that you have used to set up the Microsoft Office 365 Teams app instance. To do so, follow the steps below:
 Log in to the Netskope tenant and navigate to
@@ -795,7 +796,7 @@ Delete or Downgrade the Global Administrator Account
 ## Delete or Downgrade the Global Administrator Account
 **URL:** https://docs.netskope.com/en/delete-or-downgrade-the-global-administrator-account-326337
 **Last Modified:** 2025-09-01T12:34:07+00:00
-**Scraped:** 2026-12-16T16:45:18.097405+00:00
+**Scraped:** 2026-12-17T12:23:00.875194+00:00
 
 Delete or Downgrade the Global Administrator Account - Netskope Technical Documentation
 Delete or Downgrade the Global Administrator Account
@@ -843,7 +844,7 @@ Delete or Downgrade the Global Administrator Account
 ## Delete or Downgrade the Global Administrator Account
 **URL:** https://docs.netskope.com/en/delete-or-downgrade-the-global-administrator-account
 **Last Modified:** 2025-09-01T12:34:10+00:00
-**Scraped:** 2026-12-16T16:45:19.250007+00:00
+**Scraped:** 2026-12-17T12:23:01.924851+00:00
 
 Delete or Downgrade the Global Administrator Account - Netskope Technical Documentation
 Delete or Downgrade the Global Administrator Account
@@ -891,9 +892,8 @@ Delete or Downgrade the Global Administrator Account
 ## Deleting AWS Instances in the Netskope Tenant
 **URL:** https://docs.netskope.com/en/deleting-aws-instances-in-the-netskope-tenant
 **Last Modified:** 2025-08-31T01:46:32+00:00
-**Scraped:** 2026-12-16T16:45:31.454429+00:00
+**Scraped:** 2026-12-17T12:23:13.990587+00:00
 
-Deleting AWS Instances in the Netskope Tenant - Netskope Technical Documentation
 Deleting AWS Instances in the Netskope Tenant
 To delete AWS accounts in the Netskope tenant from the from AWS Management Console,
 Log into the AWS Management Console using the credentials of the AWS account you want to delete from the Netskope tenant and navigate to
@@ -911,7 +911,7 @@ Deleting AWS Instances in the Netskope Tenant
 ## Step 3/3: Add the Azure Subscription to the Netskope tenant for CSA
 **URL:** https://docs.netskope.com/en/step-3-3-add-the-azure-subscription-to-the-netskope-tenant-for-csa
 **Last Modified:** 2025-08-31T01:46:02+00:00
-**Scraped:** 2026-12-16T16:50:50.978761+00:00
+**Scraped:** 2026-12-17T12:28:17.157873+00:00
 
 Step 3/3: Add the Azure Subscription to the Netskope tenant for CSA - Netskope Technical Documentation
 Step 3/3: Add the Azure Subscription to the Netskope tenant for CSA
@@ -972,7 +972,7 @@ Step 3/3: Add the Azure Subscription to the Netskope tenant for CSA
 ## Step 3/3: Set up a Netskope instance with Azure App Registration credentials
 **URL:** https://docs.netskope.com/en/step-3-3-add-the-azure-subscription-to-the-netskope-tenant-for-forensics
 **Last Modified:** 2025-08-31T01:46:26+00:00
-**Scraped:** 2026-12-16T16:50:53.219356+00:00
+**Scraped:** 2026-12-17T12:28:19.253511+00:00
 
 Step 3/3: Set up a Netskope instance with Azure App Registration credentials - Netskope Technical Documentation
 Step 3/3: Set up a Netskope instance with Azure App Registration credentials
@@ -1034,7 +1034,7 @@ Step 3/3: Set up a Netskope instance with Azure App Registration credentials
 ## Step 4/4: Add the Azure Subscription to the Netskope Tenant for Data Protection
 **URL:** https://docs.netskope.com/en/step-4-4-add-the-azure-subscription-to-the-netskope-tenant-for-data-protection
 **Last Modified:** 2025-08-31T01:46:14+00:00
-**Scraped:** 2026-12-16T16:50:54.333168+00:00
+**Scraped:** 2026-12-17T12:28:20.322295+00:00
 
 Step 4/4: Add the Azure Subscription to the Netskope Tenant for Data Protection - Netskope Technical Documentation
 Step 4/4: Add the Azure Subscription to the Netskope Tenant for Data Protection
@@ -1104,9 +1104,8 @@ Step 4/4: Add the Azure Subscription to the Netskope Tenant for Data Protection
 ## Upload Logs to the Netskope Tenant UI
 **URL:** https://docs.netskope.com/en/upload-logs-to-the-netskope-tenant-ui
 **Last Modified:** 2025-08-31T01:50:03+00:00
-**Scraped:** 2026-12-16T16:51:23.153476+00:00
+**Scraped:** 2026-12-17T12:28:48.771806+00:00
 
-Upload Logs to the Netskope Tenant UI - Netskope Technical Documentation
 Upload Logs to the Netskope Tenant UI
 You can upload the log files from your log source to the Netskope UI. For logs greater than 1000 MB in size, we recommend using the SFTP to upload logs. Refer to the subsequent sections for uploading logs using SFTP on Windows and Mac/Linux.
 Note
@@ -1132,7 +1131,7 @@ Upload Logs to the Netskope Tenant UI
 ## Operating Cloud Exchange
 **URL:** https://docs.netskope.com/en/cloud-exchange-console
 **Last Modified:** 2026-03-21T01:18:36+00:00
-**Scraped:** 2026-12-16T16:53:40.512988+00:00
+**Scraped:** 2026-12-17T12:30:58.846134+00:00
 
 Operating Cloud Exchange - Netskope Technical Documentation
 Operating Cloud Exchange
@@ -1165,8 +1164,9 @@ Operating Cloud Exchange
 ## Create a File Profile in your Netskope Tenant for File Hashes
 **URL:** https://docs.netskope.com/en/create-a-file-profile-in-your-netskope-tenant-for-file-hashes
 **Last Modified:** 2025-11-01T00:42:02+00:00
-**Scraped:** 2026-12-16T16:54:19.589591+00:00
+**Scraped:** 2026-12-17T12:31:36.293869+00:00
 
+Create a File Profile in your Netskope Tenant for File Hashes - Netskope Technical Documentation
 Create a File Profile in your Netskope Tenant for File Hashes
 The Netskope tenant can not receive information from Threat Exchange via RESTful API commands until a file has been created in the Netskope tenant.
 In your Netskope tenant, go to
@@ -1191,7 +1191,7 @@ Create a File Profile in your Netskope Tenant for File Hashes
 ## Admin Account Domains
 **URL:** https://docs.netskope.com/en/admin-account-domains
 **Last Modified:** 2025-08-31T01:38:42+00:00
-**Scraped:** 2026-12-16T16:57:25.677692+00:00
+**Scraped:** 2026-12-17T12:34:33.649715+00:00
 
 Admin Account Domains - Netskope Technical Documentation
 Admin Account Domains
@@ -1256,9 +1256,8 @@ Admin Account Domains
 ## Administration
 **URL:** https://docs.netskope.com/en/administration
 **Last Modified:** 2025-08-31T01:38:34+00:00
-**Scraped:** 2026-12-16T16:57:26.782569+00:00
+**Scraped:** 2026-12-17T12:34:34.691994+00:00
 
-Administration - Netskope Technical Documentation
 Administration
 As an administrator, you have access to your tenant instance in Netskope. The Netskope UI provides full access to deploying and managing the Netskope solution. There are several administrator account types. You can assign each admin a specific role which has different admin privileges. You can configure an admin user as one of the admin account types. In addition, you can create custom designed roles based on your business needs.
 Log in to your tenant instance in Netskope using the URL provided in the initial onboarding email sent from Netskope. Upon first log in, you will be prompted to change the admin password.
@@ -1286,7 +1285,7 @@ Administration
 ## Admins Settings Page
 **URL:** https://docs.netskope.com/en/admins-settings-page
 **Last Modified:** 2025-08-31T01:38:48+00:00
-**Scraped:** 2026-12-16T16:57:28.988600+00:00
+**Scraped:** 2026-12-17T12:34:36.826055+00:00
 
 Admins Settings Page - Netskope Technical Documentation
 Admins Settings Page
@@ -1311,7 +1310,7 @@ Admins Settings Page
 ## Assign Roles to Restricted Administrators
 **URL:** https://docs.netskope.com/en/assign-roles-to-restricted-administrators
 **Last Modified:** 2025-08-31T01:38:41+00:00
-**Scraped:** 2026-12-16T16:57:41.277714+00:00
+**Scraped:** 2026-12-17T12:34:48.431570+00:00
 
 Assign Roles to Restricted Administrators - Netskope Technical Documentation
 Assign Roles to Restricted Administrators
@@ -1336,7 +1335,7 @@ Assign Roles to Restricted Administrators
 ## Change Access for an Admin Account
 **URL:** https://docs.netskope.com/en/change-access-for-an-admin-account
 **Last Modified:** 2026-02-20T00:17:03+00:00
-**Scraped:** 2026-12-16T16:57:44.611481+00:00
+**Scraped:** 2026-12-17T12:34:51.595858+00:00
 
 Change Access for an Admin Account - Netskope Technical Documentation
 Change Access for an Admin Account
@@ -1374,9 +1373,8 @@ Change Access for an Admin Account
 ## Create Administrators
 **URL:** https://docs.netskope.com/en/create-administrators
 **Last Modified:** 2025-08-31T01:38:40+00:00
-**Scraped:** 2026-12-16T16:58:08.077183+00:00
+**Scraped:** 2026-12-17T12:35:13.815111+00:00
 
-Create Administrators - Netskope Technical Documentation
 Create Administrators
 Login to the Netskope tenant UI as the tenant administrator. The default tenant admin username is nsadmin.
 To create a delegated admin:
@@ -1415,8 +1413,9 @@ Create Administrators
 ## Create Admins and Assign to Roles
 **URL:** https://docs.netskope.com/en/create-admins-and-assign-to-roles
 **Last Modified:** 2025-08-31T01:38:50+00:00
-**Scraped:** 2026-12-16T16:58:12.528350+00:00
+**Scraped:** 2026-12-17T12:35:18.054483+00:00
 
+Create Admins and Assign to Roles - Netskope Technical Documentation
 Create Admins and Assign to Roles
 The process of creating an admin by assigning a role ensures that rules and settings configured by that admin aren’t impacted even if the admin account is modified or deleted at some point in the future. This is because the settings are associated with an admin’s role (which is defined by privileges, scope, and file) rather than a particular admin.
 In addition, if an admin account is deleted, you don’t lose all the distinct permissions associated with that admin. You can simply reassign the admin role to another admin.
@@ -1451,7 +1450,7 @@ Create Admins and Assign to Roles
 ## Create Roles for Restricted Administrators
 **URL:** https://docs.netskope.com/en/create-roles-for-restricted-administrators
 **Last Modified:** 2025-08-31T01:38:40+00:00
-**Scraped:** 2026-12-16T16:58:23.667030+00:00
+**Scraped:** 2026-12-17T12:35:28.899998+00:00
 
 Create Roles for Restricted Administrators - Netskope Technical Documentation
 Create Roles for Restricted Administrators
@@ -1484,9 +1483,8 @@ Create Roles for Restricted Administrators
 ## Disallow Concurrent Logins by an Admin
 **URL:** https://docs.netskope.com/en/disallow-concurrent-logins-by-an-admin
 **Last Modified:** 2025-08-31T01:38:54+00:00
-**Scraped:** 2026-12-16T16:58:41.552766+00:00
+**Scraped:** 2026-12-17T12:35:46.007851+00:00
 
-Disallow Concurrent Logins by an Admin - Netskope Technical Documentation
 Disallow Concurrent Logins by an Admin
 You can ensure that an admin can log in to a tenant only once, instead of being able to log in to a tenant multiple times concurrently. The default setting currently allows concurrent logins.
 To disallow concurrent logins:
@@ -1506,7 +1504,7 @@ Disallow Concurrent Logins by an Admin
 ## Manage Administrators
 **URL:** https://docs.netskope.com/en/manage-administrators
 **Last Modified:** 2025-08-31T01:38:47+00:00
-**Scraped:** 2026-12-16T16:59:26.570029+00:00
+**Scraped:** 2026-12-17T12:36:28.621633+00:00
 
 Manage Administrators - Netskope Technical Documentation
 Manage Administrators
@@ -1536,7 +1534,7 @@ Manage Administrators
 ## Multi-Factor Authentication for Netskope Admins
 **URL:** https://docs.netskope.com/en/multi-factor-authentication-for-netskope-admins
 **Last Modified:** 2025-10-09T23:38:08+00:00
-**Scraped:** 2026-12-16T16:59:33.258827+00:00
+**Scraped:** 2026-12-17T12:36:34.937661+00:00
 
 Multi-Factor Authentication for Netskope Admins
 Creating Netskope Local Admin Accounts
@@ -1624,8 +1622,9 @@ Multi-Factor Authentication for Netskope Admins
 ## Managing Administrators
 **URL:** https://docs.netskope.com/en/managing-administrators
 **Last Modified:** 2026-07-31T04:30:08+00:00
-**Scraped:** 2026-12-16T16:59:36.619412+00:00
+**Scraped:** 2026-12-17T12:36:38.128192+00:00
 
+Managing Administrators - Netskope Technical Documentation
 Managing Administrators
 The Netskope UI provides full access for deploying and managing admin rights for the Netskope solution.  As a Tenant Admin, you have full privileges to create and manage other admins.
 Summary of Operations by Predefined Roles and Privileges
@@ -1824,7 +1823,7 @@ Managing Administrators
 ## Managing Administrators for RBAC V2
 **URL:** https://docs.netskope.com/en/managing-administrators-for-rbac-v2
 **Last Modified:** 2025-08-31T01:38:46+00:00
-**Scraped:** 2026-12-16T16:59:37.853605+00:00
+**Scraped:** 2026-12-17T12:36:39.195815+00:00
 
 Managing Administrators for RBAC V2 - Netskope Technical Documentation
 Managing Administrators for RBAC V2
@@ -1842,7 +1841,7 @@ Managing Administrators for RBAC V2
 ## Tenant Overview
 **URL:** https://docs.netskope.com/en/tenant-overview
 **Last Modified:** 2026-10-03T00:27:03+00:00
-**Scraped:** 2026-12-16T17:00:18.058245+00:00
+**Scraped:** 2026-12-17T12:37:17.252338+00:00
 
 Tenant Overview - Netskope Technical Documentation
 Tenant Overview
@@ -1917,7 +1916,7 @@ Tenant Overview
 ## Configure the Remote Console
 **URL:** https://docs.netskope.com/en/configure-the-remote-console
 **Last Modified:** 2026-08-18T17:14:07+00:00
-**Scraped:** 2026-12-16T17:01:36.543355+00:00
+**Scraped:** 2026-12-17T12:38:31.521064+00:00
 
 Configure the Remote Console - Netskope Technical Documentation
 Configure the Remote Console
@@ -1982,7 +1981,7 @@ Configure the Remote Console
 ## Hide Sensitive Data from Admins
 **URL:** https://docs.netskope.com/en/hide-sensitive-data-from-admins
 **Last Modified:** 2026-08-18T17:15:04+00:00
-**Scraped:** 2026-12-16T17:02:06.779804+00:00
+**Scraped:** 2026-12-17T12:38:59.968834+00:00
 
 Hide Sensitive Data from Admins - Netskope Technical Documentation
 Hide Sensitive Data from Admins
@@ -2010,9 +2009,8 @@ Hide Sensitive Data from Admins
 ## Monitor Status using the Tenant UI
 **URL:** https://docs.netskope.com/en/monitor-status-using-the-tenant-ui-144864
 **Last Modified:** 2026-08-18T17:15:07+00:00
-**Scraped:** 2026-12-16T17:02:23.575892+00:00
+**Scraped:** 2026-12-17T12:39:15.857168+00:00
 
-Monitor Status using the Tenant UI - Netskope Technical Documentation
 Monitor Status using the Tenant UI
 The logs are processed on the appliance and extracted cloud app events are uploaded to your tenant instance in the Netskope appliance the beginning of each hour. The logs you see in the tenant at the beginning of each hour are for the previous hour, and the latest logs are in the queue.
 You can check the status of the log processing on the
@@ -2080,8 +2078,9 @@ Monitor Status using the Tenant UI
 ## Monitor Status using the Tenant UI
 **URL:** https://docs.netskope.com/en/monitor-status-using-the-tenant-ui
 **Last Modified:** 2026-08-18T17:15:01+00:00
-**Scraped:** 2026-12-16T17:02:25.798027+00:00
+**Scraped:** 2026-12-17T12:39:17.957932+00:00
 
+Monitor Status using the Tenant UI - Netskope Technical Documentation
 Monitor Status using the Tenant UI
 The logs for dedicated log parsing appliances are processed on the appliance and extracted cloud app events are uploaded to your tenant instance in the Netskope appliance the beginning of each hour.
 You can check the status of the log processing on the
@@ -2148,7 +2147,7 @@ Monitor Status using the Tenant UI
 ## Upload Logs to the Netskope Tenant using HTTPS
 **URL:** https://docs.netskope.com/en/upload-logs-to-the-netskope-tenant-using-https-144861
 **Last Modified:** 2026-08-18T17:04:03+00:00
-**Scraped:** 2026-12-16T17:02:48.118996+00:00
+**Scraped:** 2026-12-17T12:39:39.554864+00:00
 
 Upload Logs to the Netskope Tenant using HTTPS  - Netskope Technical Documentation
 Upload Logs to the Netskope Tenant using HTTPS
@@ -2179,7 +2178,7 @@ Upload Logs to the Netskope Tenant using HTTPS
 ## Upload Logs to the Netskope Tenant using HTTPS
 **URL:** https://docs.netskope.com/en/upload-logs-to-the-netskope-tenant-using-https
 **Last Modified:** 2026-08-18T17:03:59+00:00
-**Scraped:** 2026-12-16T17:02:51.593161+00:00
+**Scraped:** 2026-12-17T12:39:42.740220+00:00
 
 Upload Logs to the Netskope Tenant using HTTPS  - Netskope Technical Documentation
 Upload Logs to the Netskope Tenant using HTTPS
@@ -2206,8 +2205,9 @@ Upload Logs to the Netskope Tenant using HTTPS
 ## Create a Netskope Support Admin
 **URL:** https://docs.netskope.com/en/create-a-netskope-support-admin
 **Last Modified:** 2026-07-08T23:48:10+00:00
-**Scraped:** 2026-12-16T17:03:03.793134+00:00
+**Scraped:** 2026-12-17T12:39:54.373992+00:00
 
+Create a Netskope Support Admin - Netskope Technical Documentation
 Create a Netskope Support Admin
 You can grant Netskope personnel temporary access to your account through Netskope IdP. This feature is helpful when working with Netskope Support, Professional Services, Customer Experience, etc.
 To Grant Access
@@ -2356,8 +2356,9 @@ Create a Netskope Support Admin
 ## NewEdge Traffic Management Zones per NPA Tenant
 **URL:** https://docs.netskope.com/en/configure-newedge-traffic-management-zones-per-npa-tenant
 **Last Modified:** 2026-03-03T02:38:54+00:00
-**Scraped:** 2026-12-16T17:04:27.127160+00:00
+**Scraped:** 2026-12-17T12:41:13.391572+00:00
 
+NewEdge Traffic Management Zones per NPA Tenant - Netskope Technical Documentation
 NewEdge Traffic Management Zones per NPA Tenant
 Netskope Private Access tenants may now take advantage of NewEdge Traffic Management
 intent-based
@@ -2379,7 +2380,7 @@ NewEdge Traffic Management Zones per NPA Tenant
 ## Netskope Tenant Certificate Rotation Guide
 **URL:** https://docs.netskope.com/en/netskope-tenant-certificate-rotation-guide
 **Last Modified:** 2026-08-18T17:43:36+00:00
-**Scraped:** 2026-12-16T17:06:22.565009+00:00
+**Scraped:** 2026-12-17T12:43:03.376420+00:00
 
 Netskope Tenant Certificate Rotation Guide - Netskope Technical Documentation
 Netskope Tenant Certificate Rotation Guide
@@ -2392,7 +2393,7 @@ Netskope Tenant Certificate Rotation Guide
 ## Netskope Tenant Plugin
 **URL:** https://docs.netskope.com/en/netskope-tenant-plugin
 **Last Modified:** 2026-11-03T23:52:13+00:00
-**Scraped:** 2026-12-16T17:08:27.727376+00:00
+**Scraped:** 2026-12-17T12:45:01.932947+00:00
 
 Netskope Tenant Plugin
 Release Notes
@@ -5318,8 +5319,9 @@ Netskope Tenant Plugin
 ## Managing Administrators for RBAC V3
 **URL:** https://docs.netskope.com/en/managing-administrators-for-rbac-v3
 **Last Modified:** 2025-10-09T22:19:35+00:00
-**Scraped:** 2026-12-16T17:10:45.016793+00:00
+**Scraped:** 2026-12-17T12:47:11.833600+00:00
 
+Managing Administrators for RBAC V3 - Netskope Technical Documentation
 Managing Administrators for RBAC V3
 The Netskope UI provides full access for deploying and managing admin rights for the Netskope solution. Netskope’s role-based administration enables you to control what different admins can do in the solution. You can delegate responsibilities among admins and granularly control their level of access to the solution to ensure they do not create conflicting policies and settings.
 RBAC V3 provides functional controls and uniform authorization for both WebUI and REST API based interactions.
@@ -5339,9 +5341,8 @@ Managing Administrators for RBAC V3
 ## Administrators RBAC V3
 **URL:** https://docs.netskope.com/en/administrators-rbac-v3
 **Last Modified:** 2025-10-14T18:27:26+00:00
-**Scraped:** 2026-12-16T17:10:46.121134+00:00
+**Scraped:** 2026-12-17T12:47:12.885930+00:00
 
-Administrators RBAC V3 - Netskope Technical Documentation
 Administrators RBAC V3
 On the
 Settings
@@ -5511,9 +5512,8 @@ Administrators RBAC V3
 ## DSPM Sidecar Administration Overview
 **URL:** https://docs.netskope.com/en/dspm-sidecar-administration-overview
 **Last Modified:** 2026-10-15T00:49:59+00:00
-**Scraped:** 2026-12-16T17:12:54.766269+00:00
+**Scraped:** 2026-12-17T12:49:15.120543+00:00
 
-DSPM Sidecar Administration Overview - Netskope Technical Documentation
 DSPM Sidecar Administration Overview
 Overview
 A sidecar is a container or virtual machine that runs alongside an application or data repository to provide dedicated data processing services. In Netskope Data Security Posture Management (DSPM), a sidecar functions as a scanner that processes and inspects your organization’s data assets to identify sensitive information, detect posture risks, and enforce compliance policies.
@@ -5801,7 +5801,7 @@ DSPM Sidecar Administration Overview
 ## Platform Administration & Identity
 **URL:** https://docs.netskope.com/en/platform-monitoring-and-administration
 **Last Modified:** 2026-04-16T01:39:38+00:00
-**Scraped:** 2026-12-16T17:13:47.861147+00:00
+**Scraped:** 2026-12-17T12:50:06.016952+00:00
 
 Platform Administration &amp; Identity - Netskope Technical Documentation
 Platform Administration & Identity
@@ -5821,7 +5821,7 @@ Platform Administration &amp; Identity
 ## Manage DSPM Administrator Permissions (RBAC)
 **URL:** https://docs.netskope.com/en/manage-dspm-administrator-permissions-rbac
 **Last Modified:** 2026-02-06T05:19:28+00:00
-**Scraped:** 2026-12-16T17:15:32.186874+00:00
+**Scraped:** 2026-12-17T12:51:45.578277+00:00
 
 Manage DSPM Administrator Permissions (RBAC) - Netskope Technical Documentation
 Manage DSPM Administrator Permissions (RBAC)
@@ -5993,7 +5993,7 @@ Manage DSPM Administrator Permissions (RBAC)
 ## Partner Access (Accessing Private Apps in other Tenants)
 **URL:** https://docs.netskope.com/en/partner-access-accessing-private-apps-in-other-tenants
 **Last Modified:** 2025-12-19T21:10:09+00:00
-**Scraped:** 2026-12-16T17:17:24.093330+00:00
+**Scraped:** 2026-12-17T12:53:30.568352+00:00
 
 Partner Access (Accessing Private Apps in other Tenants) - Netskope Technical Documentation
 Partner Access (Accessing Private Apps in other Tenants)
@@ -6038,7 +6038,7 @@ Partner Access (Accessing Private Apps in other Tenants)
 ## Configure Partner Tenants (Admin Workflow)
 **URL:** https://docs.netskope.com/en/configuring-partner-tenants-admin-workflow
 **Last Modified:** 2026-01-26T22:51:25+00:00
-**Scraped:** 2026-12-16T17:17:25.195919+00:00
+**Scraped:** 2026-12-17T12:53:31.612110+00:00
 
 Configure Partner Tenants (Admin Workflow) - Netskope Technical Documentation
 Configure Partner Tenants (Admin Workflow)
@@ -6080,7 +6080,7 @@ Configure Partner Tenants (Admin Workflow)
 ## Connect to Third-Party Tenants (User Workflow)
 **URL:** https://docs.netskope.com/en/connecting-to-third-party-tenants-user-workflow
 **Last Modified:** 2025-12-20T00:13:21+00:00
-**Scraped:** 2026-12-16T17:17:26.291401+00:00
+**Scraped:** 2026-12-17T12:53:32.675695+00:00
 
 Connect to Third-Party Tenants (User Workflow) - Netskope Technical Documentation
 Connect to Third-Party Tenants (User Workflow)
@@ -6120,7 +6120,7 @@ Connect to Third-Party Tenants (User Workflow)
 ## Manage NPA Global Attributes in the Tenant UI
 **URL:** https://docs.netskope.com/en/manage-global-attributes-in-the-tenant-ui
 **Last Modified:** 2026-11-04T21:20:03+00:00
-**Scraped:** 2026-12-16T17:18:39.885438+00:00
+**Scraped:** 2026-12-17T12:54:41.782780+00:00
 
 Manage NPA Global Attributes in the Tenant UI - Netskope Technical Documentation
 Manage NPA Global Attributes in the Tenant UI
@@ -6157,7 +6157,7 @@ Manage NPA Global Attributes in the Tenant UI
 ## Manage DataSec Command Center Administrator Permissions (RBAC)
 **URL:** https://docs.netskope.com/en/manage-datasec-command-center-administrator-permissions-rbac
 **Last Modified:** 2026-09-25T21:09:18+00:00
-**Scraped:** 2026-12-16T17:24:01.877561+00:00
+**Scraped:** 2026-12-17T12:59:49.293363+00:00
 
 Manage DataSec Command Center Administrator Permissions (RBAC) - Netskope Technical Documentation
 Manage DataSec Command Center Administrator Permissions (RBAC)
@@ -6310,7 +6310,7 @@ Manage DataSec Command Center Administrator Permissions (RBAC)
 ## Configure your Netskope Tenant for Custom File Classification File Hash Sharing
 **URL:** https://docs.netskope.com/en/configure-your-netskope-tenant-for-custom-file-classification-file-hash-sharing
 **Last Modified:** 2026-11-02T20:46:54+00:00
-**Scraped:** 2026-12-16T17:25:35.312896+00:00
+**Scraped:** 2026-12-17T13:01:17.710281+00:00
 
 Configure your Netskope Tenant for Custom File Classification File Hash Sharing - Netskope Technical Documentation
 Configure your Netskope Tenant for Custom File Classification File Hash Sharing
@@ -6329,8 +6329,9 @@ Configure your Netskope Tenant for Custom File Classification File Hash Sharing
 ## Configure a Trainable File Classifier on a Netskope Tenant
 **URL:** https://docs.netskope.com/en/configure-trainable-file-classifier-on-netskope-tenant
 **Last Modified:** 2026-11-02T20:49:00+00:00
-**Scraped:** 2026-12-16T17:25:54.520325+00:00
+**Scraped:** 2026-12-17T13:01:36.100832+00:00
 
+Configure a Trainable File Classifier on a Netskope Tenant - Netskope Technical Documentation
 Configure a Trainable File Classifier on a Netskope Tenant
 Log in to your Netskope Tenant.
 Go to
@@ -6352,7 +6353,7 @@ Configure a Trainable File Classifier on a Netskope Tenant
 ## Configure Custom File Classification Sharing with your Netskope Tenant Classifier
 **URL:** https://docs.netskope.com/en/configure-custom-file-classification-sharing-with-your-netskope-tenant-classifier
 **Last Modified:** 2026-11-02T20:50:38+00:00
-**Scraped:** 2026-12-16T17:25:55.624705+00:00
+**Scraped:** 2026-12-17T13:01:37.146780+00:00
 
 Configure Custom File Classification Sharing with your Netskope Tenant Classifier - Netskope Technical Documentation
 Configure Custom File Classification Sharing with your Netskope Tenant Classifier
@@ -6381,7 +6382,7 @@ Configure Custom File Classification Sharing with your Netskope Tenant Classifie
 ## AI Enterprise Browser for Admins
 **URL:** https://docs.netskope.com/en/ai-enterprise-browser-for-admins
 **Last Modified:** 2026-12-10T01:41:53+00:00
-**Scraped:** 2026-12-16T17:27:55.612690+00:00
+**Scraped:** 2026-12-17T13:03:30.246596+00:00
 
 AI Enterprise Browser for Admins - Netskope Technical Documentation
 AI Enterprise Browser for Admins
@@ -6492,7 +6493,7 @@ AI Enterprise Browser for Admins
 ## Admin Console
 **URL:** https://docs.netskope.com/en/admin-console
 **Last Modified:** 2025-09-01T12:42:42+00:00
-**Scraped:** 2026-12-16T17:28:42.369540+00:00
+**Scraped:** 2026-12-17T13:04:14.685786+00:00
 
 Admin Console
 The Netskope Admin console, or

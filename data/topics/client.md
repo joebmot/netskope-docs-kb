@@ -1,13 +1,14 @@
 # Netskope Docs — Client
-_Generated: 2026-12-16 17:51 UTC_
+_Generated: 2026-12-17 13:26 UTC_
 _Pages: 99_
 
 ---
 ## Allowlist the Netskope Client
 **URL:** https://docs.netskope.com/en/allowlist-the-netskope-client
 **Last Modified:** 2025-08-31T01:50:51+00:00
-**Scraped:** 2026-12-16T16:39:19.834504+00:00
+**Scraped:** 2026-12-17T12:17:24.920237+00:00
 
+Allowlist the Netskope Client - Netskope Technical Documentation
 Allowlist the Netskope Client
 Some endpoint security software or Anti-Virus/Anti-Malware engines may mark the Netskope Client as malicious (because it attempts to intercept all internet-bound traffic for the purposes of forwarding it to the Netskope Cloud), and can block it from running.
 Therefore it is important to allowlist/ permit Netskope Client processes, services, and folders in any AV and/or other security agents running on the endpoint. To learn more, view
@@ -20,7 +21,7 @@ Allowlist the Netskope Client
 ## Configure Netskope Client Settings
 **URL:** https://docs.netskope.com/en/configure-netskope-client-settings
 **Last Modified:** 2025-08-31T01:50:50+00:00
-**Scraped:** 2026-12-16T16:39:53.945176+00:00
+**Scraped:** 2026-12-17T12:17:55.437696+00:00
 
 Configure Netskope Client Settings
 The Netskope Client has a range of settings that are controlled centrally by administrators; for example: Tamperproofing settings, Software Update settings, and on-premises detection.
@@ -66,8 +67,9 @@ Configure Netskope Client Settings
 ## Deploy the Netskope Client
 **URL:** https://docs.netskope.com/en/deploy-the-netskope-client
 **Last Modified:** 2026-05-27T08:01:40+00:00
-**Scraped:** 2026-12-16T16:40:21.069186+00:00
+**Scraped:** 2026-12-17T12:18:21.006441+00:00
 
+Deploy the Netskope Client - Netskope Technical Documentation
 Deploy the Netskope Client
 We recommend that you enable
 Secure Enrollment
@@ -151,7 +153,7 @@ Deploy the Netskope Client
 ## Netskope Client Videos
 **URL:** https://docs.netskope.com/en/netskope-client-videos
 **Last Modified:** 2025-08-31T01:50:58+00:00
-**Scraped:** 2026-12-16T16:40:46.851201+00:00
+**Scraped:** 2026-12-17T12:18:45.325141+00:00
 
 Netskope Client Videos - Netskope Technical Documentation
 Netskope Client Videos
@@ -167,9 +169,8 @@ Netskope Client Videos
 ## Allow Users to Disable Private App Segment Access on the Netskope Client
 **URL:** https://docs.netskope.com/en/allow-users-to-disable-private-apps-access-on-the-netskope-client
 **Last Modified:** 2026-01-14T23:14:26+00:00
-**Scraped:** 2026-12-16T16:42:15.837683+00:00
+**Scraped:** 2026-12-17T12:20:09.126360+00:00
 
-Allow Users to Disable Private App Segment Access on the Netskope Client - Netskope Technical Documentation
 Allow Users to Disable Private App Segment Access on the Netskope Client
 You can allow users to disable the Client for Private App Segment Access using the Client Configuration settings.
 Note
@@ -195,7 +196,7 @@ Allow Users to Disable Private App Segment Access on the Netskope Client
 ## Configure Client Prelogon Connectivity
 **URL:** https://docs.netskope.com/en/configure-client-prelogon-connectivity
 **Last Modified:** 2026-03-03T01:42:47+00:00
-**Scraped:** 2026-12-16T16:43:36.549087+00:00
+**Scraped:** 2026-12-17T12:21:25.535509+00:00
 
 Configure Client Prelogon Connectivity
 This article explains how to enable prelogon for Windows endpoints to access resources prior to user authentication on the Windows endpoint. This functionality is commonly used to access domain controllers, allowing Windows endpoints to update and/or reset their passwords when expired. The following instructions assume NPA has been set up correctly and currently provides reachability to the AD DC.
@@ -460,7 +461,7 @@ Configure Client Prelogon Connectivity
 ## Use Client Re-authentication
 **URL:** https://docs.netskope.com/en/use-client-re-authentication
 **Last Modified:** 2026-11-09T21:41:40+00:00
-**Scraped:** 2026-12-16T16:51:27.584886+00:00
+**Scraped:** 2026-12-17T12:28:52.978430+00:00
 
 Use Client Re-authentication - Netskope Technical Documentation
 Use Client Re-authentication
@@ -719,7 +720,7 @@ Use Client Re-authentication
 ## Addressing SSL Error while Accessing AWS Services via the AWS CLI with the Netskope Client Enabled
 **URL:** https://docs.netskope.com/en/addressing-ssl-error-while-accessing-aws-services-via-the-aws-cli-with-the-netskope-client-enabled
 **Last Modified:** 2026-08-18T17:43:34+00:00
-**Scraped:** 2026-12-16T16:52:28.251249+00:00
+**Scraped:** 2026-12-17T12:29:50.437485+00:00
 
 Addressing SSL Error while Accessing AWS Services via the AWS CLI with the Netskope Client Enabled - Netskope Technical Documentation
 Addressing SSL Error while Accessing AWS Services via the AWS CLI with the Netskope Client Enabled
@@ -866,7 +867,7 @@ Addressing SSL Error while Accessing AWS Services via the AWS CLI with the Netsk
 ## Deploy Client on macOS Using Intune
 **URL:** https://docs.netskope.com/en/deploy-client-on-macos-using-intune
 **Last Modified:** 2026-12-09T08:01:13+00:00
-**Scraped:** 2026-12-16T16:52:43.982146+00:00
+**Scraped:** 2026-12-17T12:30:05.294714+00:00
 
 Deploy Client on macOS Using Intune - Netskope Technical Documentation
 Deploy Client on macOS Using Intune
@@ -1479,7 +1480,7 @@ Deploy Client on macOS Using Intune
 ## Deploy Client on iOS Using Jamf Pro
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-jamf-pro
 **Last Modified:** 2026-10-14T03:11:07+00:00
-**Scraped:** 2026-12-16T16:52:54.385626+00:00
+**Scraped:** 2026-12-17T12:30:15.053272+00:00
 
 Deploy Client on iOS Using Jamf Pro - Netskope Technical Documentation
 Deploy Client on iOS Using Jamf Pro
@@ -1830,7 +1831,7 @@ Deploy Client on iOS Using Jamf Pro
 ## Deploy Netskope Client on MacOS Using Jamf School
 **URL:** https://docs.netskope.com/en/deploy-client-on-macos-using-jamf-school
 **Last Modified:** 2026-09-04T04:54:01+00:00
-**Scraped:** 2026-12-16T16:52:55.634368+00:00
+**Scraped:** 2026-12-17T12:30:16.388493+00:00
 
 Deploy Netskope Client on MacOS Using Jamf School - Netskope Technical Documentation
 Deploy Netskope Client on MacOS Using Jamf School
@@ -2424,8 +2425,9 @@ Deploy Netskope Client on MacOS Using Jamf School
 ## Netskope Client Deployment Options
 **URL:** https://docs.netskope.com/en/netskope-client-deployment-options
 **Last Modified:** 2026-05-13T05:23:58+00:00
-**Scraped:** 2026-12-16T16:53:03.491012+00:00
+**Scraped:** 2026-12-17T12:30:23.778347+00:00
 
+Netskope Client Deployment Options - Netskope Technical Documentation
 Netskope Client Deployment Options
 This document describes the deployment workflow and various deployment options available for the administrators to deploy Netskope Client.
 Supported Deployment Options
@@ -2589,7 +2591,7 @@ Netskope Client Deployment Options
 ## Netskope Client Hardening
 **URL:** https://docs.netskope.com/en/netskope-client-hardening
 **Last Modified:** 2026-07-22T06:13:47+00:00
-**Scraped:** 2026-12-16T16:53:04.598664+00:00
+**Scraped:** 2026-12-17T12:30:24.823987+00:00
 
 Netskope Client Hardening
 Netskope Client provides various hardening options to ensure its smooth operation. This document provides insights into the hardening features of the Netskope Client installed on Windows and macOS devices. To learn the supported versions, view
@@ -2628,7 +2630,7 @@ Netskope Client Hardening
 ## Netskope Client Overview
 **URL:** https://docs.netskope.com/en/netskope-client-overview
 **Last Modified:** 2026-11-05T12:20:23+00:00
-**Scraped:** 2026-12-16T16:53:05.706542+00:00
+**Scraped:** 2026-12-17T12:30:25.866872+00:00
 
 Netskope Client Overview
 The Netskope Client is a lightweight application designed to direct traffic from end-user devices to the Netskope Cloud Next Generation Secure Web Gateway (SWG), Zero Trust Network Access (ZTNA), and Firewall as a Service (FWaaS) components. The Netskope Client also offers services such as
@@ -2699,7 +2701,7 @@ Netskope Client Overview
 ## Provisioning Users for Netskope Client
 **URL:** https://docs.netskope.com/en/provisioning-users-for-netskope-client
 **Last Modified:** 2026-07-22T06:11:30+00:00
-**Scraped:** 2026-12-16T16:53:07.944252+00:00
+**Scraped:** 2026-12-17T12:30:27.956587+00:00
 
 Provisioning Users for Netskope Client - Netskope Technical Documentation
 Provisioning Users for Netskope Client
@@ -2723,7 +2725,7 @@ Provisioning Users for Netskope Client
 ## SAML Client Profile
 **URL:** https://docs.netskope.com/en/saml-client-profile
 **Last Modified:** 2026-08-17T15:26:42+00:00
-**Scraped:** 2026-12-16T16:53:12.453971+00:00
+**Scraped:** 2026-12-17T12:30:32.161192+00:00
 
 SAML Client Profile - Netskope Technical Documentation
 SAML Client Profile
@@ -2840,7 +2842,7 @@ SAML Client Profile
 ## Uninstalling the Netskope Client
 **URL:** https://docs.netskope.com/en/uninstalling-the-netskope-client
 **Last Modified:** 2026-10-12T15:44:56+00:00
-**Scraped:** 2026-12-16T16:53:15.780983+00:00
+**Scraped:** 2026-12-17T12:30:35.339079+00:00
 
 Uninstalling the Netskope Client
 This section describes various options to uninstall Netskope Client from the end-user devices.
@@ -3281,7 +3283,7 @@ Uninstalling the Netskope Client
 ## Install and Test the Client
 **URL:** https://docs.netskope.com/en/install-and-test-the-client
 **Last Modified:** 2026-09-04T05:20:20+00:00
-**Scraped:** 2026-12-16T16:54:54.377795+00:00
+**Scraped:** 2026-12-17T12:32:09.148985+00:00
 
 Install and Test the Client
 With SAML configured in Google and Netskope, now install the Client on your devices.
@@ -3310,7 +3312,7 @@ Install and Test the Client
 ## Netskope Client IdP Mode with Google SAML Auth
 **URL:** https://docs.netskope.com/en/netskope-client-idp-mode-with-google-saml-auth
 **Last Modified:** 2025-08-31T01:55:35+00:00
-**Scraped:** 2026-12-16T16:55:32.446257+00:00
+**Scraped:** 2026-12-17T12:32:45.705662+00:00
 
 Netskope Client IdP Mode with Google SAML Auth - Netskope Technical Documentation
 Netskope Client IdP Mode with Google SAML Auth
@@ -3327,9 +3329,8 @@ Netskope Client IdP Mode with Google SAML Auth
 ## Client Steering
 **URL:** https://docs.netskope.com/en/client-steering
 **Last Modified:** 2026-10-03T00:31:54+00:00
-**Scraped:** 2026-12-16T16:57:47.950687+00:00
+**Scraped:** 2026-12-17T12:34:54.785674+00:00
 
-Client Steering - Netskope Technical Documentation
 Client Steering
 The Client Steering page provides information about user requests that the Netskope Client directs to the Netskope Cloud. You can get a granular view of the different users, applications being accessed, Netskope Client version used to process user requests, user activities, and other valuable insights. Go to
 Digital Experience Management > Client Steering
@@ -3390,8 +3391,9 @@ Client Steering
 ## Get Client Data
 **URL:** https://docs.netskope.com/en/get-client-data
 **Last Modified:** 2025-08-31T01:39:20+00:00
-**Scraped:** 2026-12-16T16:58:56.206932+00:00
+**Scraped:** 2026-12-17T12:35:59.773651+00:00
 
+Get Client Data - Netskope Technical Documentation
 Get Client Data
 This endpoint returns information related to the Netskope Client.
 Request Endpoint
@@ -3530,7 +3532,7 @@ Get Client Data
 ## Netskope Client Enforcement using Okta
 **URL:** https://docs.netskope.com/en/netskope-client-enforcement-using-okta
 **Last Modified:** 2026-07-22T06:47:58+00:00
-**Scraped:** 2026-12-16T17:04:09.070342+00:00
+**Scraped:** 2026-12-17T12:40:56.477693+00:00
 
 Netskope Client Enforcement using Okta - Netskope Technical Documentation
 Netskope Client Enforcement using Okta
@@ -3602,7 +3604,7 @@ Netskope Client Enforcement using Okta
 ## Troubleshooting Guide for iOS Netskope Client App
 **URL:** https://docs.netskope.com/en/troubleshooting-guide-for-ios-netskope-client-app
 **Last Modified:** 2025-08-31T01:48:14+00:00
-**Scraped:** 2026-12-16T17:04:19.084376+00:00
+**Scraped:** 2026-12-17T12:41:05.942414+00:00
 
 Troubleshooting Guide for iOS Netskope Client App - Netskope Technical Documentation
 Troubleshooting Guide for iOS Netskope Client App
@@ -3672,7 +3674,7 @@ Troubleshooting Guide for iOS Netskope Client App
 ## Deploy Client on Android Using IBM MaaS360
 **URL:** https://docs.netskope.com/en/deploy-client-on-android-using-ibm-maas360
 **Last Modified:** 2026-07-21T06:01:50+00:00
-**Scraped:** 2026-12-16T17:04:32.685686+00:00
+**Scraped:** 2026-12-17T12:41:18.747181+00:00
 
 Deploy Client on Android Using IBM MaaS360 - Netskope Technical Documentation
 Deploy Client on Android Using IBM MaaS360
@@ -3867,8 +3869,9 @@ Deploy Client on Android Using IBM MaaS360
 ## Deploy Client on iOS Using Omnissa Workspace ONE
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-omnissa-workspace-one
 **Last Modified:** 2026-08-05T13:24:07+00:00
-**Scraped:** 2026-12-16T17:04:42.787169+00:00
+**Scraped:** 2026-12-17T12:41:28.664881+00:00
 
+Deploy Client on iOS Using Omnissa Workspace ONE - Netskope Technical Documentation
 Deploy Client on iOS Using Omnissa Workspace ONE
 This article describes how to deploy Netskope Client on iOS devices using Omnissa Workspace ONE.
 Prerequisites
@@ -4225,7 +4228,7 @@ Deploy Client on iOS Using Omnissa Workspace ONE
 ## Netskope Client Supported OS and Platform
 **URL:** https://docs.netskope.com/en/netskope-client-supported-os-and-platform
 **Last Modified:** 2026-09-02T14:47:41+00:00
-**Scraped:** 2026-12-16T17:04:58.301162+00:00
+**Scraped:** 2026-12-17T12:41:43.435118+00:00
 
 Netskope Client Supported OS and Platform
 This article describes the versions that are supported for each operating system.
@@ -4311,7 +4314,7 @@ Netskope Client Supported OS and Platform
 ## Device Client Data Collection
 **URL:** https://docs.netskope.com/en/advanced-analytics-device-client-data-collection
 **Last Modified:** 2026-06-10T05:03:12+00:00
-**Scraped:** 2026-12-16T17:05:17.624441+00:00
+**Scraped:** 2026-12-17T12:42:01.456404+00:00
 
 Device Client Data Collection
 The Advanced Analytics Device Client Data collection and accompanying dashboards provide an overview of the most recent organization wide client status.
@@ -4664,7 +4667,7 @@ Device Client Data Collection
 ## Netskope Client Troubleshooting Guide
 **URL:** https://docs.netskope.com/en/netskope-client-troubleshooting-guide
 **Last Modified:** 2026-10-12T16:16:01+00:00
-**Scraped:** 2026-12-16T17:06:01.345288+00:00
+**Scraped:** 2026-12-17T12:42:43.203474+00:00
 
 Netskope Client Troubleshooting Guide
 This guide is designed to help troubleshoot issues with end-users and administrators using Netskope Client.
@@ -4970,9 +4973,8 @@ Netskope Client Troubleshooting Guide
 ## Deploy Client on iOS Using Ivanti Neurons
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-ivanti-neurons
 **Last Modified:** 2026-12-02T16:00:06+00:00
-**Scraped:** 2026-12-16T17:06:27.128324+00:00
+**Scraped:** 2026-12-17T12:43:07.611681+00:00
 
-Deploy Client on iOS Using Ivanti Neurons - Netskope Technical Documentation
 Deploy Client on iOS Using Ivanti Neurons
 The following sections explain how to upload and enroll certificates and how to configure an iOS profile for Ivanti Neurons (formerly known as MobileIron Cloud) for on-demand or per-app VPN.
 Create Certificates in Ivanti Neurons
@@ -5296,7 +5298,7 @@ Deploy Client on iOS Using Ivanti Neurons
 ## Deploy Client on Android Using Ivanti Neurons
 **URL:** https://docs.netskope.com/en/deploy-client-on-android-using-ivanti-neurons
 **Last Modified:** 2025-08-31T01:48:41+00:00
-**Scraped:** 2026-12-16T17:06:28.247502+00:00
+**Scraped:** 2026-12-17T12:43:08.708949+00:00
 
 Deploy Client on Android Using Ivanti Neurons - Netskope Technical Documentation
 Deploy Client on Android Using Ivanti Neurons
@@ -5654,7 +5656,7 @@ Deploy Client on Android Using Ivanti Neurons
 ## Deploy Client on macOS Using Ivanti Neurons
 **URL:** https://docs.netskope.com/en/deploy-client-on-macos-using-ivanti-neurons
 **Last Modified:** 2026-07-22T06:47:07+00:00
-**Scraped:** 2026-12-16T17:06:29.360273+00:00
+**Scraped:** 2026-12-17T12:43:09.762779+00:00
 
 Deploy Client on macOS Using Ivanti Neurons - Netskope Technical Documentation
 Deploy Client on macOS Using Ivanti Neurons
@@ -5893,7 +5895,7 @@ Deploy Client on macOS Using Ivanti Neurons
 ## Deploy Client on iOS Using IBM MaaS360
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-ibm-maas360
 **Last Modified:** 2026-07-21T05:56:53+00:00
-**Scraped:** 2026-12-16T17:07:36.128647+00:00
+**Scraped:** 2026-12-17T12:44:12.588645+00:00
 
 Deploy Client on iOS Using IBM MaaS360
 This topic covers the steps to deploy Netskope Client for iOS mobile devices using IBM MaaS360.
@@ -6076,8 +6078,9 @@ Deploy Client on iOS Using IBM MaaS360
 ## Deploy Client on iOS Using Iru
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-iru
 **Last Modified:** 2026-09-04T05:57:50+00:00
-**Scraped:** 2026-12-16T17:07:38.346795+00:00
+**Scraped:** 2026-12-17T12:44:14.736866+00:00
 
+Deploy Client on iOS Using Iru - Netskope Technical Documentation
 Deploy Client on iOS Using Iru
 Iru is formerly known as Kandji.
 This document  illustrates the procedure to deploy Netskope Client on iOS devices and this process ensures reduced user interaction while deploying tenant certificates, system and network extensions.
@@ -6219,8 +6222,9 @@ Deploy Client on iOS Using Iru
 ## Netskope Client Resource Utilization
 **URL:** https://docs.netskope.com/en/netskope-client-resource-utilization
 **Last Modified:** 2026-07-28T19:50:11+00:00
-**Scraped:** 2026-12-16T17:07:55.108877+00:00
+**Scraped:** 2026-12-17T12:44:30.930287+00:00
 
+Netskope Client Resource Utilization - Netskope Technical Documentation
 Netskope Client Resource Utilization
 The Netskope Client is designed as a lightweight agent providing operability across a diverse set of operating systems (OS). Its core functionality encompassing traffic interception and processing, necessitates the utilization of system resources, including CPU, memory, disk space, and device power (battery).
 The following table provides general guidance on the resource utilization of Netskope Client on supported operating systems:
@@ -6280,7 +6284,7 @@ Netskope Client Resource Utilization
 ## Deploy Netskope Client In Restricted Regions
 **URL:** https://docs.netskope.com/en/deploy-netskope-client-in-restricted-regions
 **Last Modified:** 2025-08-31T01:48:35+00:00
-**Scraped:** 2026-12-16T17:08:21.961544+00:00
+**Scraped:** 2026-12-17T12:44:56.544798+00:00
 
 Deploy Netskope Client In Restricted Regions - Netskope Technical Documentation
 Deploy Netskope Client In Restricted Regions
@@ -6295,7 +6299,7 @@ Deploy Netskope Client In Restricted Regions
 ## Deploy Netskope Client For iOS In Restricted Regions
 **URL:** https://docs.netskope.com/en/deploy-netskope-client-for-ios-in-restricted-regions
 **Last Modified:** 2025-08-31T01:48:36+00:00
-**Scraped:** 2026-12-16T17:08:23.058982+00:00
+**Scraped:** 2026-12-17T12:44:57.633121+00:00
 
 Deploy Netskope Client For iOS In Restricted Regions - Netskope Technical Documentation
 Deploy Netskope Client For iOS In Restricted Regions
@@ -6355,8 +6359,9 @@ Deploy Netskope Client For iOS In Restricted Regions
 ## Deploy Netskope Client For Android In Restricted Regions
 **URL:** https://docs.netskope.com/en/deploy-netskope-client-for-android-in-restricted-regions
 **Last Modified:** 2026-09-04T06:32:24+00:00
-**Scraped:** 2026-12-16T17:08:24.284828+00:00
+**Scraped:** 2026-12-17T12:44:58.698887+00:00
 
+Deploy Netskope Client For Android In Restricted Regions - Netskope Technical Documentation
 Deploy Netskope Client For Android In Restricted Regions
 This document describes the various methods to deploy Netskope Client in restricted regions. The admin can choose one of the following options:
 Deployment by hosting the APK file in a company drive.
@@ -6537,7 +6542,7 @@ Deploy Netskope Client For Android In Restricted Regions
 ## Deploy Client on MacOS Using Jamf Pro
 **URL:** https://docs.netskope.com/en/deploy-client-on-macos-using-jamf-pro
 **Last Modified:** 2026-09-07T04:52:03+00:00
-**Scraped:** 2026-12-16T17:08:35.908526+00:00
+**Scraped:** 2026-12-17T12:45:09.790563+00:00
 
 Deploy Client on MacOS Using Jamf Pro - Netskope Technical Documentation
 Deploy Client on MacOS Using Jamf Pro
@@ -7232,7 +7237,7 @@ Deploy Client on MacOS Using Jamf Pro
 ## Netskope Client Network Configuration
 **URL:** https://docs.netskope.com/en/netskope-client-network-configuration
 **Last Modified:** 2026-08-03T17:06:20+00:00
-**Scraped:** 2026-12-16T17:08:37.019526+00:00
+**Scraped:** 2026-12-17T12:45:10.846870+00:00
 
 Netskope Client Network Configuration
 This topic describes the various network configuration requirements for Netskope Client with respect to Global Server Load Balancing (GSLB) and how it works.
@@ -7502,9 +7507,8 @@ Netskope Client Network Configuration
 ## Netskope Client For Android and ChromeOS
 **URL:** https://docs.netskope.com/en/netskope-client-for-android
 **Last Modified:** 2026-06-30T12:08:49+00:00
-**Scraped:** 2026-12-16T17:09:45.102653+00:00
+**Scraped:** 2026-12-17T12:46:15.158203+00:00
 
-Netskope Client For Android and ChromeOS - Netskope Technical Documentation
 Netskope Client For Android and ChromeOS
 This document describes the available deployment methods and user enrollment options when installing the Netskope Client on Android and ChromeOS devices.
 Supported versions
@@ -7660,8 +7664,9 @@ Netskope Client For Android and ChromeOS
 ## Netskope Client Enforcement Using OneLogin
 **URL:** https://docs.netskope.com/en/netskope-client-enforcement-using-onelogin
 **Last Modified:** 2026-07-22T06:48:06+00:00
-**Scraped:** 2026-12-16T17:09:58.863048+00:00
+**Scraped:** 2026-12-17T12:46:28.447964+00:00
 
+Netskope Client Enforcement Using OneLogin - Netskope Technical Documentation
 Netskope Client Enforcement Using OneLogin
 This document guides through the steps to configure the Netskope Client Enforcement application in OneLogin as a self-service option to deploy the Netskope Client.
 This document demonstrates the use of Netskope Client enforcement with the pre-configured ‘AARP’ application within OneLogin. The outlined steps are applicable to any similar SaaS application.
@@ -7839,7 +7844,7 @@ Netskope Client Enforcement Using OneLogin
 ## Use the NPA Client in Windows Multi-User Virtual Desktop Environments
 **URL:** https://docs.netskope.com/en/use-the-npa-client-in-windows-multi-user-virtual-desktop-environments
 **Last Modified:** 2026-05-28T04:15:00+00:00
-**Scraped:** 2026-12-16T17:10:23.628190+00:00
+**Scraped:** 2026-12-17T12:46:51.732542+00:00
 
 Use the NPA Client in Windows Multi-User Virtual Desktop Environments - Netskope Technical Documentation
 Use the NPA Client in Windows Multi-User Virtual Desktop Environments
@@ -7994,8 +7999,9 @@ Use the NPA Client in Windows Multi-User Virtual Desktop Environments
 ## Deploy Client On Windows Using Intune with Win32 App
 **URL:** https://docs.netskope.com/en/deploy-client-on-windows-using-intune-with-win32-app
 **Last Modified:** 2026-07-22T06:41:35+00:00
-**Scraped:** 2026-12-16T17:11:08.564054+00:00
+**Scraped:** 2026-12-17T12:47:34.502127+00:00
 
+Deploy Client On Windows Using Intune with Win32 App - Netskope Technical Documentation
 Deploy Client On Windows Using Intune with Win32 App
 This article provides instructions to deploy Netskope Client on Windows devices (either joined to Active Directory or Microsoft Entra ID) using the Microsoft Intune Win32 app.
 Prerequisites
@@ -8236,7 +8242,7 @@ Deploy Client On Windows Using Intune with Win32 App
 ## Netskope Client Deployment Parameters
 **URL:** https://docs.netskope.com/en/netskope-client-deployment-parameters
 **Last Modified:** 2025-08-31T01:48:17+00:00
-**Scraped:** 2026-12-16T17:11:47.950682+00:00
+**Scraped:** 2026-12-17T12:48:11.731531+00:00
 
 Netskope Client Deployment Parameters
 This document can assist administrators identify values needed for various deployment methods.
@@ -8332,8 +8338,9 @@ Netskope Client Deployment Parameters
 ## Deploy Netskope Client with Endpoint Central on Windows
 **URL:** https://docs.netskope.com/en/deploy-netskope-client-with-endpoint-central-on-windows
 **Last Modified:** 2026-11-18T04:46:00+00:00
-**Scraped:** 2026-12-16T17:12:27.377830+00:00
+**Scraped:** 2026-12-17T12:48:49.217764+00:00
 
+Deploy Netskope Client with Endpoint Central on Windows - Netskope Technical Documentation
 Deploy Netskope Client with Endpoint Central on Windows
 This document describes the instructions to deploy Netskope Client using Endpoint Central on Windows devices.
 Prerequisites
@@ -8455,7 +8462,7 @@ Deploy Netskope Client with Endpoint Central on Windows
 ## Deploy Netskope Client with Endpoint Central on MacOS
 **URL:** https://docs.netskope.com/en/deploy-netskope-client-with-endpoint-central-on-macos
 **Last Modified:** 2026-09-04T06:20:04+00:00
-**Scraped:** 2026-12-16T17:12:28.506616+00:00
+**Scraped:** 2026-12-17T12:48:50.305751+00:00
 
 Deploy Netskope Client with Endpoint Central on MacOS - Netskope Technical Documentation
 Deploy Netskope Client with Endpoint Central on MacOS
@@ -8647,7 +8654,7 @@ Deploy Netskope Client with Endpoint Central on MacOS
 ## Deploy Client On Android Using Intune
 **URL:** https://docs.netskope.com/en/deploy-client-on-android-using-intune
 **Last Modified:** 2026-09-10T06:52:55+00:00
-**Scraped:** 2026-12-16T17:14:30.839346+00:00
+**Scraped:** 2026-12-17T12:50:47.147555+00:00
 
 Deploy Client On Android Using Intune
 This documents illustrates the procedure to deploy Netskope Client in Android devices using Intune.
@@ -9044,7 +9051,7 @@ Deploy Client On Android Using Intune
 ## Deploy Client on Android Using Omnissa Workspace ONE
 **URL:** https://docs.netskope.com/en/deploy-client-on-android-using-vmware-workspace-one
 **Last Modified:** 2026-06-10T06:09:55+00:00
-**Scraped:** 2026-12-16T17:14:31.955931+00:00
+**Scraped:** 2026-12-17T12:50:48.201215+00:00
 
 Deploy Client on Android Using Omnissa Workspace ONE - Netskope Technical Documentation
 Deploy Client on Android Using Omnissa Workspace ONE
@@ -9196,7 +9203,7 @@ Deploy Client on Android Using Omnissa Workspace ONE
 ## Deploy Client on Windows Using Omnissa Workspace ONE
 **URL:** https://docs.netskope.com/en/deploy-client-on-windows-using-omnissa-workspace-one
 **Last Modified:** 2026-09-04T05:34:38+00:00
-**Scraped:** 2026-12-16T17:14:33.062927+00:00
+**Scraped:** 2026-12-17T12:50:49.294181+00:00
 
 Deploy Client on Windows Using Omnissa Workspace ONE - Netskope Technical Documentation
 Deploy Client on Windows Using Omnissa Workspace ONE
@@ -9325,8 +9332,9 @@ Deploy Client on Windows Using Omnissa Workspace ONE
 ## Netskope Client Command Reference
 **URL:** https://docs.netskope.com/en/netskope-client-command-reference
 **Last Modified:** 2026-02-19T16:34:49+00:00
-**Scraped:** 2026-12-16T17:14:34.171503+00:00
+**Scraped:** 2026-12-17T12:50:50.350515+00:00
 
+Netskope Client Command Reference - Netskope Technical Documentation
 Netskope Client Command Reference
 The Netskope Client
 nsdiag
@@ -9496,7 +9504,7 @@ Netskope Client Command Reference
 ## Netskope Client Enrollment Using IDP
 **URL:** https://docs.netskope.com/en/netskope-client-enrollment-using-idp
 **Last Modified:** 2026-06-05T13:05:11+00:00
-**Scraped:** 2026-12-16T17:14:37.631735+00:00
+**Scraped:** 2026-12-17T12:50:53.522446+00:00
 
 Netskope Client Enrollment Using IDP
 The Netskope Client supports Single Sign-On (SSO) user enrollment when it integrates with a SAML 2.0 supported identity provider.
@@ -9783,7 +9791,7 @@ Netskope Client Enrollment Using IDP
 ## Netskope Client Enrollment Using UPN
 **URL:** https://docs.netskope.com/en/netskope-client-enrollment-using-upn
 **Last Modified:** 2026-08-18T06:02:13+00:00
-**Scraped:** 2026-12-16T17:14:38.742852+00:00
+**Scraped:** 2026-12-17T12:50:54.575576+00:00
 
 Netskope Client Enrollment Using UPN
 Using this method, the user machine is domain joined. The Netskope Client monitors the Directory Service to identify the user by their User Principal Name.
@@ -9891,9 +9899,8 @@ Netskope Client Enrollment Using UPN
 ## Netskope Client Enrollment Using Email Invite
 **URL:** https://docs.netskope.com/en/netskope-client-enrollment-using-email-invite
 **Last Modified:** 2026-06-01T12:46:10+00:00
-**Scraped:** 2026-12-16T17:14:39.865604+00:00
+**Scraped:** 2026-12-17T12:50:55.637437+00:00
 
-Netskope Client Enrollment Using Email Invite - Netskope Technical Documentation
 Netskope Client Enrollment Using Email Invite
 The admin console sends email invitations to install the Netskope Client. The user can click the link in the email they received to download and install the Client (or the mobile profile) on their device.
 If you use the email invite option for iOS devices, ensure you follow the steps defined
@@ -10230,8 +10237,9 @@ Netskope Client Enrollment Using Email Invite
 ## Explicit Proxy Over Client (EPoC)
 **URL:** https://docs.netskope.com/en/explicit-proxy-over-client-epoc
 **Last Modified:** 2026-06-24T20:23:53+00:00
-**Scraped:** 2026-12-16T17:14:49.213358+00:00
+**Scraped:** 2026-12-17T12:51:04.598926+00:00
 
+Explicit Proxy Over Client (EPoC) - Netskope Technical Documentation
 Explicit Proxy Over Client (EPoC)
 This document provides guidance on using Netskope Client in a network environment with no default route and no DNS resolution for public domains.
 Overview
@@ -10268,8 +10276,9 @@ Explicit Proxy Over Client (EPoC)
 ## Netskope Client for Virtual Desktop Infrastructure (VDI)
 **URL:** https://docs.netskope.com/en/netskope-client-for-virtual-desktop-infrastructure-vdi
 **Last Modified:** 2026-10-13T11:57:10+00:00
-**Scraped:** 2026-12-16T17:15:09.680654+00:00
+**Scraped:** 2026-12-17T12:51:24.140654+00:00
 
+Netskope Client for Virtual Desktop Infrastructure (VDI) - Netskope Technical Documentation
 Netskope Client for Virtual Desktop Infrastructure (VDI)
 This document mainly describes the instructions to deploy Netskope Client in a VDI environment. It also covers the configurations, limitations, and best practices that apply to the different types of VDI deployments used in your organization.
 Supported VDI Environments
@@ -10530,9 +10539,8 @@ Netskope Client for Virtual Desktop Infrastructure (VDI)
 ## Deploy Client on iOS Using Intune
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-intune
 **Last Modified:** 2026-04-17T12:23:26+00:00
-**Scraped:** 2026-12-16T17:15:14.297496+00:00
+**Scraped:** 2026-12-17T12:51:28.593244+00:00
 
-Deploy Client on iOS Using Intune - Netskope Technical Documentation
 Deploy Client on iOS Using Intune
 Netskope supports Intune on-demand and per-app VPN for iOS devices. This can provide users with access to corporate applications, data, and resources while keeping your sensitive information secure.
 – On-Demand VPN profile applies to the entire iOS device. iOS devices support only one active On-Demand VPN profile. If there are two or more On-Demand VPN profiles, only one remains active. To steer traffic to Netskope with On-Demand VPN profile, disable or remove all other On-Demand VPN profiles.
@@ -11026,8 +11034,9 @@ Deploy Client on iOS Using Intune
 ## Netskope Client Debug Mode
 **URL:** https://docs.netskope.com/en/netskope-client-debug-mode
 **Last Modified:** 2026-10-09T10:57:41+00:00
-**Scraped:** 2026-12-16T17:15:58.288129+00:00
+**Scraped:** 2026-12-17T12:52:10.145251+00:00
 
+Netskope Client Debug Mode - Netskope Technical Documentation
 Netskope Client Debug Mode
 The Netskope Client debug mode offers an easy and efficient way to consolidate all necessary information required for troubleshooting. In the event of any issues, activate debug mode and reproduce the issue. Once the issue occurs, stop the debug mode and share the generated archive file with Netskope.
 When the Netskope Client debug mode is activated, it performs the following:
@@ -11184,7 +11193,7 @@ Netskope Client Debug Mode
 ## Service Account Migration and Netskope Client Auditing
 **URL:** https://docs.netskope.com/en/service-account-migration-and-netskope-client-auditing
 **Last Modified:** 2025-10-14T18:56:46+00:00
-**Scraped:** 2026-12-16T17:16:07.305423+00:00
+**Scraped:** 2026-12-17T12:52:18.618312+00:00
 
 Service Account Migration and Netskope Client Auditing
 This article is a comprehensive guide for Netskope administrators migrating API integrations from the legacy REST API V2 token model to the secure, role-driven RBAC V3 Service Account framework.
@@ -11351,9 +11360,8 @@ Service Account Migration and Netskope Client Auditing
 ## Netskope Client For Linux
 **URL:** https://docs.netskope.com/en/netskope-client-for-linux
 **Last Modified:** 2026-11-09T07:07:34+00:00
-**Scraped:** 2026-12-16T17:16:35.730720+00:00
+**Scraped:** 2026-12-17T12:52:45.471310+00:00
 
-Netskope Client For Linux - Netskope Technical Documentation
 Netskope Client For Linux
 This document describes the available deployment methods and user enrollment options when installing the Netskope Client on Linux devices.
 Supported Versions
@@ -11632,7 +11640,7 @@ Netskope Client For Linux
 ## Deploy Netskope Client On Citrix DaaS With Azure Virtual Desktop
 **URL:** https://docs.netskope.com/en/deploy-netskope-client-on-citrix-daas-with-azure-virtual-desktop
 **Last Modified:** 2025-11-05T18:00:24+00:00
-**Scraped:** 2026-12-16T17:16:36.839335+00:00
+**Scraped:** 2026-12-17T12:52:46.518377+00:00
 
 Deploy Netskope Client On Citrix DaaS With Azure Virtual Desktop - Netskope Technical Documentation
 Deploy Netskope Client On Citrix DaaS With Azure Virtual Desktop
@@ -11714,7 +11722,7 @@ Deploy Netskope Client On Citrix DaaS With Azure Virtual Desktop
 ## Deploy Client on macOS Using Omnissa Workspace ONE
 **URL:** https://docs.netskope.com/en/deploy-client-on-macos-using-omnissa-workspace-one
 **Last Modified:** 2026-09-07T09:52:41+00:00
-**Scraped:** 2026-12-16T17:16:51.531422+00:00
+**Scraped:** 2026-12-17T12:53:00.372257+00:00
 
 Deploy Client on macOS Using Omnissa Workspace ONE - Netskope Technical Documentation
 Deploy Client on macOS Using Omnissa Workspace ONE
@@ -12488,9 +12496,8 @@ Deploy Client on macOS Using Omnissa Workspace ONE
 ## Deploy Client on macOS Using Iru
 **URL:** https://docs.netskope.com/en/deploy-client-on-macos-using-iru
 **Last Modified:** 2026-10-09T10:00:58+00:00
-**Scraped:** 2026-12-16T17:16:52.656275+00:00
+**Scraped:** 2026-12-17T12:53:01.447886+00:00
 
-Deploy Client on macOS Using Iru - Netskope Technical Documentation
 Deploy Client on macOS Using Iru
 Iru is formerly known as Kandji.
 This article illustrates the procedure to deploy Netskope Client on macOS devices running Big Sur or later  using the Kandji MDM as the IdP. This process ensures reduced user interaction while deploying tenant certificates, system and network extensions.
@@ -13028,7 +13035,7 @@ Deploy Client on macOS Using Iru
 ## Netskope Client For Windows
 **URL:** https://docs.netskope.com/en/netskope-client-for-windows
 **Last Modified:** 2026-10-08T04:23:13+00:00
-**Scraped:** 2026-12-16T17:16:53.787695+00:00
+**Scraped:** 2026-12-17T12:53:02.524645+00:00
 
 Netskope Client For Windows
 This document describes the available deployment methods and users enrollment options when users install Netskope Client on Windows devices.
@@ -13469,7 +13476,7 @@ Netskope Client For Windows
 ## Deploy Client on iOS Using Jamf School
 **URL:** https://docs.netskope.com/en/deploy-client-on-ios-using-jamf-school
 **Last Modified:** 2026-09-04T05:44:34+00:00
-**Scraped:** 2026-12-16T17:17:05.419700+00:00
+**Scraped:** 2026-12-17T12:53:13.321897+00:00
 
 Deploy Client on iOS Using Jamf School - Netskope Technical Documentation
 Deploy Client on iOS Using Jamf School
@@ -13784,7 +13791,7 @@ Deploy Client on iOS Using Jamf School
 ## Event Streaming Client
 **URL:** https://docs.netskope.com/en/event-streaming-client
 **Last Modified:** 2026-01-07T19:45:12+00:00
-**Scraped:** 2026-12-16T17:18:07.071453+00:00
+**Scraped:** 2026-12-17T12:54:10.626435+00:00
 
 Event Streaming Client - Netskope Technical Documentation
 Event Streaming Client
@@ -13827,7 +13834,7 @@ Event Streaming Client
 ## Event Streaming Client Architecture
 **URL:** https://docs.netskope.com/en/event-streaming-client-architecture
 **Last Modified:** 2026-01-07T08:09:57+00:00
-**Scraped:** 2026-12-16T17:18:08.182677+00:00
+**Scraped:** 2026-12-17T12:54:11.673692+00:00
 
 Event Streaming Client Architecture - Netskope Technical Documentation
 Event Streaming Client Architecture
@@ -13885,7 +13892,7 @@ Event Streaming Client Architecture
 ## Event Streaming Client Requirements
 **URL:** https://docs.netskope.com/en/event-streaming-client-requirements
 **Last Modified:** 2026-02-10T17:02:31+00:00
-**Scraped:** 2026-12-16T17:18:09.277937+00:00
+**Scraped:** 2026-12-17T12:54:12.719417+00:00
 
 Event Streaming Client Requirements - Netskope Technical Documentation
 Event Streaming Client Requirements
@@ -13931,9 +13938,8 @@ Event Streaming Client Requirements
 ## Event Streaming Client Deployment
 **URL:** https://docs.netskope.com/en/event-streaming-client-deployment
 **Last Modified:** 2026-01-07T17:19:31+00:00
-**Scraped:** 2026-12-16T17:18:10.394232+00:00
+**Scraped:** 2026-12-17T12:54:13.775232+00:00
 
-Event Streaming Client Deployment - Netskope Technical Documentation
 Event Streaming Client Deployment
 Before deployment, please:
 review
@@ -14243,8 +14249,9 @@ Event Streaming Client Deployment
 ## Event Streaming Client Configuration
 **URL:** https://docs.netskope.com/en/event-streaming-client-configuration
 **Last Modified:** 2026-01-07T17:32:29+00:00
-**Scraped:** 2026-12-16T17:18:11.529152+00:00
+**Scraped:** 2026-12-17T12:54:14.833487+00:00
 
+Event Streaming Client Configuration - Netskope Technical Documentation
 Event Streaming Client Configuration
 Configuration on the Event Streaming Client is currently only available via REST APIv2. To learn how to setup API access refer to,
 Event Streaming Client Deployment
@@ -14874,7 +14881,7 @@ Event Streaming Client Configuration
 ## Event Streaming Client Format Examples
 **URL:** https://docs.netskope.com/en/event-streaming-client-format-examples
 **Last Modified:** 2026-03-06T16:06:19+00:00
-**Scraped:** 2026-12-16T17:18:14.938971+00:00
+**Scraped:** 2026-12-17T12:54:18.102030+00:00
 
 Event Streaming Client Format Examples - Netskope Technical Documentation
 Event Streaming Client Format Examples
@@ -22841,8 +22848,9 @@ Event Streaming Client Format Examples
 ## Event Streaming Client API Access
 **URL:** https://docs.netskope.com/en/event-streaming-client-api-access
 **Last Modified:** 2026-01-07T07:39:26+00:00
-**Scraped:** 2026-12-16T17:18:16.225521+00:00
+**Scraped:** 2026-12-17T12:54:19.170678+00:00
 
+Event Streaming Client API Access - Netskope Technical Documentation
 Event Streaming Client API Access
 Role and Token with RBACv3
 Role and Token with RBACv2
@@ -22872,7 +22880,7 @@ Event Streaming Client API Access
 ## Event Streaming Client Operations and Troubleshooting
 **URL:** https://docs.netskope.com/en/event-streaming-client-operations-and-troubleshooting
 **Last Modified:** 2026-01-07T19:49:11+00:00
-**Scraped:** 2026-12-16T17:18:17.327378+00:00
+**Scraped:** 2026-12-17T12:54:20.250394+00:00
 
 Event Streaming Client Operations and Troubleshooting - Netskope Technical Documentation
 Event Streaming Client Operations and Troubleshooting
@@ -22967,7 +22975,7 @@ Event Streaming Client Operations and Troubleshooting
 ## Event Streaming Client FAQs
 **URL:** https://docs.netskope.com/en/event-streaming-client-faqs
 **Last Modified:** 2026-01-07T17:42:41+00:00
-**Scraped:** 2026-12-16T17:18:18.423628+00:00
+**Scraped:** 2026-12-17T12:54:21.294163+00:00
 
 Event Streaming Client FAQs - Netskope Technical Documentation
 Event Streaming Client FAQs
@@ -22999,8 +23007,9 @@ Event Streaming Client FAQs
 ## Netskope Client for macOS
 **URL:** https://docs.netskope.com/en/netskope-client-for-macos
 **Last Modified:** 2026-11-12T18:04:23+00:00
-**Scraped:** 2026-12-16T17:18:30.894619+00:00
+**Scraped:** 2026-12-17T12:54:33.298060+00:00
 
+Netskope Client for macOS - Netskope Technical Documentation
 Netskope Client for macOS
 This document describes the available deployment methods and user enrolment options when installing the Netskope Client on macOS devices.
 Supported Versions
@@ -23261,7 +23270,7 @@ Netskope Client for macOS
 ## Using Netskope Client
 **URL:** https://docs.netskope.com/en/using-netskope-client
 **Last Modified:** 2026-09-07T16:44:01+00:00
-**Scraped:** 2026-12-16T17:18:32.034937+00:00
+**Scraped:** 2026-12-17T12:54:34.385423+00:00
 
 Using Netskope Client
 The Netskope Client provides user interface services through the system tray. When features such as
@@ -23916,7 +23925,7 @@ Using Netskope Client
 ## Netskope Client Interoperability
 **URL:** https://docs.netskope.com/en/netskope-client-interoperability
 **Last Modified:** 2026-07-22T06:14:34+00:00
-**Scraped:** 2026-12-16T17:19:11.599665+00:00
+**Scraped:** 2026-12-17T12:55:11.858378+00:00
 
 Netskope Client Interoperability
 By design, the Netskope Client establishes a tunnel to steer traffic, according to the steering configuration, to the Netskope cloud to perform all required security functions (example: DLP, threat protection, etc). To provide optimal performance, the Client must connect to the closest Netskope POP to steer traffic.
@@ -24027,8 +24036,9 @@ Netskope Client Interoperability
 ## Enforce Enrollment for Netskope Client
 **URL:** https://docs.netskope.com/en/enforce-enrollment-for-netskope-client
 **Last Modified:** 2026-11-18T05:26:29+00:00
-**Scraped:** 2026-12-16T17:19:16.226834+00:00
+**Scraped:** 2026-12-17T12:55:16.068429+00:00
 
+Enforce Enrollment for Netskope Client - Netskope Technical Documentation
 Enforce Enrollment for Netskope Client
 Mandatory user enrollment is a crucial security enhancement that guarantees all end-user traffic is subject to your organization’s security policies, thereby ensuring policy enforcement. This immediately enforces security compliance following Netskope Client installation, particularly within a managed environment.
 Supported OS:
@@ -24111,7 +24121,7 @@ Enforce Enrollment for Netskope Client
 ## Netskope Client Integration With Imprivata
 **URL:** https://docs.netskope.com/en/netskope-client-integration-with-imprivata
 **Last Modified:** 2026-07-22T06:37:07+00:00
-**Scraped:** 2026-12-16T17:19:59.332297+00:00
+**Scraped:** 2026-12-17T12:55:56.869988+00:00
 
 Netskope Client Integration With Imprivata - Netskope Technical Documentation
 Netskope Client Integration With Imprivata
@@ -24193,7 +24203,7 @@ Netskope Client Integration With Imprivata
 ## Deploy Client On Windows Using Intune
 **URL:** https://docs.netskope.com/en/deploy-client-on-windows-using-intune
 **Last Modified:** 2026-07-22T06:41:17+00:00
-**Scraped:** 2026-12-16T17:20:40.737638+00:00
+**Scraped:** 2026-12-17T12:56:36.185570+00:00
 
 Deploy Client On Windows Using Intune
 This article provides instructions to deploy Netskope Client on Windows devices (either joined to Active Directory or Microsoft Entra ID) using the Microsoft Intune.
@@ -24375,7 +24385,7 @@ Deploy Client On Windows Using Intune
 ## Netskope Client for iOS
 **URL:** https://docs.netskope.com/en/netskope-client-for-ios
 **Last Modified:** 2026-11-06T11:25:02+00:00
-**Scraped:** 2026-12-16T17:20:41.850041+00:00
+**Scraped:** 2026-12-17T12:56:37.242985+00:00
 
 Netskope Client for iOS
 This document describes the available deployment methods and user enrollment options when installing the Netskope Client on iOS devices.
@@ -24604,7 +24614,7 @@ Netskope Client for iOS
 ## Data Center Pinning In Netskope Client
 **URL:** https://docs.netskope.com/en/data-center-pinning-in-netskope-client
 **Last Modified:** 2026-10-14T11:15:39+00:00
-**Scraped:** 2026-12-16T17:20:44.083160+00:00
+**Scraped:** 2026-12-17T12:56:39.358576+00:00
 
 Data Center Pinning In Netskope Client
 Netskope’s data center pinning refers to a method that allows administrators to choose a country and a preferred Point of Presence (POP) for Netskope Client connectivity. For example, your organization wants to run location-specific campaigns or targeted marketing for your end-users. The administrators can connect to a country POP that is specific to a location.
@@ -24690,9 +24700,8 @@ Data Center Pinning In Netskope Client
 ## FIPS 140-3 Mode Support for Netskope Client
 **URL:** https://docs.netskope.com/en/fips-140-3-mode-support-for-netskope-client
 **Last Modified:** 2026-07-06T07:16:20+00:00
-**Scraped:** 2026-12-16T17:21:46.634406+00:00
+**Scraped:** 2026-12-17T12:57:37.583908+00:00
 
-FIPS 140-3 Mode Support for Netskope Client - Netskope Technical Documentation
 FIPS 140-3 Mode Support for Netskope Client
 The
 FIPS 140-3 Mode
@@ -24776,8 +24785,9 @@ FIPS 140-3 Mode Support for Netskope Client
 ## Event Streaming Client OVA Deployment
 **URL:** https://docs.netskope.com/en/event-streaming-client-ova-deployment
 **Last Modified:** 2026-09-10T05:24:01+00:00
-**Scraped:** 2026-12-16T17:23:31.211306+00:00
+**Scraped:** 2026-12-17T12:59:19.410782+00:00
 
+Event Streaming Client OVA Deployment - Netskope Technical Documentation
 Event Streaming Client OVA Deployment
 This article describes how to import a pre-built OVA (Open Virtual Appliance) image into ESXi to create and run a new virtual machine with Netskope’s Event Streaming Client.
 Before You Begin
@@ -25096,8 +25106,9 @@ Event Streaming Client OVA Deployment
 ## Netskope Client AI Discovery
 **URL:** https://docs.netskope.com/en/netskope-client-ai-discovery
 **Last Modified:** 2026-11-18T05:42:23+00:00
-**Scraped:** 2026-12-16T17:23:35.795361+00:00
+**Scraped:** 2026-12-17T12:59:24.001589+00:00
 
+Netskope Client AI Discovery - Netskope Technical Documentation
 Netskope Client AI Discovery
 Netskope introduces
 AI Discovery
@@ -25209,7 +25220,7 @@ Netskope Client AI Discovery
 ## Global Attributes In Client Configuration
 **URL:** https://docs.netskope.com/en/global-attributes-in-client-configuration
 **Last Modified:** 2026-10-05T14:06:48+00:00
-**Scraped:** 2026-12-16T17:24:21.986055+00:00
+**Scraped:** 2026-12-17T13:00:08.466125+00:00
 
 Global Attributes In Client Configuration - Netskope Technical Documentation
 Global Attributes In Client Configuration
@@ -25222,9 +25233,8 @@ Global Attributes In Client Configuration
 ## Netskope Client UI
 **URL:** https://docs.netskope.com/en/netskope-client-ui
 **Last Modified:** 2026-10-07T06:09:53+00:00
-**Scraped:** 2026-12-16T17:24:24.260260+00:00
+**Scraped:** 2026-12-17T13:00:10.581056+00:00
 
-Netskope Client UI - Netskope Technical Documentation
 Netskope Client UI
 Netskope designed the new Netskope Client UI for both end users and IT administrators. This topic outlines the essentials of operating and administering the Netskope Client application across supported endpoint operating systems.
 The new Client UI capabilities are in Beta. Contact Netskope Support or a Sales Representative to enable these capabilities for your tenant.
@@ -25601,7 +25611,7 @@ Netskope Client UI
 ## Automatic Restart of Netskope Client Services
 **URL:** https://docs.netskope.com/en/automatic-restart-of-netskope-client-services
 **Last Modified:** 2026-10-28T16:37:42+00:00
-**Scraped:** 2026-12-16T17:26:19.160543+00:00
+**Scraped:** 2026-12-17T13:01:59.388478+00:00
 
 Automatic Restart of Netskope Client Services - Netskope Technical Documentation
 Automatic Restart of Netskope Client Services
@@ -25635,8 +25645,9 @@ Automatic Restart of Netskope Client Services
 ## Netskope Client Enrollment
 **URL:** https://docs.netskope.com/en/netskope-client-enrollment-methods
 **Last Modified:** 2026-11-02T18:00:02+00:00
-**Scraped:** 2026-12-16T17:26:42.085052+00:00
+**Scraped:** 2026-12-17T13:02:20.745216+00:00
 
+Netskope Client Enrollment - Netskope Technical Documentation
 Netskope Client Enrollment
 Secure Enrollment content is now moved to the Netskope Client Enrollment section. This approach is to consolidate all enrollment methods and deployment instructions in one place.
 Netskope Client enrolment with the Netskope Cloud services is a mandatory step before steering the traffic and securing the end-user device.
@@ -25705,7 +25716,7 @@ Netskope Client Enrollment
 ## Netskope Client Configuration
 **URL:** https://docs.netskope.com/en/netskope-client-configuration
 **Last Modified:** 2026-12-01T18:01:03+00:00
-**Scraped:** 2026-12-16T17:27:32.057356+00:00
+**Scraped:** 2026-12-17T13:03:07.955955+00:00
 
 Netskope Client Configuration
 This topic describes the various options available for an administrator to configure Netskope Client. You can configure system-wide settings using the Client Configuration dialog box.
@@ -26125,7 +26136,9 @@ to get the domain name from SNI and for the Client to validate the traffic based
 Windows
 macOS
 When SNI-based steering is enabled, the initial TCP three-way handshake is not steered inside the Netskope tunnel. The Client steers the traffic only after it retrieves SNI hostname from the SSL Client Hello packet. All applications with source IP restrictions fail as this happens outside the Netskope tunnel and is sourced from a non-Netskope IP.
-With Client version 142.0.0, for Windows devices, you can configure the Client to keep the initial TCP handshake inside the Netskope tunnel instead, and detect the domain in SNI post completion of handshake to decide whether to bypass at Client or tunnel the traffic. This prevents failures for applications with source IP restrictions and in networks where a firewall blocks all non-tunnel connections. To learn more, view SNI Check, Tunnel Initial TCP Handshake.
+With Client version 142.0.0, for Windows devices, you can configure the Client to keep the initial TCP handshake inside the Netskope tunnel instead, and detect the domain in SNI post completion of handshake to decide whether to bypass at Client or tunnel the traffic. This prevents failures for applications with source IP restrictions and in networks where a firewall blocks all non-tunnel connections. To learn more, view
+SNI Check, Tunnel Initial TCP Handshake
+.
 Fail Close
 Blocks all traffic when a tunnel to Netskope is not established.  Domain-based, IP-based, and Cert-pinned exceptions will be applied, but category-based exceptions will be blocked.
 – Starting with version 136.0.0, Fail Close is available under
@@ -26779,7 +26792,7 @@ Netskope Client Configuration
 ## REST API v2 for Client
 **URL:** https://docs.netskope.com/en/rest-api-v2-for-client
 **Last Modified:** 2026-12-04T06:22:38+00:00
-**Scraped:** 2026-12-16T17:27:36.549672+00:00
+**Scraped:** 2026-12-17T13:03:12.260347+00:00
 
 REST API v2 for Client
 Manage Netskope Client Configurations programmatically using REST API v2, without signing in to the Netskope UI. Go to
@@ -26840,9 +26853,8 @@ REST API v2 for Client
 ## Netskope Client Golden Release Updates
 **URL:** https://docs.netskope.com/en/netskope-client-golden-release-updates
 **Last Modified:** 2026-12-02T06:00:02+00:00
-**Scraped:** 2026-12-16T17:27:37.652207+00:00
+**Scraped:** 2026-12-17T13:03:13.305026+00:00
 
-Netskope Client Golden Release Updates - Netskope Technical Documentation
 Netskope Client Golden Release Updates
 Current Golden Release:
 144
@@ -26881,8 +26893,9 @@ Netskope Client Golden Release Updates
 ## Netskope Client
 **URL:** https://docs.netskope.com/en/netskope-client
 **Last Modified:** 2025-09-02T16:32:58+00:00
-**Scraped:** 2026-12-16T17:28:36.863663+00:00
+**Scraped:** 2026-12-17T13:04:09.427851+00:00
 
+Netskope Client - Netskope Technical Documentation
 Netskope Client
 Clients and VPN profiles provide the most comprehensive coverage as they can be installed on managed or unmanaged devices to provide visibility and policy enforcement for devices that are both on-premises and off-premises.
 Netskope also provides Device Classification feature that allows you to define rules that function like posture checks on the device and allows you to create and apply policies based on these rules. To learn more, view
@@ -26924,7 +26937,7 @@ Netskope Client
 ## Netskope Golden Client Release Notes Version 90.2.0
 **URL:** https://docs.netskope.com/en/netskope-golden-client-release-notes-version-90-2-0
 **Last Modified:** 2025-08-31T09:59:51+00:00
-**Scraped:** 2026-12-16T17:31:50.584412+00:00
+**Scraped:** 2026-12-17T13:07:13.230103+00:00
 
 Netskope Golden Client Release Notes Version 90.2.0 - Netskope Technical Documentation
 Netskope Golden Client Release Notes Version 90.2.0
@@ -26939,7 +26952,7 @@ Fixed Issues
 ## Streaming Client Release Notes April 1, 2026
 **URL:** https://docs.netskope.com/en/streaming-client-release-notes-april-1-2026
 **Last Modified:** 2026-04-02T11:43:22+00:00
-**Scraped:** 2026-12-16T17:45:58.742508+00:00
+**Scraped:** 2026-12-17T13:20:36.426899+00:00
 
 Streaming Client Release Notes April 1, 2026 - Netskope Technical Documentation
 Streaming Client Release Notes April 1, 2026
@@ -26950,7 +26963,7 @@ Fixed Issues
 ## Streaming Client Release Notes April 1, 2026
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-streaming-client-april-1-2026
 **Last Modified:** 2026-04-02T03:31:35+00:00
-**Scraped:** 2026-12-16T17:45:59.838553+00:00
+**Scraped:** 2026-12-17T13:20:37.472283+00:00
 
 Streaming Client Release Notes April 1, 2026 - Netskope Technical Documentation
 Streaming Client Release Notes April 1, 2026
@@ -26961,8 +26974,9 @@ Fixed Issues
 ## Streaming Client Release Notes April 1, 2026
 **URL:** https://docs.netskope.com/en/fixed-issues-in-streaming-client-april-1-2026
 **Last Modified:** 2026-04-02T03:31:47+00:00
-**Scraped:** 2026-12-16T17:46:00.958660+00:00
+**Scraped:** 2026-12-17T13:20:38.533564+00:00
 
+Streaming Client Release Notes April 1, 2026 - Netskope Technical Documentation
 Streaming Client Release Notes April 1, 2026
 What's New
 Fixed Issues
@@ -26971,7 +26985,7 @@ Fixed Issues
 ## Streaming Client Release Notes May 7, 2026
 **URL:** https://docs.netskope.com/en/fixed-issues-in-streaming-client-may-7-2026
 **Last Modified:** 2026-05-07T06:21:47+00:00
-**Scraped:** 2026-12-16T17:46:49.323441+00:00
+**Scraped:** 2026-12-17T13:21:23.094231+00:00
 
 Streaming Client Release Notes May 7, 2026 - Netskope Technical Documentation
 Streaming Client Release Notes May 7, 2026
@@ -26982,7 +26996,7 @@ Fixed Issues
 ## Streaming Client Release Notes May 7, 2026
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-streaming-client-may-7-2026
 **Last Modified:** 2026-05-07T06:21:59+00:00
-**Scraped:** 2026-12-16T17:46:50.443990+00:00
+**Scraped:** 2026-12-17T13:21:24.156145+00:00
 
 Streaming Client Release Notes May 7, 2026 - Netskope Technical Documentation
 Streaming Client Release Notes May 7, 2026
@@ -26993,7 +27007,7 @@ Fixed Issues
 ## Streaming Client Release Notes May 7, 2026
 **URL:** https://docs.netskope.com/en/streaming-client-release-notes-may-7-2026
 **Last Modified:** 2026-05-07T06:22:13+00:00
-**Scraped:** 2026-12-16T17:46:51.565052+00:00
+**Scraped:** 2026-12-17T13:21:25.214338+00:00
 
 Streaming Client Release Notes May 7, 2026 - Netskope Technical Documentation
 Streaming Client Release Notes May 7, 2026

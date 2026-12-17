@@ -1,14 +1,13 @@
 # Netskope Docs — Sase
-_Generated: 2026-12-16 17:51 UTC_
+_Generated: 2026-12-17 13:26 UTC_
 _Pages: 6_
 
 ---
 ## Borderless SD-WAN
 **URL:** https://docs.netskope.com/en/borderless-sd-wan
 **Last Modified:** 2026-06-02T01:38:20+00:00
-**Scraped:** 2026-12-16T16:52:33.803035+00:00
+**Scraped:** 2026-12-17T12:29:55.742737+00:00
 
-Borderless SD-WAN - Netskope Technical Documentation
 Borderless SD-WAN
 The enterprise perimeter is expanding, with users and devices everywhere, and apps distributed across multiple clouds. While legacy WAN solutions fail to meet the modern enterprise’s requirements, Borderless SD-WAN ensures a secure, high-quality experience—anywhere and to any cloud. It simplifies the steering of traffic to the Netskope Security Cloud, so customers can more rapidly take advantage of Netskope Intelligent SSE.
 For product documentation, see
@@ -23,7 +22,7 @@ Borderless SD-WAN
 ## Netskope IPSec with Aruba EdgeConnect SD-WAN
 **URL:** https://docs.netskope.com/en/netskope-ipsec-with-aruba-edgeconnect-sd-wan
 **Last Modified:** 2025-08-31T01:55:23+00:00
-**Scraped:** 2026-12-16T17:06:23.787929+00:00
+**Scraped:** 2026-12-17T12:43:04.438636+00:00
 
 Netskope IPSec with Aruba EdgeConnect SD-WAN - Netskope Technical Documentation
 Netskope IPSec with Aruba EdgeConnect SD-WAN
@@ -349,8 +348,9 @@ Netskope IPSec with Aruba EdgeConnect SD-WAN
 ## Netskope Borderless WAN Tenant Plugin
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-tenant-plugin
 **Last Modified:** 2026-11-06T23:02:00+00:00
-**Scraped:** 2026-12-16T17:11:35.423793+00:00
+**Scraped:** 2026-12-17T12:48:00.071225+00:00
 
+Netskope Borderless WAN Tenant Plugin - Netskope Technical Documentation
 Netskope Borderless WAN Tenant Plugin
 Release Notes
 1.2.0 (Minimum required CE version 6.1.0)
@@ -750,8 +750,9 @@ Netskope Borderless WAN Tenant Plugin
 ## Netskope Borderless WAN Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-plugin-for-log-shipper
 **Last Modified:** 2026-11-06T23:44:21+00:00
-**Scraped:** 2026-12-16T17:11:36.541023+00:00
+**Scraped:** 2026-12-17T12:48:01.138422+00:00
 
+Netskope Borderless WAN Plugin for Log Shipper - Netskope Technical Documentation
 Netskope Borderless WAN Plugin for Log Shipper
 Release Notes
 1.2.0
@@ -1250,7 +1251,7 @@ Netskope Borderless WAN Plugin for Log Shipper
 ## Netskope One SD-WAN Licensing Terms
 **URL:** https://docs.netskope.com/en/netskope-one-sd-wan-licensing-terms
 **Last Modified:** 2026-08-14T17:15:50+00:00
-**Scraped:** 2026-12-16T17:22:40.603013+00:00
+**Scraped:** 2026-12-17T12:58:28.630444+00:00
 
 Netskope One SD-WAN Licensing Terms - Netskope Technical Documentation
 Netskope One SD-WAN Licensing Terms
@@ -1264,8 +1265,9 @@ Netskope One SD-WAN Licensing Terms
 ## Netskope Borderless WAN Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-plugin-for-risk-exchange
 **Last Modified:** 2026-11-06T04:24:47+00:00
-**Scraped:** 2026-12-16T17:26:46.638844+00:00
+**Scraped:** 2026-12-17T13:02:25.045835+00:00
 
+Netskope Borderless WAN Plugin for Risk Exchange - Netskope Technical Documentation
 Netskope Borderless WAN Plugin for Risk Exchange
 Release Notes
 2.0.0 (Requires minimum Cloud Exchange version 7.0.0 and minimum Netskope BWAN Tenant version 1.2.0)
