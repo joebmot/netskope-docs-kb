@@ -1,12 +1,12 @@
 # Netskope Docs — Casb
-_Generated: 2026-12-18 13:05 UTC_
+_Generated: 2026-12-19 12:34 UTC_
 _Pages: 8_
 
 ---
 ## API (Observe for Managed App Activities)
 **URL:** https://docs.netskope.com/en/api-observe-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:29+00:00
-**Scraped:** 2026-12-18T11:56:00.852592+00:00
+**Scraped:** 2026-12-19T11:26:36.527636+00:00
 
 API (Observe for Managed App Activities) - Netskope Technical Documentation
 API (Observe for Managed App Activities)
@@ -25,7 +25,7 @@ API (Observe for Managed App Activities)
 ## API (Monitor for Managed App Activities)
 **URL:** https://docs.netskope.com/en/api-monitor-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:29+00:00
-**Scraped:** 2026-12-18T11:56:01.930820+00:00
+**Scraped:** 2026-12-19T11:26:37.564205+00:00
 
 API (Monitor for Managed App Activities) - Netskope Technical Documentation
 API (Monitor for Managed App Activities)
@@ -44,7 +44,7 @@ API (Monitor for Managed App Activities)
 ## API Connectors
 **URL:** https://docs.netskope.com/en/api-connectors
 **Last Modified:** 2025-11-04T16:57:54+00:00
-**Scraped:** 2026-12-18T11:56:02.986280+00:00
+**Scraped:** 2026-12-19T11:26:38.615421+00:00
 
 API Connectors - Netskope Technical Documentation
 API Connectors
@@ -59,9 +59,8 @@ API Connectors
 ## CASB API Protection
 **URL:** https://docs.netskope.com/en/casb-api-protection
 **Last Modified:** 2026-01-31T05:39:42+00:00
-**Scraped:** 2026-12-18T11:56:23.143326+00:00
+**Scraped:** 2026-12-19T11:26:58.570476+00:00
 
-CASB API Protection - Netskope Technical Documentation
 CASB API Protection
 What is CASB?
 CASB, or Cloud Access Security Broker, is a security policy enforcement point placed between cloud service providers and their users to ensure security policies and compliance. It helps organizations protect their data by providing visibility, data security, threat protection, and compliance management across cloud services. To learn more:
@@ -81,7 +80,7 @@ CASB API Protection
 ## Remove the Netskope CASB API App from the Zoom Account
 **URL:** https://docs.netskope.com/en/remove-the-netskope-casb-api-app-from-the-zoom-account
 **Last Modified:** 2025-08-31T01:42:34+00:00
-**Scraped:** 2026-12-18T12:05:35.644869+00:00
+**Scraped:** 2026-12-19T11:35:58.200075+00:00
 
 Remove the Netskope CASB API App from the Zoom Account - Netskope Technical Documentation
 Remove the Netskope CASB API App from the Zoom Account
@@ -115,7 +114,7 @@ Remove the Netskope CASB API App from the Zoom Account
 ## Uninstall the Netskope CASB API for Confluence App
 **URL:** https://docs.netskope.com/en/uninstall-the-netskope-casb-api-for-confluence-app
 **Last Modified:** 2025-08-31T01:42:14+00:00
-**Scraped:** 2026-12-18T12:20:30.431651+00:00
+**Scraped:** 2026-12-19T11:50:33.618900+00:00
 
 Uninstall the Netskope CASB API for Confluence App - Netskope Technical Documentation
 Uninstall the Netskope CASB API for Confluence App
@@ -142,7 +141,7 @@ Uninstall the Netskope CASB API for Confluence App
 ## CASB API Usage
 **URL:** https://docs.netskope.com/en/casb-api-billable-user-calculation
 **Last Modified:** 2026-06-12T07:25:57+00:00
-**Scraped:** 2026-12-18T12:33:54.734177+00:00
+**Scraped:** 2026-12-19T12:03:39.829873+00:00
 
 CASB API Usage - Netskope Technical Documentation
 CASB API Usage
@@ -395,9 +394,8 @@ CASB API Usage
 ## CASB API Product Licensing Terms
 **URL:** https://docs.netskope.com/en/casb-api-product-licensing-terms
 **Last Modified:** 2026-10-16T20:33:15+00:00
-**Scraped:** 2026-12-18T12:38:43.772439+00:00
+**Scraped:** 2026-12-19T12:08:22.385409+00:00
 
-CASB API Product Licensing Terms - Netskope Technical Documentation
 CASB API Product Licensing Terms
 Service Description
 CASB API provides out-of-band data protection, threat detection, and user behavioral anomaly detection for sanctioned SaaS applications via direct API integrations.
