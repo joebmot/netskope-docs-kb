@@ -1,12 +1,12 @@
 # Netskope Docs — Firewall
-_Generated: 2026-12-19 12:34 UTC_
+_Generated: 2026-12-20 12:42 UTC_
 _Pages: 12_
 
 ---
 ## Check Firewall Policy
 **URL:** https://docs.netskope.com/en/check-firewall-policy
 **Last Modified:** 2026-08-05T23:04:24+00:00
-**Scraped:** 2026-12-19T11:26:59.606507+00:00
+**Scraped:** 2026-12-20T11:34:33.334039+00:00
 
 Check Firewall Policy - Netskope Technical Documentation
 Check Firewall Policy
@@ -37,7 +37,7 @@ Check Firewall Policy
 ## Cloud Firewall Advanced Analytics Events
 **URL:** https://docs.netskope.com/en/cloud-firewall-advanced-analytics-events
 **Last Modified:** 2026-10-01T09:06:56+00:00
-**Scraped:** 2026-12-19T11:30:19.080709+00:00
+**Scraped:** 2026-12-20T11:37:54.870010+00:00
 
 Cloud Firewall Advanced Analytics Events - Netskope Technical Documentation
 Cloud Firewall Advanced Analytics Events
@@ -85,9 +85,8 @@ Cloud Firewall Advanced Analytics Events
 ## Cloud Firewall Network Events and Alerts
 **URL:** https://docs.netskope.com/en/cloud-firewall-network-events-and-alerts
 **Last Modified:** 2026-10-01T09:06:41+00:00
-**Scraped:** 2026-12-19T11:30:23.268290+00:00
+**Scraped:** 2026-12-20T11:37:59.378573+00:00
 
-Cloud Firewall Network Events and Alerts - Netskope Technical Documentation
 Cloud Firewall Network Events and Alerts
 Network Events log all traffic that is steered to Netskope at the connection level.
 To view Network events, go to
@@ -162,7 +161,7 @@ Cloud Firewall Network Events and Alerts
 ## Configuring Cloud Firewall Steering Exceptions
 **URL:** https://docs.netskope.com/en/configuring-cloud-firewall-steering-exceptions
 **Last Modified:** 2026-12-10T12:14:50+00:00
-**Scraped:** 2026-12-19T11:30:57.910840+00:00
+**Scraped:** 2026-12-20T11:38:34.316902+00:00
 
 Configuring Cloud Firewall Steering Exceptions
 Navigate to
@@ -209,7 +208,7 @@ Configuring Cloud Firewall Steering Exceptions
 ## Creating a Firewall App Definition
 **URL:** https://docs.netskope.com/en/creating-a-firewall-app-definition
 **Last Modified:** 2026-10-01T09:05:53+00:00
-**Scraped:** 2026-12-19T11:31:46.242640+00:00
+**Scraped:** 2026-12-20T11:39:23.293365+00:00
 
 Creating a Firewall App Definition - Netskope Technical Documentation
 Creating a Firewall App Definition
@@ -285,7 +284,7 @@ Creating a Firewall App Definition
 ## Creating a Firewall App Definition
 **URL:** https://docs.netskope.com/en/creating-a-firewall-app-definition-449298
 **Last Modified:** 2025-09-16T06:08:33+00:00
-**Scraped:** 2026-12-19T11:39:05.107983+00:00
+**Scraped:** 2026-12-20T11:46:46.796019+00:00
 
 Creating a Firewall App Definition - Netskope Technical Documentation
 Creating a Firewall App Definition
@@ -344,7 +343,7 @@ Creating a Firewall App Definition
 ## Firewall Settings for DSPM-Hosted Instances
 **URL:** https://docs.netskope.com/en/firewall-settings-for-netskope-dspm-hosted-instances
 **Last Modified:** 2026-08-21T18:10:54+00:00
-**Scraped:** 2026-12-19T11:54:39.653640+00:00
+**Scraped:** 2026-12-20T12:02:31.465551+00:00
 
 Firewall Settings for DSPM-Hosted Instances - Netskope Technical Documentation
 Firewall Settings for DSPM-Hosted Instances
@@ -443,7 +442,7 @@ Firewall Settings for DSPM-Hosted Instances
 ## CCI Cloud Firewall Apps
 **URL:** https://docs.netskope.com/en/cci-cloud-firewall-apps
 **Last Modified:** 2026-10-27T06:59:43+00:00
-**Scraped:** 2026-12-19T11:55:31.672262+00:00
+**Scraped:** 2026-12-20T12:03:24.336274+00:00
 
 CCI Cloud Firewall Apps - Netskope Technical Documentation
 CCI Cloud Firewall Apps
@@ -456,7 +455,7 @@ CCI Cloud Firewall Apps
 ## Mac Native Firewall
 **URL:** https://docs.netskope.com/en/mac-native-firewall
 **Last Modified:** 2026-09-01T17:04:09+00:00
-**Scraped:** 2026-12-19T12:07:34.733634+00:00
+**Scraped:** 2026-12-20T12:15:37.130257+00:00
 
 Mac Native Firewall - Netskope Technical Documentation
 Mac Native Firewall
@@ -506,7 +505,7 @@ Mac Native Firewall
 ## Netskope Client Support in Cloud Firewall
 **URL:** https://docs.netskope.com/en/netskope-client-support-in-cloud-firewall
 **Last Modified:** 2026-12-01T15:56:14+00:00
-**Scraped:** 2026-12-19T12:08:39.165469+00:00
+**Scraped:** 2026-12-20T12:16:42.325298+00:00
 
 Netskope Client Support in Cloud Firewall - Netskope Technical Documentation
 Netskope Client Support in Cloud Firewall
@@ -706,7 +705,7 @@ Netskope Client Support in Cloud Firewall
 ## Windows Defender Firewall
 **URL:** https://docs.netskope.com/en/windows-defender-firewall
 **Last Modified:** 2026-12-01T18:00:32+00:00
-**Scraped:** 2026-12-19T12:11:38.881016+00:00
+**Scraped:** 2026-12-20T12:19:44.460081+00:00
 
 Windows Defender Firewall - Netskope Technical Documentation
 Windows Defender Firewall
@@ -807,7 +806,7 @@ Windows Defender Firewall
 ## Netskope Cloud Firewall
 **URL:** https://docs.netskope.com/en/netskope-cloud-firewall
 **Last Modified:** 2026-01-12T22:43:34+00:00
-**Scraped:** 2026-12-19T12:12:35.909698+00:00
+**Scraped:** 2026-12-20T12:20:42.206304+00:00
 
 Netskope Cloud Firewall - Netskope Technical Documentation
 Netskope Cloud Firewall
