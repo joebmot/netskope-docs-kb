@@ -1,12 +1,12 @@
 # Netskope Docs — Casb
-_Generated: 2026-12-20 12:42 UTC_
+_Generated: 2026-12-21 15:18 UTC_
 _Pages: 8_
 
 ---
 ## API (Observe for Managed App Activities)
 **URL:** https://docs.netskope.com/en/api-observe-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:29+00:00
-**Scraped:** 2026-12-20T11:34:10.038645+00:00
+**Scraped:** 2026-12-21T14:07:02.642204+00:00
 
 API (Observe for Managed App Activities) - Netskope Technical Documentation
 API (Observe for Managed App Activities)
@@ -25,7 +25,7 @@ API (Observe for Managed App Activities)
 ## API (Monitor for Managed App Activities)
 **URL:** https://docs.netskope.com/en/api-monitor-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:29+00:00
-**Scraped:** 2026-12-20T11:34:11.087052+00:00
+**Scraped:** 2026-12-21T14:07:03.692267+00:00
 
 API (Monitor for Managed App Activities) - Netskope Technical Documentation
 API (Monitor for Managed App Activities)
@@ -44,7 +44,7 @@ API (Monitor for Managed App Activities)
 ## API Connectors
 **URL:** https://docs.netskope.com/en/api-connectors
 **Last Modified:** 2025-11-04T16:57:54+00:00
-**Scraped:** 2026-12-20T11:34:12.133936+00:00
+**Scraped:** 2026-12-21T14:07:04.744646+00:00
 
 API Connectors - Netskope Technical Documentation
 API Connectors
@@ -59,7 +59,7 @@ API Connectors
 ## CASB API Protection
 **URL:** https://docs.netskope.com/en/casb-api-protection
 **Last Modified:** 2026-01-31T05:39:42+00:00
-**Scraped:** 2026-12-20T11:34:32.266495+00:00
+**Scraped:** 2026-12-21T14:07:24.909223+00:00
 
 CASB API Protection - Netskope Technical Documentation
 CASB API Protection
@@ -81,7 +81,7 @@ CASB API Protection
 ## Remove the Netskope CASB API App from the Zoom Account
 **URL:** https://docs.netskope.com/en/remove-the-netskope-casb-api-app-from-the-zoom-account
 **Last Modified:** 2025-08-31T01:42:34+00:00
-**Scraped:** 2026-12-20T11:43:37.716509+00:00
+**Scraped:** 2026-12-21T14:16:37.143282+00:00
 
 Remove the Netskope CASB API App from the Zoom Account - Netskope Technical Documentation
 Remove the Netskope CASB API App from the Zoom Account
@@ -115,9 +115,8 @@ Remove the Netskope CASB API App from the Zoom Account
 ## Uninstall the Netskope CASB API for Confluence App
 **URL:** https://docs.netskope.com/en/uninstall-the-netskope-casb-api-for-confluence-app
 **Last Modified:** 2025-08-31T01:42:14+00:00
-**Scraped:** 2026-12-20T11:58:22.743629+00:00
+**Scraped:** 2026-12-21T14:31:30.686650+00:00
 
-Uninstall the Netskope CASB API for Confluence App - Netskope Technical Documentation
 Uninstall the Netskope CASB API for Confluence App
 Proceed with this instruction only if you plan to remove the Netskope-Atlassian Confluence integration.
 If you plan to remove the Netskope-Atlassian Confluence integration, you should remove the ​
@@ -142,7 +141,7 @@ Uninstall the Netskope CASB API for Confluence App
 ## CASB API Usage
 **URL:** https://docs.netskope.com/en/casb-api-billable-user-calculation
 **Last Modified:** 2026-06-12T07:25:57+00:00
-**Scraped:** 2026-12-20T12:11:38.878248+00:00
+**Scraped:** 2026-12-21T14:44:54.982509+00:00
 
 CASB API Usage - Netskope Technical Documentation
 CASB API Usage
@@ -395,7 +394,7 @@ CASB API Usage
 ## CASB API Product Licensing Terms
 **URL:** https://docs.netskope.com/en/casb-api-product-licensing-terms
 **Last Modified:** 2026-10-16T20:33:15+00:00
-**Scraped:** 2026-12-20T12:16:25.436158+00:00
+**Scraped:** 2026-12-21T14:49:42.932908+00:00
 
 CASB API Product Licensing Terms - Netskope Technical Documentation
 CASB API Product Licensing Terms
