@@ -1,14 +1,13 @@
 # Netskope Docs — Sase
-_Generated: 2026-12-21 15:18 UTC_
+_Generated: 2026-12-22 14:37 UTC_
 _Pages: 6_
 
 ---
 ## Borderless SD-WAN
 **URL:** https://docs.netskope.com/en/borderless-sd-wan
 **Last Modified:** 2026-06-02T01:38:20+00:00
-**Scraped:** 2026-12-21T14:19:38.569792+00:00
+**Scraped:** 2026-12-22T13:38:11.174738+00:00
 
-Borderless SD-WAN - Netskope Technical Documentation
 Borderless SD-WAN
 The enterprise perimeter is expanding, with users and devices everywhere, and apps distributed across multiple clouds. While legacy WAN solutions fail to meet the modern enterprise’s requirements, Borderless SD-WAN ensures a secure, high-quality experience—anywhere and to any cloud. It simplifies the steering of traffic to the Netskope Security Cloud, so customers can more rapidly take advantage of Netskope Intelligent SSE.
 For product documentation, see
@@ -23,8 +22,9 @@ Borderless SD-WAN
 ## Netskope IPSec with Aruba EdgeConnect SD-WAN
 **URL:** https://docs.netskope.com/en/netskope-ipsec-with-aruba-edgeconnect-sd-wan
 **Last Modified:** 2025-08-31T01:55:23+00:00
-**Scraped:** 2026-12-21T14:32:54.741119+00:00
+**Scraped:** 2026-12-22T13:52:10.725086+00:00
 
+Netskope IPSec with Aruba EdgeConnect SD-WAN - Netskope Technical Documentation
 Netskope IPSec with Aruba EdgeConnect SD-WAN
 Netskope supports Internet Protocol Security (IPSec) tunnels as a traffic steering method. IPSec VPN tunnels allow you to route web traffic (port 80 and 443) to Netskope using logical tunnel interfaces that terminate to a Netskope IPSec gateway. When you create IPSec tunnels in the Netskope UI, Netskope provides parameters for configuring the tunnels on your router.
 You can integrate Netskope and Aruba EdgeConnect appliances in two ways:
@@ -343,13 +343,12 @@ up – active
 status:
 In this Topic
 Netskope IPSec with Aruba EdgeConnect SD-WAN
-Netskope IPSec with Aruba EdgeConnect SD-WAN - Netskope Technical Documentation
 
 ---
 ## Netskope Borderless WAN Tenant Plugin
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-tenant-plugin
-**Last Modified:** 2026-11-06T23:02:00+00:00
-**Scraped:** 2026-12-21T14:37:54.783491+00:00
+**Last Modified:** 2026-12-21T12:09:31+00:00
+**Scraped:** 2026-12-22T13:57:25.009018+00:00
 
 Netskope Borderless WAN Tenant Plugin
 Release Notes
@@ -749,9 +748,10 @@ Netskope Borderless WAN Tenant Plugin
 ---
 ## Netskope Borderless WAN Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-plugin-for-log-shipper
-**Last Modified:** 2026-11-06T23:44:21+00:00
-**Scraped:** 2026-12-21T14:37:55.852792+00:00
+**Last Modified:** 2026-12-21T12:10:00+00:00
+**Scraped:** 2026-12-22T13:57:26.202615+00:00
 
+Netskope Borderless WAN Plugin for Log Shipper - Netskope Technical Documentation
 Netskope Borderless WAN Plugin for Log Shipper
 Release Notes
 1.2.0
@@ -793,7 +793,6 @@ Secrets Manager
 . To set up Azure Key Vault Secrets Manager, refer to
 Prerequisites for Azure Key Vault Secrets Manager
 .
-Ensure Netskope Borderless WAN (SD-WAN) is enabled and a Borderless WAN tenant is available. If it is unavailable, reach out to Netskope Support to procure the Netskope Borderless WAN portfolio.
 Netskope Borderless WAN Plugin Support
 This plugin is used to fetch Events (Audit, Authentication, Client, Gateway, System) from the
 Monitor > Events
@@ -1251,7 +1250,7 @@ Netskope Borderless WAN Plugin for Log Shipper
 ## Netskope One SD-WAN Licensing Terms
 **URL:** https://docs.netskope.com/en/netskope-one-sd-wan-licensing-terms
 **Last Modified:** 2026-08-14T17:15:50+00:00
-**Scraped:** 2026-12-21T14:48:27.810118+00:00
+**Scraped:** 2026-12-22T14:08:34.902980+00:00
 
 Netskope One SD-WAN Licensing Terms - Netskope Technical Documentation
 Netskope One SD-WAN Licensing Terms
@@ -1264,8 +1263,8 @@ Netskope One SD-WAN Licensing Terms
 ---
 ## Netskope Borderless WAN Plugin for Risk Exchange
 **URL:** https://docs.netskope.com/en/netskope-borderless-wan-plugin-for-risk-exchange
-**Last Modified:** 2026-11-06T04:24:47+00:00
-**Scraped:** 2026-12-21T14:52:23.151853+00:00
+**Last Modified:** 2026-12-21T12:09:44+00:00
+**Scraped:** 2026-12-22T14:12:41.516624+00:00
 
 Netskope Borderless WAN Plugin for Risk Exchange
 Release Notes
