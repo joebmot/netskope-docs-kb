@@ -1,14 +1,13 @@
 # Netskope Docs — Ztna
-_Generated: 2026-12-24 14:21 UTC_
+_Generated: 2026-12-25 14:12 UTC_
 _Pages: 108_
 
 ---
 ## Deploy the Netskope Client for Netskope Private Access
 **URL:** https://docs.netskope.com/en/deploy-the-netskope-client-for-netskope-private-access
 **Last Modified:** 2026-05-26T21:44:42+00:00
-**Scraped:** 2026-12-24T13:16:27.384474+00:00
+**Scraped:** 2026-12-25T13:05:50.049764+00:00
 
-Deploy the Netskope Client for Netskope Private Access - Netskope Technical Documentation
 Deploy the Netskope Client for Netskope Private Access
 Netskope Private Access recommends that the Netskope Client to be installed on a
 Windows
@@ -48,7 +47,7 @@ Deploy the Netskope Client for Netskope Private Access
 ## Install the Client for Private Access
 **URL:** https://docs.netskope.com/en/install-the-client-for-private-access
 **Last Modified:** 2026-08-31T17:36:25+00:00
-**Scraped:** 2026-12-24T13:18:00.837565+00:00
+**Scraped:** 2026-12-25T13:07:27.905540+00:00
 
 Install the Client for Private Access - Netskope Technical Documentation
 Install the Client for Private Access
@@ -74,7 +73,7 @@ Install the Client for Private Access
 ## Netskope Private Access for Microsoft Active Directory Domain Services
 **URL:** https://docs.netskope.com/en/netskope-private-access-for-microsoft-active-directory-domain-services
 **Last Modified:** 2026-03-03T02:37:43+00:00
-**Scraped:** 2026-12-24T13:18:56.466904+00:00
+**Scraped:** 2026-12-25T13:08:25.251484+00:00
 
 Netskope Private Access for Microsoft Active Directory Domain Services - Netskope Technical Documentation
 Netskope Private Access for Microsoft Active Directory Domain Services
@@ -239,7 +238,7 @@ Netskope Private Access for Microsoft Active Directory Domain Services
 ## Netskope Private Access for SMB and DFS Services
 **URL:** https://docs.netskope.com/en/netskope-private-access-for-smb-and-dfs-services
 **Last Modified:** 2026-01-24T01:02:36+00:00
-**Scraped:** 2026-12-24T13:18:57.536503+00:00
+**Scraped:** 2026-12-25T13:08:26.366868+00:00
 
 Netskope Private Access for SMB and DFS Services - Netskope Technical Documentation
 Netskope Private Access for SMB and DFS Services
@@ -331,7 +330,7 @@ Netskope Private Access for SMB and DFS Services
 ## Private Access Best Practices
 **URL:** https://docs.netskope.com/en/private-access-best-practices
 **Last Modified:** 2026-10-14T22:00:17+00:00
-**Scraped:** 2026-12-24T13:19:48.673347+00:00
+**Scraped:** 2026-12-25T13:09:18.692603+00:00
 
 Private Access Best Practices
 Consider these best practices when using Netskope Private Access.
@@ -497,9 +496,8 @@ Private Access Best Practices
 ## Private Access Troubleshooting
 **URL:** https://docs.netskope.com/en/private-access-troubleshooting
 **Last Modified:** 2026-03-24T00:06:56+00:00
-**Scraped:** 2026-12-24T13:19:49.746536+00:00
+**Scraped:** 2026-12-25T13:09:19.796100+00:00
 
-Private Access Troubleshooting - Netskope Technical Documentation
 Private Access Troubleshooting
 This document is designed to help troubleshoot issues with end-users connecting to private applications using Netskope Private Access (NPA). NPA is a Zero Trust Network Access connection that is a secure alternative to traditional VPNs.
 This guide assumes that you have:
@@ -525,8 +523,9 @@ Private Access Troubleshooting
 ## Private Access REST APIs
 **URL:** https://docs.netskope.com/en/private-access-rest-apis
 **Last Modified:** 2026-01-22T22:07:06+00:00
-**Scraped:** 2026-12-24T13:19:50.869935+00:00
+**Scraped:** 2026-12-25T13:09:20.929133+00:00
 
+Private Access REST APIs - Netskope Technical Documentation
 Private Access REST APIs
 This topic explains how to use the new REST API v2 pages in the Netskope UI for Private Access Publishers and Private Apps.
 Netskope REST APIs use an auth token to make authorized calls to the API. Netskope REST APIs provide access to resources via URI paths. The token must be used in every REST API call for the tenant. The token can be created for use with specified APIs in the Netskope UI by going to
@@ -1305,7 +1304,7 @@ Private Access REST APIs
 ## Private Access FAQs
 **URL:** https://docs.netskope.com/en/private-access-faqs
 **Last Modified:** 2026-11-10T15:13:47+00:00
-**Scraped:** 2026-12-24T13:19:51.966284+00:00
+**Scraped:** 2026-12-25T13:09:22.047174+00:00
 
 Private Access FAQs - Netskope Technical Documentation
 Private Access FAQs
@@ -1582,7 +1581,7 @@ Private Access FAQs
 ## Source IP Anchoring for an IdP with Netskope Private Access
 **URL:** https://docs.netskope.com/en/source-ip-anchoring-for-an-idp-with-netskope-private-access
 **Last Modified:** 2026-01-27T00:34:15+00:00
-**Scraped:** 2026-12-24T13:21:14.635007+00:00
+**Scraped:** 2026-12-25T13:10:47.887423+00:00
 
 Source IP Anchoring for an IdP with Netskope Private Access - Netskope Technical Documentation
 Source IP Anchoring for an IdP with Netskope Private Access
@@ -1652,8 +1651,9 @@ Source IP Anchoring for an IdP with Netskope Private Access
 ## View Private Access Status for Devices
 **URL:** https://docs.netskope.com/en/view-private-access-status-for-devices
 **Last Modified:** 2026-03-03T01:35:40+00:00
-**Scraped:** 2026-12-24T13:22:33.796330+00:00
+**Scraped:** 2026-12-25T13:12:08.213149+00:00
 
+View Private Access Status for Devices - Netskope Technical Documentation
 View Private Access Status for Devices
 After the Netskope Client is installed and enabled on devices, you can check the status of each device.
 Go to
@@ -1672,7 +1672,7 @@ View Private Access Status for Devices
 ## What Do the Private Access Device Status Types Mean?
 **URL:** https://docs.netskope.com/en/what-do-the-private-access-device-status-types-mean
 **Last Modified:** 2026-03-03T02:28:39+00:00
-**Scraped:** 2026-12-24T13:22:56.574831+00:00
+**Scraped:** 2026-12-25T13:12:32.228827+00:00
 
 What Do the Private Access Device Status Types Mean? - Netskope Technical Documentation
 What Do the Private Access Device Status Types Mean?
@@ -1694,7 +1694,7 @@ What Do the Private Access Device Status Types Mean?
 ## Windows Autopilot with Private Access Prelogon
 **URL:** https://docs.netskope.com/en/windows-autopilot-with-private-access-prelogon
 **Last Modified:** 2026-01-16T00:46:36+00:00
-**Scraped:** 2026-12-24T13:23:03.119483+00:00
+**Scraped:** 2026-12-25T13:12:38.924645+00:00
 
 Windows Autopilot with Private Access Prelogon - Netskope Technical Documentation
 Windows Autopilot with Private Access Prelogon
@@ -1825,7 +1825,7 @@ Windows Autopilot with Private Access Prelogon
 ## ZTNA Policy Best Practices for Session 0 (VDI Tunnel User)
 **URL:** https://docs.netskope.com/en/ztna-policy-best-practices-for-session-0-vdi-tunnel-user
 **Last Modified:** 2025-08-31T01:45:44+00:00
-**Scraped:** 2026-12-24T13:40:45.099577+00:00
+**Scraped:** 2026-12-25T13:30:48.516289+00:00
 
 ZTNA Policy Best Practices for Session 0 (VDI Tunnel User) - Netskope Technical Documentation
 ZTNA Policy Best Practices for Session 0 (VDI Tunnel User)
@@ -1970,7 +1970,7 @@ ZTNA Policy Best Practices for Session 0 (VDI Tunnel User)
 ## Citrix VDI Considerations for Netskope Private Access (NPA)
 **URL:** https://docs.netskope.com/en/citrix-vdi-considerations-for-netskope-private-access-npa
 **Last Modified:** 2026-04-15T01:28:32+00:00
-**Scraped:** 2026-12-24T13:50:17.966107+00:00
+**Scraped:** 2026-12-25T13:40:39.046735+00:00
 
 Citrix VDI Considerations for Netskope Private Access (NPA) - Netskope Technical Documentation
 Citrix VDI Considerations for Netskope Private Access (NPA)
@@ -2283,7 +2283,7 @@ Citrix VDI Considerations for Netskope Private Access (NPA)
 ## Configure Privileged Remote Access
 **URL:** https://docs.netskope.com/en/private-access-pra
 **Last Modified:** 2026-11-02T22:41:52+00:00
-**Scraped:** 2026-12-24T13:50:58.568427+00:00
+**Scraped:** 2026-12-25T13:41:20.458897+00:00
 
 Configure Privileged Remote Access
 Privileged Remote Access (PRA) gives administrators and 3rd-parties clientless, browser-based access to your internal RDP and SSH systems, with every session recorded and every credential vaulted. Benefits include:
@@ -2454,15 +2454,15 @@ Configure Privileged Remote Access
 ## Private Access AIOps Agent - Netskope Technical Documentation
 **URL:** https://docs.netskope.com/en/private-access-aiops-agent
 **Last Modified:** 2026-07-24T19:38:36+00:00
-**Scraped:** 2026-12-24T13:52:16.838591+00:00
+**Scraped:** 2026-12-25T13:42:42.174867+00:00
 
-Private Access AIOps Agent - Netskope Technical Documentation
+
 
 ---
 ## Private Access AIOps Agent
 **URL:** https://docs.netskope.com/en/private-access-ai-ops-agent
 **Last Modified:** 2026-09-02T22:01:40+00:00
-**Scraped:** 2026-12-24T13:52:22.481799+00:00
+**Scraped:** 2026-12-25T13:42:47.853412+00:00
 
 Private Access AIOps Agent
 The Private Access AIOps Agent:
@@ -2643,7 +2643,7 @@ Private Access AIOps Agent
 ## Netskope One Private Access Licensing Terms
 **URL:** https://docs.netskope.com/en/netskope-one-private-access-licensing-terms
 **Last Modified:** 2026-10-28T01:13:54+00:00
-**Scraped:** 2026-12-24T13:52:35.580875+00:00
+**Scraped:** 2026-12-25T13:43:01.392260+00:00
 
 Netskope One Private Access Licensing Terms - Netskope Technical Documentation
 Netskope One Private Access Licensing Terms
@@ -2703,8 +2703,9 @@ Netskope One Private Access Licensing Terms
 ## Private Access (NPA) Integration
 **URL:** https://docs.netskope.com/en/private-access-npa-integration
 **Last Modified:** 2026-12-10T01:42:24+00:00
-**Scraped:** 2026-12-24T13:57:57.414374+00:00
+**Scraped:** 2026-12-25T13:48:32.197177+00:00
 
+Private Access (NPA) Integration - Netskope Technical Documentation
 Private Access (NPA) Integration
 The Enterprise Browser provides clientless access to private applications through integration with Netskope Private Access (NPA). Users can access internal web applications directly through the Enterprise Browser without requiring a VPN or the Netskope Client. Administrators configure private application access through NPA policies, and the Enterprise Browser enforces the same Browser Protection Policies on private applications as it does on SaaS and web traffic.
 Configuring Enterprise Browser and Private Access Integration
@@ -2870,8 +2871,9 @@ Private Access (NPA) Integration
 ## Netskope Private Access
 **URL:** https://docs.netskope.com/en/netskope-private-access
 **Last Modified:** 2025-11-04T21:46:41+00:00
-**Scraped:** 2026-12-24T13:58:30.260205+00:00
+**Scraped:** 2026-12-25T13:49:06.457664+00:00
 
+Netskope Private Access - Netskope Technical Documentation
 Netskope Private Access
 Netskope Private Access (NPA) offers a comprehensive solution that combines classic Zero Trust Network Access (ZTNA) for user-to-application flows with Layer 3 (L3) access for client-to-client and server-to-client interactions. This dual approach ensures secure, seamless, least-privileged access to applications, whether hosted in the cloud or on-premises, and supports workflows requiring direct communication like file sharing, remote desktop, and specialized applications.
 By replacing legacy VPNs with a modern Zero Trust framework, Netskope Private Access enhances security with granular, context-aware controls, simplifies operations, and delivers comprehensive access coverage across all scenarios.
@@ -3010,7 +3012,7 @@ Netskope Private Access
 ## Netskope Private Access Publisher Release Notes Version 1.4.6431
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-1-4-6431
 **Last Modified:** 2025-08-31T02:03:16+00:00
-**Scraped:** 2026-12-24T14:02:01.161624+00:00
+**Scraped:** 2026-12-25T13:52:42.881326+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6431 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6431
@@ -3025,7 +3027,7 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6526
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-1-4-6526
 **Last Modified:** 2025-08-31T02:03:12+00:00
-**Scraped:** 2026-12-24T14:02:03.333489+00:00
+**Scraped:** 2026-12-25T13:52:45.132790+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6526 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6526
@@ -3039,7 +3041,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 1.4.6620
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-1-4-6620
 **Last Modified:** 2025-08-31T02:03:10+00:00
-**Scraped:** 2026-12-24T14:02:04.408731+00:00
+**Scraped:** 2026-12-25T13:52:46.242934+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6620 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6620
@@ -3052,7 +3054,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 102.0.0.7784
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-102-0-0-7784
 **Last Modified:** 2025-08-31T02:02:47+00:00
-**Scraped:** 2026-12-24T14:02:05.484674+00:00
+**Scraped:** 2026-12-25T13:52:47.357821+00:00
 
 Netskope Private Access Publisher Release Notes Version 102.0.0.7784 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 102.0.0.7784
@@ -3066,7 +3068,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 101.0.0.7619
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-101-0-0-7619
 **Last Modified:** 2025-08-31T02:02:51+00:00
-**Scraped:** 2026-12-24T14:02:06.579891+00:00
+**Scraped:** 2026-12-25T13:52:48.461417+00:00
 
 Netskope Private Access Publisher Release Notes Version 101.0.0.7619 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 101.0.0.7619
@@ -3079,7 +3081,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 1.4.6715
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-1-4-6715
 **Last Modified:** 2025-08-31T02:03:08+00:00
-**Scraped:** 2026-12-24T14:02:07.707349+00:00
+**Scraped:** 2026-12-25T13:52:49.570287+00:00
 
 Netskope Private Access Publisher Release Notes Version 1.4.6715 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 1.4.6715
@@ -3092,7 +3094,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 105.0.0.8080
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-105-0-0-8080
 **Last Modified:** 2025-08-31T02:02:32+00:00
-**Scraped:** 2026-12-24T14:02:08.801155+00:00
+**Scraped:** 2026-12-25T13:52:50.698526+00:00
 
 Netskope Private Access Publisher Release Notes Version 105.0.0.8080 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 105.0.0.8080
@@ -3106,7 +3108,7 @@ Since this version includes minor bug fixes and enhancements, the release notes 
 ## Netskope Private Access Publisher Release Notes Version 104.0.0.7933
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-104-0-0-7933
 **Last Modified:** 2025-08-31T02:02:36+00:00
-**Scraped:** 2026-12-24T14:02:09.906427+00:00
+**Scraped:** 2026-12-25T13:52:51.807639+00:00
 
 Netskope Private Access Publisher Release Notes Version 104.0.0.7933 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 104.0.0.7933
@@ -3120,7 +3122,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 103.0.0.7843
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-103-0-0-7843
 **Last Modified:** 2025-08-31T02:02:41+00:00
-**Scraped:** 2026-12-24T14:02:10.970794+00:00
+**Scraped:** 2026-12-25T13:52:52.911606+00:00
 
 Netskope Private Access Publisher Release Notes Version 103.0.0.7843 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 103.0.0.7843
@@ -3134,7 +3136,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 94.0.0.6867
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-94-0-0-6867
 **Last Modified:** 2025-08-31T02:03:00+00:00
-**Scraped:** 2026-12-24T14:02:12.039294+00:00
+**Scraped:** 2026-12-25T13:52:54.015102+00:00
 
 Netskope Private Access Publisher Release Notes Version 94.0.0.6867 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 94.0.0.6867
@@ -3148,8 +3150,9 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 95.0.0.7066
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-95-0-0-7066
 **Last Modified:** 2025-08-31T02:03:05+00:00
-**Scraped:** 2026-12-24T14:02:13.112657+00:00
+**Scraped:** 2026-12-25T13:52:55.125299+00:00
 
+Netskope Private Access Publisher Release Notes Version 95.0.0.7066 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 95.0.0.7066
 Document Version: 1.0
 Software Version: 95.0.0.7066
@@ -3160,7 +3163,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 97.0.0.7294
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-97-0-0-7294
 **Last Modified:** 2025-08-31T02:03:03+00:00
-**Scraped:** 2026-12-24T14:02:14.199362+00:00
+**Scraped:** 2026-12-25T13:52:56.230221+00:00
 
 Netskope Private Access Publisher Release Notes Version 97.0.0.7294 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 97.0.0.7294
@@ -3173,7 +3176,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 96.0.0.7170
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-96-0-0-7170
 **Last Modified:** 2025-08-31T02:03:07+00:00
-**Scraped:** 2026-12-24T14:02:15.293226+00:00
+**Scraped:** 2026-12-25T13:52:57.335198+00:00
 
 Netskope Private Access Publisher Release Notes Version 96.0.0.7170 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 96.0.0.7170
@@ -3186,7 +3189,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 98.1.0.7432
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-98-1-0-7432
 **Last Modified:** 2025-08-31T02:02:57+00:00
-**Scraped:** 2026-12-24T14:02:16.393543+00:00
+**Scraped:** 2026-12-25T13:52:58.442328+00:00
 
 Netskope Private Access Publisher Release Notes Version 98.1.0.7432 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 98.1.0.7432
@@ -3199,7 +3202,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 98.0.0.7378
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-98-0-0-7378
 **Last Modified:** 2025-08-31T02:03:02+00:00
-**Scraped:** 2026-12-24T14:02:17.458962+00:00
+**Scraped:** 2026-12-25T13:52:59.570354+00:00
 
 Netskope Private Access Publisher Release Notes Version 98.0.0.7378 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 98.0.0.7378
@@ -3212,7 +3215,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 99.0.0.7505
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-99-0-0-7505
 **Last Modified:** 2025-08-31T02:02:54+00:00
-**Scraped:** 2026-12-24T14:02:18.560535+00:00
+**Scraped:** 2026-12-25T13:53:00.675726+00:00
 
 Netskope Private Access Publisher Release Notes Version 99.0.0.7505 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 99.0.0.7505
@@ -3225,7 +3228,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 106.0.0.8102
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-106-0-0-8102
 **Last Modified:** 2025-08-31T02:02:56+00:00
-**Scraped:** 2026-12-24T14:04:36.740221+00:00
+**Scraped:** 2026-12-25T13:55:21.858031+00:00
 
 Netskope Private Access Publisher Release Notes Version 106.0.0.8102 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 106.0.0.8102
@@ -3239,7 +3242,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 107.0.0.8134
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-107-0-0-8134
 **Last Modified:** 2025-08-31T02:02:52+00:00
-**Scraped:** 2026-12-24T14:04:58.899346+00:00
+**Scraped:** 2026-12-25T13:55:44.494755+00:00
 
 Netskope Private Access Publisher Release Notes Version 107.0.0.8134 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 107.0.0.8134
@@ -3253,7 +3256,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 108.0.0.8181
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-108-0-0-8181
 **Last Modified:** 2025-08-31T02:02:49+00:00
-**Scraped:** 2026-12-24T14:05:15.164326+00:00
+**Scraped:** 2026-12-25T13:56:01.283209+00:00
 
 Netskope Private Access Publisher Release Notes Version 108.0.0.8181 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 108.0.0.8181
@@ -3267,9 +3270,8 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 110.0.0.8301
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-110-0-0-11012023
 **Last Modified:** 2025-08-31T02:02:43+00:00
-**Scraped:** 2026-12-24T14:05:49.377873+00:00
+**Scraped:** 2026-12-25T13:56:35.905816+00:00
 
-Netskope Private Access Publisher Release Notes Version 110.0.0.8301 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 110.0.0.8301
 Document Version: 1.0
 Software Version:  110.0.0.8301
@@ -3283,7 +3285,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 112.0.0.8440
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-112-0-0-8440
 **Last Modified:** 2025-08-31T02:02:35+00:00
-**Scraped:** 2026-12-24T14:06:32.390001+00:00
+**Scraped:** 2026-12-25T13:57:20.015600+00:00
 
 Netskope Private Access Publisher Release Notes Version 112.0.0.8440 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 112.0.0.8440
@@ -3299,7 +3301,7 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 113.0.0.8462
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-113-0-0-8462
 **Last Modified:** 2025-08-31T02:02:31+00:00
-**Scraped:** 2026-12-24T14:06:43.299889+00:00
+**Scraped:** 2026-12-25T13:57:31.154278+00:00
 
 Netskope Private Access Publisher Release Notes Version 113.0.0.8462 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 113.0.0.8462
@@ -3315,7 +3317,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 114.0.0 (Skip release)
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-114-0-0-skip-release
 **Last Modified:** 2025-08-31T02:02:30+00:00
-**Scraped:** 2026-12-24T14:07:02.182690+00:00
+**Scraped:** 2026-12-25T13:57:50.427555+00:00
 
 Netskope Private Access Publisher Release Notes Version 114.0.0 (Skip release) - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 114.0.0 (Skip release)
@@ -3327,9 +3329,8 @@ as the latest release.
 ## Netskope Private Access Publisher Release Notes Version 115.0.0.8634
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-115-0-0-8634
 **Last Modified:** 2025-08-31T02:02:29+00:00
-**Scraped:** 2026-12-24T14:07:16.403000+00:00
+**Scraped:** 2026-12-25T13:58:04.979108+00:00
 
-Netskope Private Access Publisher Release Notes Version 115.0.0.8634 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 115.0.0.8634
 Document Version: 1.0
 Software Version: 115.0.0.8634
@@ -3343,9 +3344,8 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 116.0.0.8665
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-116-0-0-8665
 **Last Modified:** 2025-08-31T02:02:26+00:00
-**Scraped:** 2026-12-24T14:07:35.942852+00:00
+**Scraped:** 2026-12-25T13:58:24.962595+00:00
 
-Netskope Private Access Publisher Release Notes Version 116.0.0.8665 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 116.0.0.8665
 Document Version: 1.0
 Software Version: 116.0.0.8665
@@ -3353,12 +3353,13 @@ Supported Publisher Versions: 116.0.0.8665, 115.0.0.8634, 113.0.0.8462
 General Availability Date: June 10, 2024
 Release Notes Publishing Date: June 10, 2024
 What's New
+Netskope Private Access Publisher Release Notes Version 116.0.0.8665 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 117.0.0.8690
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-117-0-0-8690
 **Last Modified:** 2025-08-31T02:02:25+00:00
-**Scraped:** 2026-12-24T14:07:54.769688+00:00
+**Scraped:** 2026-12-25T13:58:44.352556+00:00
 
 Netskope Private Access Publisher Release Notes Version 117.0.0.8690
 Document Version: 1.0
@@ -3369,14 +3370,14 @@ Supported Publisher Versions:
 General Availability Date: July 10, 2024
 Release Notes Publishing Date: July 10, 2024
 What's New
+Netskope Private Access Publisher Release Notes Version 117.0.0.8690 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 118.0.0.8741
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-118-0-0-8741
 **Last Modified:** 2025-08-31T02:02:23+00:00
-**Scraped:** 2026-12-24T14:08:20.882314+00:00
+**Scraped:** 2026-12-25T13:59:11.166825+00:00
 
-Netskope Private Access Publisher Release Notes Version 118.0.0.8741 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 118.0.0.8741
 Document Version: 1.0
 Software Version: 118.0.0.8741
@@ -3385,14 +3386,14 @@ General Availability Date: August 19, 2024
 Release Notes Publishing Date: August 19, 2024
 What's New
 Fixed Issues
+Netskope Private Access Publisher Release Notes Version 118.0.0.8741 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 119.0.0.8846
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-119-0-0-8846
 **Last Modified:** 2025-08-31T02:02:21+00:00
-**Scraped:** 2026-12-24T14:08:36.141439+00:00
+**Scraped:** 2026-12-25T13:59:26.981784+00:00
 
-Netskope Private Access Publisher Release Notes Version 119.0.0.8846 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 119.0.0.8846
 Document Version: 1.0
 Software Version: 119.0.0.8846
@@ -3401,14 +3402,14 @@ General Availability Date: September 9, 2024
 Release Notes Publishing Date: September 9, 2024
 What's New
 Fixed Issues
+Netskope Private Access Publisher Release Notes Version 119.0.0.8846 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 120.0.0.8869
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-120-0-0-8869
 **Last Modified:** 2025-08-31T02:02:18+00:00
-**Scraped:** 2026-12-24T14:08:50.665495+00:00
+**Scraped:** 2026-12-25T13:59:41.802698+00:00
 
-Netskope Private Access Publisher Release Notes Version 120.0.0.8869 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 120.0.0.8869
 Document Version: 1.0
 Software Version:
@@ -3419,14 +3420,14 @@ Supported Publisher Versions:
 General Availability Date: October 9, 2024
 Release Notes Publishing Date: October 9, 2024
 What's New
+Netskope Private Access Publisher Release Notes Version 120.0.0.8869 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 121.0.0.8953
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-121-0-0-8953
 **Last Modified:** 2025-08-31T02:02:17+00:00
-**Scraped:** 2026-12-24T14:09:11.423757+00:00
+**Scraped:** 2026-12-25T14:00:03.323893+00:00
 
-Netskope Private Access Publisher Release Notes Version 121.0.0.8953 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 121.0.0.8953
 Document Version: 1.0
 Software Version:
@@ -3438,14 +3439,14 @@ Supported Publisher Versions:
 General Availability Date: November 11, 2024
 Release Notes Publishing Date: November 11, 2024
 What's New
+Netskope Private Access Publisher Release Notes Version 121.0.0.8953 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 122.0.0.9124
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-122-0-0-9124
 **Last Modified:** 2025-08-31T02:02:15+00:00
-**Scraped:** 2026-12-24T14:09:24.634160+00:00
+**Scraped:** 2026-12-25T14:00:16.672615+00:00
 
-Netskope Private Access Publisher Release Notes Version 122.0.0.9124 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 122.0.0.9124
 Document Version: 1.0
 Software Version:
@@ -3457,14 +3458,14 @@ Supported Publisher Versions:
 General Availability Date: December 9, 2024
 Release Notes Publishing Date: December 9, 2024
 What's New
+Netskope Private Access Publisher Release Notes Version 122.0.0.9124 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 123.0.0.9194
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-123-0-0-9194
 **Last Modified:** 2025-08-31T02:02:13+00:00
-**Scraped:** 2026-12-24T14:10:32.701813+00:00
+**Scraped:** 2026-12-25T14:01:26.456892+00:00
 
-Netskope Private Access Publisher Release Notes Version 123.0.0.9194 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 123.0.0.9194
 Document Version: 1.0
 Software Version:
@@ -3476,14 +3477,14 @@ Supported Publisher Versions:
 General Availability Date: February 10, 2025
 Release Notes Publishing Date: February 10, 2025
 What's New
+Netskope Private Access Publisher Release Notes Version 123.0.0.9194 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 124.0.0.9304
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-124-0-0-9304
 **Last Modified:** 2025-08-31T02:02:12+00:00
-**Scraped:** 2026-12-24T14:10:43.581914+00:00
+**Scraped:** 2026-12-25T14:01:37.562520+00:00
 
-Netskope Private Access Publisher Release Notes Version 124.0.0.9304 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 124.0.0.9304
 Document Version: 1.0
 Software Version: 124.0.0.9304
@@ -3493,14 +3494,14 @@ Supported Publisher Versions: 124.0.0.9304,
 General Availability Date: March 14, 2025
 Release Notes Publishing Date: March 14, 2025
 What's New
+Netskope Private Access Publisher Release Notes Version 124.0.0.9304 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 124.1.0.9370
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-124-1-0-9370
 **Last Modified:** 2025-08-31T02:02:10+00:00
-**Scraped:** 2026-12-24T14:10:48.990472+00:00
+**Scraped:** 2026-12-25T14:01:43.127284+00:00
 
-Netskope Private Access Publisher Release Notes Version 124.1.0.9370 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 124.1.0.9370
 Document Version: 1.0
 Software Version: 124.1.0.9370
@@ -3515,9 +3516,8 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 125.0.0.9474
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-125-0-0-9474
 **Last Modified:** 2025-08-31T02:02:08+00:00
-**Scraped:** 2026-12-24T14:11:10.964001+00:00
+**Scraped:** 2026-12-25T14:02:05.711626+00:00
 
-Netskope Private Access Publisher Release Notes Version 125.0.0.9474 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 125.0.0.9474
 Document Version: 1.0
 Software Version: 125.0.0.9474
@@ -3531,9 +3531,8 @@ Known Issues
 ## Netskope Private Access Publisher Release Notes Version 126.0.0.9487
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-126-0-0-9487
 **Last Modified:** 2025-08-31T02:02:05+00:00
-**Scraped:** 2026-12-24T14:11:22.934146+00:00
+**Scraped:** 2026-12-25T14:02:18.070948+00:00
 
-Netskope Private Access Publisher Release Notes Version 126.0.0.9487 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 126.0.0.9487
 Document Version: 1.0
 Software Version: 126.0.0.9487
@@ -3546,7 +3545,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 128.0.0.9857
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-128-0-0-9857
 **Last Modified:** 2025-08-31T02:02:03+00:00
-**Scraped:** 2026-12-24T14:12:05.406828+00:00
+**Scraped:** 2026-12-25T14:03:02.210485+00:00
 
 Netskope Private Access Publisher Release Notes Version 128.0.0.9857 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 128.0.0.9857
@@ -3561,7 +3560,7 @@ What's New
 ## Netskope Private Access Publisher Release Notes Version 129.0.0.10054
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-129-0-0-10054
 **Last Modified:** 2025-08-31T02:02:01+00:00
-**Scraped:** 2026-12-24T14:12:26.311851+00:00
+**Scraped:** 2026-12-25T14:03:23.456510+00:00
 
 Netskope Private Access Publisher Release Notes Version 129.0.0.10054
 Netskope Private Access Publisher Release Notes Version
@@ -3573,14 +3572,14 @@ General Availability Date: August 12, 2025
 Release Notes Publishing Date: August 12, 2025
 What's New
 Fixed Issues
+Netskope Private Access Publisher Release Notes Version 129.0.0.10054 - Netskope Technical Documentation
 
 ---
 ## Netskope One Private Access Publisher Release Notes Version 130.0.0.10218
 **URL:** https://docs.netskope.com/en/netskope-one-private-access-publisher-release-notes-version-130-0-0-10218
 **Last Modified:** 2025-09-08T20:25:45+00:00
-**Scraped:** 2026-12-24T14:12:50.261827+00:00
+**Scraped:** 2026-12-25T14:03:48.452979+00:00
 
-Netskope One Private Access Publisher Release Notes Version 130.0.0.10218 - Netskope Technical Documentation
 Netskope One Private Access Publisher Release Notes Version 130.0.0.10218
 Netskope Private Access Publisher Release Notes Version
 130.0.0.10218
@@ -3591,12 +3590,13 @@ General Availability Date: September 8, 2025
 Release Notes Publishing Date: September 8, 2025
 What's New
 Fixed Issues
+Netskope One Private Access Publisher Release Notes Version 130.0.0.10218 - Netskope Technical Documentation
 
 ---
 ## Netskope One Private Access Publisher Release Notes Version 130.0.0.10218
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-one-private-access-publisher-version-130-0-0-10218
 **Last Modified:** 2025-09-08T20:39:46+00:00
-**Scraped:** 2026-12-24T14:12:51.361081+00:00
+**Scraped:** 2026-12-25T14:03:49.566635+00:00
 
 Netskope One Private Access Publisher Release Notes Version 130.0.0.10218 - Netskope Technical Documentation
 Netskope One Private Access Publisher Release Notes Version 130.0.0.10218
@@ -3614,7 +3614,7 @@ Fixed Issues
 ## Netskope One Private Access Publisher Release Notes Version 130.0.0.10218
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-one-private-access-publisher-version-130-0-0-10218
 **Last Modified:** 2025-09-08T20:26:07+00:00
-**Scraped:** 2026-12-24T14:12:52.426308+00:00
+**Scraped:** 2026-12-25T14:03:50.673855+00:00
 
 Netskope One Private Access Publisher Release Notes Version 130.0.0.10218 - Netskope Technical Documentation
 Netskope One Private Access Publisher Release Notes Version 130.0.0.10218
@@ -3632,7 +3632,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 131.0.0
 **URL:** https://docs.netskope.com/en/netskope-one-private-access-release-notes-version-131-0-0
 **Last Modified:** 2025-12-05T02:34:22+00:00
-**Scraped:** 2026-12-24T14:13:09.860354+00:00
+**Scraped:** 2026-12-25T14:04:08.721502+00:00
 
 Netskope Private Access Release Notes Version 131.0.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 131.0.0
@@ -3753,7 +3753,7 @@ NPA Local Broker now supports a pre-built Ubuntu 22.04 image in Hyper-V (VHDX) f
 ## Netskope Private Access Release Notes Version 132.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-132-0
 **Last Modified:** 2025-12-05T01:38:50+00:00
-**Scraped:** 2026-12-24T14:13:51.523879+00:00
+**Scraped:** 2026-12-25T14:04:51.434799+00:00
 
 Netskope Private Access Release Notes Version 132.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 132.0
@@ -3774,9 +3774,8 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 132.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-132-0
 **Last Modified:** 2025-12-05T20:47:48+00:00
-**Scraped:** 2026-12-24T14:13:52.599896+00:00
+**Scraped:** 2026-12-25T14:04:52.543549+00:00
 
-Netskope Private Access Release Notes Version 132.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 132.0
 Published on: December 4, 2025
 We are excited to announce our Netskope Private Access release updates! Find the latest features, issues fixed, and other updates in this release for Netskope Private Access below.
@@ -3790,12 +3789,13 @@ Product Change Notification
 .
 What's New
 Fixed Issues
+Netskope Private Access Release Notes Version 132.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 132.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-132-0
 **Last Modified:** 2025-12-05T20:49:17+00:00
-**Scraped:** 2026-12-24T14:13:53.690538+00:00
+**Scraped:** 2026-12-25T14:04:53.651846+00:00
 
 Netskope Private Access Release Notes Version 132.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 132.0
@@ -3816,7 +3816,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 133.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-133-0
 **Last Modified:** 2025-12-10T05:07:46+00:00
-**Scraped:** 2026-12-24T14:13:57.014411+00:00
+**Scraped:** 2026-12-25T14:04:56.997327+00:00
 
 Netskope Private Access Release Notes Version 133.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 133.0
@@ -3829,20 +3829,20 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 133.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-133-0
 **Last Modified:** 2026-03-31T00:38:37+00:00
-**Scraped:** 2026-12-24T14:13:58.118384+00:00
+**Scraped:** 2026-12-25T14:04:58.103314+00:00
 
-Netskope Private Access Release Notes Version 133.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 133.0
 Published on: December 10, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
 What's New
 Fixed Issues
+Netskope Private Access Release Notes Version 133.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 133.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-133-0
 **Last Modified:** 2026-02-09T23:55:30+00:00
-**Scraped:** 2026-12-24T14:13:59.205754+00:00
+**Scraped:** 2026-12-25T14:04:59.207895+00:00
 
 Netskope Private Access Release Notes Version 133.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 133.0
@@ -3855,9 +3855,8 @@ Fixed Issues
 ## Netskope Private Access Publisher Release Notes Version 134.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-publisher-release-notes-version-134-0
 **Last Modified:** 2026-02-10T03:57:42+00:00
-**Scraped:** 2026-12-24T14:14:41.003201+00:00
+**Scraped:** 2026-12-25T14:05:41.675989+00:00
 
-Netskope Private Access Publisher Release Notes Version 134.0 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 134.0
 Published on: February 10, 2025
 We are excited to announce our release updates! Get the latest features, issues fixed, and other updates in this release.
@@ -3865,12 +3864,13 @@ What's New
 Fixed Issues
 Known Issues
 Deprecated
+Netskope Private Access Publisher Release Notes Version 134.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Publisher Release Notes Version 134.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-134-0
 **Last Modified:** 2026-05-18T21:29:54+00:00
-**Scraped:** 2026-12-24T14:14:42.113276+00:00
+**Scraped:** 2026-12-25T14:05:42.785608+00:00
 
 Netskope Private Access Publisher Release Notes Version 134.0 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 134.0
@@ -3885,7 +3885,7 @@ Deprecated
 ## Netskope Private Access Publisher Release Notes Version 134.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-134-0
 **Last Modified:** 2026-05-18T21:30:16+00:00
-**Scraped:** 2026-12-24T14:14:43.177817+00:00
+**Scraped:** 2026-12-25T14:05:43.895097+00:00
 
 Netskope Private Access Publisher Release Notes Version 134.0 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 134.0
@@ -3900,7 +3900,7 @@ Deprecated
 ## Netskope Private Access Publisher Release Notes Version 134.0
 **URL:** https://docs.netskope.com/en/known-issues-in-netskope-private-access-version-134-0
 **Last Modified:** 2026-02-10T18:30:34+00:00
-**Scraped:** 2026-12-24T14:14:44.275000+00:00
+**Scraped:** 2026-12-25T14:05:45.122945+00:00
 
 Netskope Private Access Publisher Release Notes Version 134.0 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 134.0
@@ -3915,7 +3915,7 @@ Deprecated
 ## Netskope Private Access Publisher Release Notes Version 134.0
 **URL:** https://docs.netskope.com/en/deprecated-features-in-netskope-private-access-version-134-0
 **Last Modified:** 2026-02-10T03:56:29+00:00
-**Scraped:** 2026-12-24T14:14:45.386885+00:00
+**Scraped:** 2026-12-25T14:05:46.231177+00:00
 
 Netskope Private Access Publisher Release Notes Version 134.0 - Netskope Technical Documentation
 Netskope Private Access Publisher Release Notes Version 134.0
@@ -3930,7 +3930,7 @@ Deprecated
 ## Netskope Private Access Release Notes Version 135.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-135-0
 **Last Modified:** 2026-03-11T18:29:07+00:00
-**Scraped:** 2026-12-24T14:15:13.677977+00:00
+**Scraped:** 2026-12-25T14:06:16.012120+00:00
 
 Netskope Private Access Release Notes Version 135.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 135.0
@@ -3942,7 +3942,7 @@ What's New
 ## Netskope Private Access Release Notes Version 135.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-135-0
 **Last Modified:** 2026-03-11T18:27:39+00:00
-**Scraped:** 2026-12-24T14:15:14.742383+00:00
+**Scraped:** 2026-12-25T14:06:17.119435+00:00
 
 Netskope Private Access Release Notes Version 135.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 135.0
@@ -3954,7 +3954,7 @@ What's New
 ## Netskope Private Access Release Notes Version 136.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-136-0
 **Last Modified:** 2026-04-17T21:57:18+00:00
-**Scraped:** 2026-12-24T14:15:48.456321+00:00
+**Scraped:** 2026-12-25T14:06:52.148156+00:00
 
 Netskope Private Access Release Notes Version 136.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 136.0
@@ -3967,7 +3967,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 136.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-136-0
 **Last Modified:** 2026-07-02T20:51:06+00:00
-**Scraped:** 2026-12-24T14:15:49.558726+00:00
+**Scraped:** 2026-12-25T14:06:53.259984+00:00
 
 Netskope Private Access Release Notes Version 136.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 136.0
@@ -3980,7 +3980,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 136.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-136-0
 **Last Modified:** 2026-05-18T21:31:38+00:00
-**Scraped:** 2026-12-24T14:15:50.633199+00:00
+**Scraped:** 2026-12-25T14:06:54.367540+00:00
 
 Netskope Private Access Release Notes Version 136.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 136.0
@@ -3993,7 +3993,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 137.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-137-0
 **Last Modified:** 2026-05-14T19:34:44+00:00
-**Scraped:** 2026-12-24T14:16:34.331606+00:00
+**Scraped:** 2026-12-25T14:07:39.277600+00:00
 
 Netskope Private Access Release Notes Version 137.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 137.0
@@ -4007,7 +4007,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 137.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-137-0
 **Last Modified:** 2026-06-16T00:04:24+00:00
-**Scraped:** 2026-12-24T14:16:35.398923+00:00
+**Scraped:** 2026-12-25T14:07:40.390190+00:00
 
 Netskope Private Access Release Notes Version 137.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 137.0
@@ -4021,7 +4021,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 137.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-137-0
 **Last Modified:** 2026-05-14T19:35:17+00:00
-**Scraped:** 2026-12-24T14:16:36.473848+00:00
+**Scraped:** 2026-12-25T14:07:41.501443+00:00
 
 Netskope Private Access Release Notes Version 137.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 137.0
@@ -4035,7 +4035,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 137.0
 **URL:** https://docs.netskope.com/en/known-issues-in-netskope-private-access-version-137-0
 **Last Modified:** 2026-06-01T23:05:14+00:00
-**Scraped:** 2026-12-24T14:16:37.539046+00:00
+**Scraped:** 2026-12-25T14:07:42.609042+00:00
 
 Netskope Private Access Release Notes Version 137.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 137.0
@@ -4049,8 +4049,9 @@ Known Issues
 ## Netskope Private Access Release Notes Version 138.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-138-0
 **Last Modified:** 2026-06-16T02:30:21+00:00
-**Scraped:** 2026-12-24T14:17:04.769560+00:00
+**Scraped:** 2026-12-25T14:08:10.905114+00:00
 
+Netskope Private Access Release Notes Version 138.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 138.0
 Published on: June 16, 2026
 We are excited to announce our release updates! Here are the latest features, issues fixed, and other updates in this release.
@@ -4061,21 +4062,21 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 138.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-138-0
 **Last Modified:** 2026-08-24T19:12:06+00:00
-**Scraped:** 2026-12-24T14:17:05.855448+00:00
+**Scraped:** 2026-12-25T14:08:12.019600+00:00
 
 Netskope Private Access Release Notes Version 138.0
 Published on: June 16, 2026
 We are excited to announce our release updates! Here are the latest features, issues fixed, and other updates in this release.
 What's New
 Fixed Issues
+Netskope Private Access Release Notes Version 138.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 138.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-138-0
 **Last Modified:** 2026-06-17T20:26:15+00:00
-**Scraped:** 2026-12-24T14:17:06.998852+00:00
+**Scraped:** 2026-12-25T14:08:13.137662+00:00
 
-Netskope Private Access Release Notes Version 138.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 138.0
 Published on: June 16, 2026
 We are excited to announce our release updates! Here are the latest features, issues fixed, and other updates in this release.
@@ -4086,9 +4087,8 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 139.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-139-0
 **Last Modified:** 2026-08-18T08:29:43+00:00
-**Scraped:** 2026-12-24T14:17:34.479202+00:00
+**Scraped:** 2026-12-25T14:08:41.194647+00:00
 
-Netskope Private Access Release Notes Version 139.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 139.0
 Published on: July 16, 2026
 We are excited to announce our release updates! Here are the latest features, fixed issues, and other updates in this release.
@@ -4100,21 +4100,21 @@ Known Issues
 ## Netskope Private Access Release Notes Version 139.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-139-0
 **Last Modified:** 2026-07-16T18:40:56+00:00
-**Scraped:** 2026-12-24T14:17:35.552638+00:00
+**Scraped:** 2026-12-25T14:08:42.306569+00:00
 
-Netskope Private Access Release Notes Version 139.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 139.0
 Published on: July 16, 2026
 We are excited to announce our release updates! Here are the latest features, fixed issues, and other updates in this release.
 What's New
 Fixed Issues
 Known Issues
+Netskope Private Access Release Notes Version 139.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 139.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-139-0
 **Last Modified:** 2026-07-16T18:41:10+00:00
-**Scraped:** 2026-12-24T14:17:36.645624+00:00
+**Scraped:** 2026-12-25T14:08:43.416714+00:00
 
 Netskope Private Access Release Notes Version 139.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 139.0
@@ -4128,7 +4128,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 139.0
 **URL:** https://docs.netskope.com/en/known-issues-in-netskope-private-access-version-139-0
 **Last Modified:** 2026-07-16T18:41:30+00:00
-**Scraped:** 2026-12-24T14:17:37.768645+00:00
+**Scraped:** 2026-12-25T14:08:44.525669+00:00
 
 Netskope Private Access Release Notes Version 139.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 139.0
@@ -4142,7 +4142,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 140.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-140-0
 **Last Modified:** 2026-08-18T08:49:12+00:00
-**Scraped:** 2026-12-24T14:18:14.568313+00:00
+**Scraped:** 2026-12-25T14:09:21.991796+00:00
 
 Netskope Private Access Release Notes Version 140.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.0
@@ -4155,20 +4155,20 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 140.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-140-0
 **Last Modified:** 2026-08-25T01:47:51+00:00
-**Scraped:** 2026-12-24T14:18:15.945899+00:00
+**Scraped:** 2026-12-25T14:09:23.101688+00:00
 
-Netskope Private Access Release Notes Version 140.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.0
 Published on: August 18, 2026
 We are excited to announce our release updates! Here are the latest features, fixed issues, and other updates in this release.
 What's New
 Fixed Issues
+Netskope Private Access Release Notes Version 140.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 140.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-140-0
 **Last Modified:** 2026-08-18T08:53:08+00:00
-**Scraped:** 2026-12-24T14:18:17.056408+00:00
+**Scraped:** 2026-12-25T14:09:24.216951+00:00
 
 Netskope Private Access Release Notes Version 140.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.0
@@ -4181,7 +4181,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 140.1
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-140-1
 **Last Modified:** 2026-10-06T03:28:04+00:00
-**Scraped:** 2026-12-24T14:18:35.616710+00:00
+**Scraped:** 2026-12-25T14:09:43.405622+00:00
 
 Netskope Private Access Release Notes Version 140.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.1
@@ -4195,21 +4195,21 @@ Known Issues
 ## Netskope Private Access Release Notes Version 140.1
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-140-1
 **Last Modified:** 2026-10-06T04:08:44+00:00
-**Scraped:** 2026-12-24T14:18:36.731427+00:00
+**Scraped:** 2026-12-25T14:09:44.525172+00:00
 
-Netskope Private Access Release Notes Version 140.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.1
 Published on: September 7, 2026
 We are excited to announce our release updates! Here are the latest features, fixed issues, and other updates in this release.
 What's New
 Fixed Issues
 Known Issues
+Netskope Private Access Release Notes Version 140.1 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 140.1
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-140-1
 **Last Modified:** 2026-09-16T21:05:39+00:00
-**Scraped:** 2026-12-24T14:18:37.797775+00:00
+**Scraped:** 2026-12-25T14:09:45.630247+00:00
 
 Netskope Private Access Release Notes Version 140.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.1
@@ -4223,7 +4223,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 140.1
 **URL:** https://docs.netskope.com/en/known-issues-in-netskope-private-access-140-1
 **Last Modified:** 2026-09-08T19:08:53+00:00
-**Scraped:** 2026-12-24T14:18:38.871616+00:00
+**Scraped:** 2026-12-25T14:09:46.739616+00:00
 
 Netskope Private Access Release Notes Version 140.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 140.1
@@ -4237,7 +4237,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 138.1
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-138-1
 **Last Modified:** 2026-09-16T21:08:21+00:00
-**Scraped:** 2026-12-24T14:18:53.172284+00:00
+**Scraped:** 2026-12-25T14:10:01.690674+00:00
 
 Netskope Private Access Release Notes Version 138.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 138.1
@@ -4249,7 +4249,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 138.1
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-138-1
 **Last Modified:** 2026-09-17T19:23:37+00:00
-**Scraped:** 2026-12-24T14:18:54.258576+00:00
+**Scraped:** 2026-12-25T14:10:02.798550+00:00
 
 Netskope Private Access Release Notes Version 138.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 138.1
@@ -4261,7 +4261,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 139.1
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-139-1
 **Last Modified:** 2026-09-16T21:10:23+00:00
-**Scraped:** 2026-12-24T14:18:55.370894+00:00
+**Scraped:** 2026-12-25T14:10:03.904420+00:00
 
 Netskope Private Access Release Notes Version 139.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 139.1
@@ -4273,7 +4273,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 139.1
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-139-1
 **Last Modified:** 2026-09-17T19:23:43+00:00
-**Scraped:** 2026-12-24T14:18:56.461280+00:00
+**Scraped:** 2026-12-25T14:10:05.009299+00:00
 
 Netskope Private Access Release Notes Version 139.1 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 139.1
@@ -4285,7 +4285,7 @@ Fixed Issues
 ## Netskope Private Access Release Notes Version 142.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-142-0
 **Last Modified:** 2026-10-13T20:30:34+00:00
-**Scraped:** 2026-12-24T14:19:17.479834+00:00
+**Scraped:** 2026-12-25T14:10:27.648842+00:00
 
 Netskope Private Access Release Notes Version 142.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 142.0
@@ -4299,7 +4299,21 @@ Known Issues
 ## Netskope Private Access Release Notes Version 142.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-version-142-0
 **Last Modified:** 2026-10-15T23:33:46+00:00
-**Scraped:** 2026-12-24T14:19:18.546664+00:00
+**Scraped:** 2026-12-25T14:10:28.756178+00:00
+
+Netskope Private Access Release Notes Version 142.0
+Published on: October 13, 2026
+We are excited to announce our release updates! Here are the latest features, fixed issues, and known issues in this release.
+What's New
+Fixed Issues
+Known Issues
+Netskope Private Access Release Notes Version 142.0 - Netskope Technical Documentation
+
+---
+## Netskope Private Access Release Notes Version 142.0
+**URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-142-0
+**Last Modified:** 2026-10-13T20:31:19+00:00
+**Scraped:** 2026-12-25T14:10:29.864158+00:00
 
 Netskope Private Access Release Notes Version 142.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 142.0
@@ -4311,22 +4325,9 @@ Known Issues
 
 ---
 ## Netskope Private Access Release Notes Version 142.0
-**URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-version-142-0
-**Last Modified:** 2026-10-13T20:31:19+00:00
-**Scraped:** 2026-12-24T14:19:19.611977+00:00
-
-Netskope Private Access Release Notes Version 142.0
-Published on: October 13, 2026
-We are excited to announce our release updates! Here are the latest features, fixed issues, and known issues in this release.
-What's New
-Fixed Issues
-Known Issues
-
----
-## Netskope Private Access Release Notes Version 142.0
 **URL:** https://docs.netskope.com/en/known-issues-in-netskope-private-access-version-142-0
 **Last Modified:** 2026-10-13T20:31:33+00:00
-**Scraped:** 2026-12-24T14:19:20.703938+00:00
+**Scraped:** 2026-12-25T14:10:30.979732+00:00
 
 Netskope Private Access Release Notes Version 142.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 142.0
@@ -4340,9 +4341,8 @@ Known Issues
 ## Netskope Private Access Release Notes Version 143.0
 **URL:** https://docs.netskope.com/en/netskope-private-access-release-notes-version-143-0
 **Last Modified:** 2026-11-10T23:19:21+00:00
-**Scraped:** 2026-12-24T14:20:03.400437+00:00
+**Scraped:** 2026-12-25T14:11:14.865725+00:00
 
-Netskope Private Access Release Notes Version 143.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 143.0
 Published on: November 11, 2026
 We are excited to announce our release updates! Here are the latest features, fixed issues, and known issues in this release.
@@ -4354,21 +4354,21 @@ Known Issues
 ## Netskope Private Access Release Notes Version 143.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-netskope-private-access-143-0
 **Last Modified:** 2026-11-11T04:44:13+00:00
-**Scraped:** 2026-12-24T14:20:04.487599+00:00
+**Scraped:** 2026-12-25T14:11:15.974174+00:00
 
-Netskope Private Access Release Notes Version 143.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 143.0
 Published on: November 11, 2026
 We are excited to announce our release updates! Here are the latest features, fixed issues, and known issues in this release.
 What's New
 Fixed Issues
 Known Issues
+Netskope Private Access Release Notes Version 143.0 - Netskope Technical Documentation
 
 ---
 ## Netskope Private Access Release Notes Version 143.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-netskope-private-access-143-0
 **Last Modified:** 2026-11-10T23:19:52+00:00
-**Scraped:** 2026-12-24T14:20:05.595225+00:00
+**Scraped:** 2026-12-25T14:11:17.087543+00:00
 
 Netskope Private Access Release Notes Version 143.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 143.0
@@ -4382,7 +4382,7 @@ Known Issues
 ## Netskope Private Access Release Notes Version 143.0
 **URL:** https://docs.netskope.com/en/known-issues-in-netskope-private-access-143-0
 **Last Modified:** 2026-11-10T23:20:03+00:00
-**Scraped:** 2026-12-24T14:20:06.680463+00:00
+**Scraped:** 2026-12-25T14:11:18.198180+00:00
 
 Netskope Private Access Release Notes Version 143.0 - Netskope Technical Documentation
 Netskope Private Access Release Notes Version 143.0
