@@ -1,13 +1,14 @@
 # Netskope Docs — Dlp
-_Generated: 2026-12-28 16:38 UTC_
+_Generated: 2026-12-29 15:41 UTC_
 _Pages: 94_
 
 ---
 ## Award-Winning DLP Features
 **URL:** https://docs.netskope.com/en/award-winning-dlp-features
 **Last Modified:** 2025-08-31T01:51:00+00:00
-**Scraped:** 2026-12-28T15:29:28.699692+00:00
+**Scraped:** 2026-12-29T14:29:17.102016+00:00
 
+Award-Winning DLP Features - Netskope Technical Documentation
 Award-Winning DLP Features
 Feature
 Description
@@ -28,7 +29,7 @@ Award-Winning DLP Features
 ## Create a DLP policy to search an entire data repository and apply predefined labels per Enterprise data classification rules
 **URL:** https://docs.netskope.com/en/create-a-dlp-policy-to-search-an-entire-data-repository-and-apply-predefined-labels-per-enterprise-data-classification-rules
 **Last Modified:** 2025-09-01T12:58:18+00:00
-**Scraped:** 2026-12-28T15:29:43.487211+00:00
+**Scraped:** 2026-12-29T14:29:32.381107+00:00
 
 Create a DLP policy to search an entire data repository and apply predefined labels per Enterprise data classification rules - Netskope Technical Documentation
 Create a DLP policy to search an entire data repository and apply predefined labels per Enterprise data classification rules
@@ -55,8 +56,9 @@ Create a DLP policy to search an entire data repository and apply predefined lab
 ## Create DLP policies for sensitive data for a specific OU from a user and provide user coaching
 **URL:** https://docs.netskope.com/en/create-dlp-policies-for-sensitive-data-for-a-specific-ou-from-a-user-and-provide-user-coaching
 **Last Modified:** 2025-08-31T01:51:05+00:00
-**Scraped:** 2026-12-28T15:29:58.603132+00:00
+**Scraped:** 2026-12-29T14:29:47.959102+00:00
 
+Create DLP policies for sensitive data for a specific OU from a user and provide user coaching - Netskope Technical Documentation
 Create DLP policies for sensitive data for a specific OU from a user and provide user coaching
 Learn how to create a DLP policy using Real-time protection policies –
 Creating a policy
@@ -72,7 +74,7 @@ Create DLP policies for sensitive data for a specific OU from a user and provide
 ## DLP – Protect state for Managed App Activities
 **URL:** https://docs.netskope.com/en/dlp-protect-state-for-managed-app-activities
 **Last Modified:** 2025-09-01T13:11:30+00:00
-**Scraped:** 2026-12-28T15:30:04.974868+00:00
+**Scraped:** 2026-12-29T14:29:54.551151+00:00
 
 DLP – Protect state for Managed App Activities - Netskope Technical Documentation
 DLP – Protect state for Managed App Activities
@@ -89,9 +91,8 @@ DLP – Protect state for Managed App Activities
 ## DLP Scans on AWS Accounts
 **URL:** https://docs.netskope.com/en/dlp-scans-on-aws-accounts
 **Last Modified:** 2025-08-31T01:51:11+00:00
-**Scraped:** 2026-12-28T15:30:08.143386+00:00
+**Scraped:** 2026-12-29T14:29:58.032484+00:00
 
-DLP Scans on AWS Accounts - Netskope Technical Documentation
 DLP Scans on AWS Accounts
 To perform a DLP scan on AWS/Azure/GCP accounts, ensure that DLP profiles are included in the policies. To create a DLP policy:
 Navigate to
@@ -105,12 +106,13 @@ Select the specific instance to which the desired DLP profile has to be applied.
 Apply the DLP profile.
 In this Topic
 DLP Scans on AWS Accounts
+DLP Scans on AWS Accounts - Netskope Technical Documentation
 
 ---
 ## DLP Scans on AWS, Azure, and GCP Accounts
 **URL:** https://docs.netskope.com/en/dlp-scans-on-cloud-saas
 **Last Modified:** 2026-06-25T19:32:43+00:00
-**Scraped:** 2026-12-28T15:30:09.200002+00:00
+**Scraped:** 2026-12-29T14:29:59.135853+00:00
 
 DLP Scans on AWS, Azure, and GCP Accounts - Netskope Technical Documentation
 DLP Scans on AWS, Azure, and GCP Accounts
@@ -133,7 +135,7 @@ DLP Scans on AWS, Azure, and GCP Accounts
 ## DLP Scans on Azure Accounts
 **URL:** https://docs.netskope.com/en/dlp-scans-on-azure-accounts
 **Last Modified:** 2025-08-31T01:51:11+00:00
-**Scraped:** 2026-12-28T15:30:12.362812+00:00
+**Scraped:** 2026-12-29T14:30:02.433357+00:00
 
 DLP Scans on Azure Accounts - Netskope Technical Documentation
 DLP Scans on Azure Accounts
@@ -154,7 +156,7 @@ DLP Scans on Azure Accounts
 ## Create a Custom DLP Profile
 **URL:** https://docs.netskope.com/en/create-a-custom-dlp-profile
 **Last Modified:** 2026-06-25T19:19:21+00:00
-**Scraped:** 2026-12-28T15:33:53.806665+00:00
+**Scraped:** 2026-12-29T14:33:54.365813+00:00
 
 Create a Custom DLP Profile
 Creating a DLP profile involves selecting a file profile and then providing a DLP rule, content classification, or fingerprint rule.
@@ -204,14 +206,14 @@ Cloning allows you to create new DLP profiles from existing DLP profiles. When y
 To clone a predefined or custom profile, on the DLP Profiles page click the menu icon (three dots) and then click the clone icon.
 In this Topic
 Create a Custom DLP Profile
+Create a Custom DLP Profile - Netskope Technical Documentation
 
 ---
 ## Create a Custom DLP Rule
 **URL:** https://docs.netskope.com/en/creating-a-custom-dlp-rule
 **Last Modified:** 2026-06-25T19:14:26+00:00
-**Scraped:** 2026-12-28T15:34:21.631983+00:00
+**Scraped:** 2026-12-29T14:34:22.877935+00:00
 
-Create a Custom DLP Rule - Netskope Technical Documentation
 Create a Custom DLP Rule
 Creating a DLP rule involves selecting predefined data identifiers, creating a new custom data identifier, validating the identifier against a data set, fine-tuning the rule, setting the scan options, and defining the severity threshold.
 You can create a new DLP rule or clone an existing rule. When you clone a predefined or custom DLP rule, the data identifiers and settings are copied and displayed in the Create Rule dialog box.
@@ -232,33 +234,7 @@ Create a Custom DLP Rule
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-117716
 **Last Modified:** 2025-08-31T01:40:51+00:00
-**Scraped:** 2026-12-28T15:35:10.696996+00:00
-
-DLP
-This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
-Note
-API Data Protection now supports scanning files up to 128 MB for DLP and threat protection. The default file size is 32 MB. Contact Netskope support or your sales representative to configure a larger file size for your tenant. A few points to consider before enabling this enhancement:
-With larger files, there may be an increased end to end latency for policy processing.
-Plan for a increase in forensic/quarantine/legal hold data store size.
-The encrypt policy action does not currently support larger than 32MB files. The action will therefore not work on files larger than 32MB.
-To use a data loss prevention (DLP) profile, select
-DLP
-and click
-Select Profile
-. Search for a DLP profile or choose one from the list, which includes both predefined and custom profiles. After selecting a DLP profile, click
-Save
-.
-When finished, click
-Next
-.
-In this Topic
-DLP
-
----
-## DLP
-**URL:** https://docs.netskope.com/en/dlp-117840
-**Last Modified:** 2025-09-01T12:30:42+00:00
-**Scraped:** 2026-12-28T15:35:11.749436+00:00
+**Scraped:** 2026-12-29T14:35:14.779504+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -283,9 +259,36 @@ DLP
 
 ---
 ## DLP
+**URL:** https://docs.netskope.com/en/dlp-117840
+**Last Modified:** 2025-09-01T12:30:42+00:00
+**Scraped:** 2026-12-29T14:35:16.103825+00:00
+
+DLP
+This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
+Note
+API Data Protection now supports scanning files up to 128 MB for DLP and threat protection. The default file size is 32 MB. Contact Netskope support or your sales representative to configure a larger file size for your tenant. A few points to consider before enabling this enhancement:
+With larger files, there may be an increased end to end latency for policy processing.
+Plan for a increase in forensic/quarantine/legal hold data store size.
+The encrypt policy action does not currently support larger than 32MB files. The action will therefore not work on files larger than 32MB.
+To use a data loss prevention (DLP) profile, select
+DLP
+and click
+Select Profile
+. Search for a DLP profile or choose one from the list, which includes both predefined and custom profiles. After selecting a DLP profile, click
+Save
+.
+When finished, click
+Next
+.
+In this Topic
+DLP
+DLP - Netskope Technical Documentation
+
+---
+## DLP
 **URL:** https://docs.netskope.com/en/dlp-117929
 **Last Modified:** 2025-09-01T12:33:25+00:00
-**Scraped:** 2026-12-28T15:35:14.912730+00:00
+**Scraped:** 2026-12-29T14:35:19.401196+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -312,9 +315,8 @@ DLP
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-117863
 **Last Modified:** 2025-09-01T12:34:08+00:00
-**Scraped:** 2026-12-28T15:35:15.965924+00:00
+**Scraped:** 2026-12-29T14:35:20.487515+00:00
 
-DLP - Netskope Technical Documentation
 DLP
 This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
 Note
@@ -336,12 +338,13 @@ Note
 Enabling DLP will evaluate files only. All structured data will be ignored for this policy. To evaluate all structured data, disable DLP.
 In this Topic
 DLP
+DLP - Netskope Technical Documentation
 
 ---
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-117951
 **Last Modified:** 2025-09-01T12:32:07+00:00
-**Scraped:** 2026-12-28T15:35:17.016882+00:00
+**Scraped:** 2026-12-29T14:35:21.574389+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -368,9 +371,8 @@ DLP
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-117885
 **Last Modified:** 2025-09-01T12:30:47+00:00
-**Scraped:** 2026-12-28T15:35:18.070228+00:00
+**Scraped:** 2026-12-29T14:35:22.654857+00:00
 
-DLP - Netskope Technical Documentation
 DLP
 This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
 Note
@@ -390,12 +392,13 @@ Next
 .
 In this Topic
 DLP
+DLP - Netskope Technical Documentation
 
 ---
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-117983
 **Last Modified:** 2025-09-01T12:31:42+00:00
-**Scraped:** 2026-12-28T15:35:19.126741+00:00
+**Scraped:** 2026-12-29T14:35:23.746556+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -424,9 +427,8 @@ DLP
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-118036
 **Last Modified:** 2025-09-01T12:31:11+00:00
-**Scraped:** 2026-12-28T15:35:20.177924+00:00
+**Scraped:** 2026-12-29T14:35:24.835974+00:00
 
-DLP - Netskope Technical Documentation
 DLP
 This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
 Note
@@ -446,12 +448,13 @@ Next
 .
 In this Topic
 DLP
+DLP - Netskope Technical Documentation
 
 ---
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-118130
 **Last Modified:** 2025-09-01T12:31:15+00:00
-**Scraped:** 2026-12-28T15:35:21.237904+00:00
+**Scraped:** 2026-12-29T14:35:25.945557+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -480,7 +483,7 @@ DLP
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-118108
 **Last Modified:** 2025-09-01T12:32:12+00:00
-**Scraped:** 2026-12-28T15:35:22.313701+00:00
+**Scraped:** 2026-12-29T14:35:27.044416+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -507,7 +510,7 @@ DLP
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-120387
 **Last Modified:** 2025-09-01T12:31:20+00:00
-**Scraped:** 2026-12-28T15:35:23.371716+00:00
+**Scraped:** 2026-12-29T14:35:28.133127+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -534,9 +537,8 @@ DLP
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-118083
 **Last Modified:** 2025-09-01T12:31:46+00:00
-**Scraped:** 2026-12-28T15:35:24.424565+00:00
+**Scraped:** 2026-12-29T14:35:29.213338+00:00
 
-DLP - Netskope Technical Documentation
 DLP
 This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
 Note
@@ -556,14 +558,14 @@ Next
 .
 In this Topic
 DLP
+DLP - Netskope Technical Documentation
 
 ---
 ## DLP Profiles
 **URL:** https://docs.netskope.com/en/dlp-profiles
 **Last Modified:** 2026-06-25T17:36:59+00:00
-**Scraped:** 2026-12-28T15:35:25.477224+00:00
+**Scraped:** 2026-12-29T14:35:30.350822+00:00
 
-DLP Profiles - Netskope Technical Documentation
 DLP Profiles
 A DLP profile is a collection of predefined or custom DLP rules, classifiers, and custom fingerprint rules. If any of the rules or classifiers match the content, then the DLP profile flags the content as a policy violation. Using predefined profiles let you start evaluating loss of critical data in the cloud immediately. Creating new DLP profiles and rules enables you to refine custom methods of prevention. For insight about building custom DLP profiles and rules, see
 DLP Best Practices Runbook
@@ -605,9 +607,8 @@ DLP Profiles
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp
 **Last Modified:** 2025-09-01T12:30:37+00:00
-**Scraped:** 2026-12-28T15:35:26.537270+00:00
+**Scraped:** 2026-12-29T14:35:31.450053+00:00
 
-DLP - Netskope Technical Documentation
 DLP
 This section of the API Data Protection Policy page specifies the type of DLP profile that triggers a policy violation.
 Note
@@ -628,12 +629,13 @@ Next
 .
 In this Topic
 DLP
+DLP - Netskope Technical Documentation
 
 ---
 ## DLP Rules
 **URL:** https://docs.netskope.com/en/dlp-rules
 **Last Modified:** 2026-06-25T19:22:14+00:00
-**Scraped:** 2026-12-28T15:35:27.603948+00:00
+**Scraped:** 2026-12-29T14:35:32.529234+00:00
 
 DLP Rules
 DLP rules can contain one or more of these elements:
@@ -684,21 +686,20 @@ DLP Rules
 ## Edit a Custom DLP Profile
 **URL:** https://docs.netskope.com/en/edit-a-custom-dlp-profile
 **Last Modified:** 2026-10-19T11:01:08+00:00
-**Scraped:** 2026-12-28T15:35:28.666249+00:00
+**Scraped:** 2026-12-29T14:35:33.613669+00:00
 
-Edit a Custom DLP Profile - Netskope Technical Documentation
 Edit a Custom DLP Profile
 The custom DLP profiles are listed on the DLP Profiles page. Click on the custom DLP profile to edit the profile. Follow the screens to edit the profile.
 In this Topic
 Edit a Custom DLP Profile
+Edit a Custom DLP Profile - Netskope Technical Documentation
 
 ---
 ## Endpoint Data Loss Prevention
 **URL:** https://docs.netskope.com/en/endpoint-data-loss-prevention
 **Last Modified:** 2026-11-17T20:17:52+00:00
-**Scraped:** 2026-12-28T15:35:49.903024+00:00
+**Scraped:** 2026-12-29T14:35:56.326508+00:00
 
-Endpoint Data Loss Prevention - Netskope Technical Documentation
 Endpoint Data Loss Prevention
 Contact your Sales Representative to enable this feature for your account.
 Netskope Endpoint Data Loss Prevention (Endpoint DLP) provides data protection at the endpoint by utilizing Netskope’s cloud DLP capabilities. You can use Endpoint DLP to monitor and govern USB storage devices and printers connected to your endpoint. Endpoint DLP is an optional add-on capability to the Netskope Client and does not require deploying and managing a separate client or agent on the endpoint.
@@ -851,26 +852,27 @@ and
 Downloading DLP files
 In this Topic
 Endpoint Data Loss Prevention
+Endpoint Data Loss Prevention - Netskope Technical Documentation
 
 ---
 ## Name the DLP Rule
 **URL:** https://docs.netskope.com/en/name-the-dlp-rule
 **Last Modified:** 2026-06-25T19:14:31+00:00
-**Scraped:** 2026-12-28T15:37:28.358038+00:00
+**Scraped:** 2026-12-29T14:37:38.715422+00:00
 
-Name the DLP Rule - Netskope Technical Documentation
 Name the DLP Rule
 After specifying all the options for a DLP rule, give it a name that helps you know it’s purpose. On the Set Rule page, enter a name and click
 Save
 .
 In this Topic
 Name the DLP Rule
+Name the DLP Rule - Netskope Technical Documentation
 
 ---
 ## Select a Predefined DLP Profile
 **URL:** https://docs.netskope.com/en/select-a-predefined-dlp-profile
 **Last Modified:** 2026-06-25T19:19:20+00:00
-**Scraped:** 2026-12-28T15:39:11.912799+00:00
+**Scraped:** 2026-12-29T14:39:26.508598+00:00
 
 Select a Predefined DLP Profile - Netskope Technical Documentation
 Select a Predefined DLP Profile
@@ -947,7 +949,7 @@ Select a Predefined DLP Profile
 ## Select a DLP Entity
 **URL:** https://docs.netskope.com/en/select-dlp-entity
 **Last Modified:** 2026-12-02T01:21:44+00:00
-**Scraped:** 2026-12-28T15:39:12.968574+00:00
+**Scraped:** 2026-12-29T14:39:27.590063+00:00
 
 Select a DLP Entity
 Netskope has renamed
@@ -1003,14 +1005,14 @@ Select Predefined Entities
 Select Custom Entities
 In this Topic
 Select a DLP Entity
+Select a DLP Entity - Netskope Technical Documentation
 
 ---
 ## Using DLP with Netskope Public Cloud Security
 **URL:** https://docs.netskope.com/en/using-dlp-with-netskope-public-cloud-security
 **Last Modified:** 2026-06-25T17:37:00+00:00
-**Scraped:** 2026-12-28T15:40:55.415902+00:00
+**Scraped:** 2026-12-29T14:41:16.127222+00:00
 
-Using DLP with Netskope Public Cloud Security - Netskope Technical Documentation
 Using DLP with Netskope Public Cloud Security
 You can use Netskope’s DLP solution to check for compliance and protect sensitive data. The DLP profiles that enforce compliance and protect sensitive data consists of DLP rules that specify data identifiers. These data identifiers find content that should not be present in your IaaS environment. The following predefine rules and data identifiers can be used to create DLP profiles to monitor the data in your IaaS environment.
 Predefine Rule
@@ -1043,12 +1045,13 @@ Data Loss Prevention
 documentation.
 In this Topic
 Using DLP with Netskope Public Cloud Security
+Using DLP with Netskope Public Cloud Security - Netskope Technical Documentation
 
 ---
 ## Viewing DLP and Malware Alerts for Public Cloud Storage
 **URL:** https://docs.netskope.com/en/viewing-dlp-and-malware-alerts-for-public-cloud-storage
 **Last Modified:** 2025-08-31T01:46:19+00:00
-**Scraped:** 2026-12-28T15:41:20.880431+00:00
+**Scraped:** 2026-12-29T14:41:42.365823+00:00
 
 Viewing DLP and Malware Alerts for Public Cloud Storage
 Netskope performs DLP scans and malware scans on your storage against DLP and Threat Protection policies. When a violation is found, Netskope generates an alert.
@@ -1074,12 +1077,13 @@ Malware
 Incidents > Malware
 In this Topic
 Viewing DLP and Malware Alerts for Public Cloud Storage
+Viewing DLP and Malware Alerts for Public Cloud Storage - Netskope Technical Documentation
 
 ---
 ## DLP Behavior with SMTP Proxy
 **URL:** https://docs.netskope.com/en/dlp-behavior-with-smtp-proxy
 **Last Modified:** 2025-08-31T01:55:52+00:00
-**Scraped:** 2026-12-28T15:43:41.289290+00:00
+**Scraped:** 2026-12-29T14:44:08.136799+00:00
 
 DLP Behavior with SMTP Proxy - Netskope Technical Documentation
 DLP Behavior with SMTP Proxy
@@ -1117,9 +1121,8 @@ DLP Behavior with SMTP Proxy
 ## View DLP Incidents related to SMTP Proxy
 **URL:** https://docs.netskope.com/en/view-dlp-incidents-related-to-smtp-proxy
 **Last Modified:** 2026-10-05T19:58:42+00:00
-**Scraped:** 2026-12-28T15:45:53.647243+00:00
+**Scraped:** 2026-12-29T14:46:25.727474+00:00
 
-View DLP Incidents related to SMTP Proxy - Netskope Technical Documentation
 View DLP Incidents related to SMTP Proxy
 Prerequisites
 You must have already setup a
@@ -1168,13 +1171,15 @@ To learn more:
 About DLP
 In this Topic
 View DLP Incidents related to SMTP Proxy
+View DLP Incidents related to SMTP Proxy - Netskope Technical Documentation
 
 ---
 ## Downloading DLP Incident Files
 **URL:** https://docs.netskope.com/en/downloading-dlp-incident-files
 **Last Modified:** 2025-08-31T01:38:58+00:00
-**Scraped:** 2026-12-28T15:47:35.166844+00:00
+**Scraped:** 2026-12-29T14:48:12.418510+00:00
 
+Downloading DLP Incident Files - Netskope Technical Documentation
 Downloading DLP Incident Files
 Each DLP incident object has a download option so you can download the incident file. This file contains the content that violated the DLP policy and caused the incident. When you download the file, it’s downloaded into the forensic folder you defined in your Forensic profile.
 To download a DLP incident file:
@@ -1227,9 +1232,8 @@ Downloading DLP Incident Files
 ## Create a DLP Exact Match Hash from a Virtual Appliance
 **URL:** https://docs.netskope.com/en/create-a-dlp-exact-match-hash-from-a-virtual-appliance
 **Last Modified:** 2026-08-18T17:18:37+00:00
-**Scraped:** 2026-12-28T15:50:26.529743+00:00
+**Scraped:** 2026-12-29T14:51:09.437305+00:00
 
-Create a DLP Exact Match Hash from a Virtual Appliance - Netskope Technical Documentation
 Create a DLP Exact Match Hash from a Virtual Appliance
 This process requires you to create a CSV file containing the exact match data and upload it to the Netskope cloud using a virtual appliance. When you upload the CSV file using the
 request dlp-pdd upload
@@ -1301,14 +1305,14 @@ sensitivedata.csv
 file and its corresponding column names will appear in the Exact Match tab of the DLP rules.
 In this Topic
 Create a DLP Exact Match Hash from a Virtual Appliance
+Create a DLP Exact Match Hash from a Virtual Appliance - Netskope Technical Documentation
 
 ---
 ## Mimecast and Netskope DLP Configuration
 **URL:** https://docs.netskope.com/en/mimecast-and-netskope-dlp-configuration
 **Last Modified:** 2025-08-31T01:55:32+00:00
-**Scraped:** 2026-12-28T15:51:47.711865+00:00
+**Scraped:** 2026-12-29T14:52:33.929511+00:00
 
-Mimecast and Netskope DLP Configuration - Netskope Technical Documentation
 Mimecast and Netskope DLP Configuration
 This document explains how to configure Netskope DLP with Mimecast.
 Netskope and Mimecast collaborate to provide a comprehensive data loss prevention (DLP) solution that effectively detects and safeguards sensitive information across the evolving cloud environment of joint customers. This approach is agnostic to sharing methods, user locations, applications, or device types. Netskope leverages its extensive knowledge of data sharing and extends it to email by employing a unified approach to DLP match rules. This allows customers to utilize their Mimecast environment to manage flagged email in accordance with established email policies.
@@ -1433,12 +1437,13 @@ Exit
 Your Inbound Email Configuration has been completed successfully in the similar way you can set different policies for all the Inbound Emails.
 In this Topic
 Mimecast and Netskope DLP Configuration
+Mimecast and Netskope DLP Configuration - Netskope Technical Documentation
 
 ---
 ## DLP
 **URL:** https://docs.netskope.com/en/dlp-117816
 **Last Modified:** 2025-08-31T01:41:45+00:00
-**Scraped:** 2026-12-28T15:52:50.856091+00:00
+**Scraped:** 2026-12-29T14:53:39.550621+00:00
 
 DLP - Netskope Technical Documentation
 DLP
@@ -1468,8 +1473,9 @@ DLP
 ## Enforce DLP for NPA Browser Access Private Apps
 **URL:** https://docs.netskope.com/en/enforce-dlp-for-npa-browser-access-private-apps
 **Last Modified:** 2026-05-28T22:38:29+00:00
-**Scraped:** 2026-12-28T15:58:21.942215+00:00
+**Scraped:** 2026-12-29T14:59:24.225313+00:00
 
+Enforce DLP for NPA Browser Access Private Apps - Netskope Technical Documentation
 Enforce DLP for NPA Browser Access Private Apps
 Prerequisites
 To successfully configure DLP for Browser Access Private App(s) in a policy, the following prerequisites must be met:
@@ -1567,8 +1573,9 @@ Enforce DLP for NPA Browser Access Private Apps
 ## Netskope One for Microsoft Purview DLP
 **URL:** https://docs.netskope.com/en/netskope-one-for-microsoft-purview-dlp
 **Last Modified:** 2026-07-02T02:19:51+00:00
-**Scraped:** 2026-12-28T16:00:13.394993+00:00
+**Scraped:** 2026-12-29T15:01:20.831899+00:00
 
+Netskope One for Microsoft Purview DLP - Netskope Technical Documentation
 Netskope One for Microsoft Purview DLP
 To use this feature, please get in touch with the Netskope account team to get this feature enabled on your tenant. If you are a new customer, please reach out to the Netskope sales team.
 If you would like a demo, please reach out to
@@ -1612,7 +1619,7 @@ Netskope One for Microsoft Purview DLP
 ## Netskope One for Microsoft Purview DLP Troubleshooting and FAQ
 **URL:** https://docs.netskope.com/en/netskope-one-for-microsoft-purview-dlp-troubleshooting-and-faq
 **Last Modified:** 2026-06-25T19:18:23+00:00
-**Scraped:** 2026-12-28T16:00:14.485413+00:00
+**Scraped:** 2026-12-29T15:01:21.916191+00:00
 
 Netskope One for Microsoft Purview DLP Troubleshooting and FAQ - Netskope Technical Documentation
 Netskope One for Microsoft Purview DLP Troubleshooting and FAQ
@@ -1664,7 +1671,7 @@ Netskope One for Microsoft Purview DLP Troubleshooting and FAQ
 ## Netskope One for Microsoft Purview DLP Configuration
 **URL:** https://docs.netskope.com/en/netskope-one-for-microsoft-purview-dlp-configuration
 **Last Modified:** 2026-07-02T02:41:16+00:00
-**Scraped:** 2026-12-28T16:00:15.548340+00:00
+**Scraped:** 2026-12-29T15:01:23.004567+00:00
 
 Netskope One for Microsoft Purview DLP Configuration - Netskope Technical Documentation
 Netskope One for Microsoft Purview DLP Configuration
@@ -1790,7 +1797,7 @@ Netskope One for Microsoft Purview DLP Configuration
 ## Data Loss Prevention On Demand
 **URL:** https://docs.netskope.com/en/data-loss-prevention-on-demand
 **Last Modified:** 2026-08-29T00:49:44+00:00
-**Scraped:** 2026-12-28T16:00:19.849291+00:00
+**Scraped:** 2026-12-29T15:01:27.476222+00:00
 
 Data Loss Prevention On Demand - Netskope Technical Documentation
 Data Loss Prevention On Demand
@@ -1826,9 +1833,8 @@ Data Loss Prevention On Demand
 ## Appliance Setup
 **URL:** https://docs.netskope.com/en/dlpondemandconfig
 **Last Modified:** 2026-12-17T19:34:25+00:00
-**Scraped:** 2026-12-28T16:00:20.923641+00:00
+**Scraped:** 2026-12-29T15:01:28.602103+00:00
 
-Appliance Setup - Netskope Technical Documentation
 Appliance Setup
 Appliance Best Practices and Prerequisites
 Appliance Sizing
@@ -2398,12 +2404,13 @@ nsappliance(config)# save
 nsappliance> restart dlpaas all
 In this Topic
 Appliance Setup
+Appliance Setup - Netskope Technical Documentation
 
 ---
 ## Endpoint DLP Device and Content Control Policies
 **URL:** https://docs.netskope.com/en/epdlpcontrol
 **Last Modified:** 2026-09-30T20:56:30+00:00
-**Scraped:** 2026-12-28T16:03:12.107786+00:00
+**Scraped:** 2026-12-29T15:04:29.407930+00:00
 
 Endpoint DLP Device and Content Control Policies - Netskope Technical Documentation
 Endpoint DLP Device and Content Control Policies
@@ -2810,7 +2817,7 @@ Endpoint DLP Device and Content Control Policies
 ## About DLP
 **URL:** https://docs.netskope.com/en/about-dlp
 **Last Modified:** 2026-10-06T17:55:35+00:00
-**Scraped:** 2026-12-28T16:03:40.761243+00:00
+**Scraped:** 2026-12-29T15:04:59.519012+00:00
 
 About DLP
 Netskope
@@ -3408,8 +3415,9 @@ About DLP
 ## Start a DLP Content Inspection Job for Unstructured Data (Asynchronous)
 **URL:** https://docs.netskope.com/en/start-dlp-content-inspection-job
 **Last Modified:** 2026-09-16T17:04:31+00:00
-**Scraped:** 2026-12-28T16:03:47.180538+00:00
+**Scraped:** 2026-12-29T15:05:06.429789+00:00
 
+Start a DLP Content Inspection Job for Unstructured Data (Asynchronous) - Netskope Technical Documentation
 Start a DLP Content Inspection Job for Unstructured Data (Asynchronous)
 This API is an asynchronous endpoint for scheduling DLP (Data Loss Prevention) content inspection jobs. This API accepts content for inspection and returns either a job ID for asynchronous processing or immediate results from cache if available.
 This endpoint has some additional limitations:
@@ -3940,7 +3948,7 @@ Start a DLP Content Inspection Job for Unstructured Data (Asynchronous)
 ## Get Results of Prior DLP Inspection
 **URL:** https://docs.netskope.com/en/getting-dlp-inspection-results-cache
 **Last Modified:** 2026-06-25T19:16:06+00:00
-**Scraped:** 2026-12-28T16:03:48.247566+00:00
+**Scraped:** 2026-12-29T15:05:07.533864+00:00
 
 Get Results of Prior DLP Inspection - Netskope Technical Documentation
 Get Results of Prior DLP Inspection
@@ -4669,9 +4677,8 @@ Get Results of Prior DLP Inspection
 ## Perform DLP Content Inspection and Retrieve Results (Synchronous)
 **URL:** https://docs.netskope.com/en/starting-a-synchronous-dlp-content-inspection-job
 **Last Modified:** 2026-06-25T19:16:08+00:00
-**Scraped:** 2026-12-28T16:03:50.390755+00:00
+**Scraped:** 2026-12-29T15:05:09.771346+00:00
 
-Perform DLP Content Inspection and Retrieve Results (Synchronous) - Netskope Technical Documentation
 Perform DLP Content Inspection and Retrieve Results (Synchronous)
 This API endpoint is used to synchronously perform a DLP Content Inspection and retrieve the results. If the content inspection exceeds the maximum timeout of 10 seconds, a HTTP 200 is returned with the status field set to ‘timeout’. This call only supports the following verdict types:
 summary
@@ -5423,12 +5430,13 @@ critical
 This operation does not require authentication
 In this Topic
 Perform DLP Content Inspection and Retrieve Results (Synchronous)
+Perform DLP Content Inspection and Retrieve Results (Synchronous) - Netskope Technical Documentation
 
 ---
 ## Sending Data to DLP On Demand
 **URL:** https://docs.netskope.com/en/dlp-on-demand-usage
 **Last Modified:** 2026-06-25T19:18:16+00:00
-**Scraped:** 2026-12-28T16:03:51.447924+00:00
+**Scraped:** 2026-12-29T15:05:10.869732+00:00
 
 Sending Data to DLP On Demand - Netskope Technical Documentation
 Sending Data to DLP On Demand
@@ -5489,9 +5497,8 @@ Sending Data to DLP On Demand
 ## Retrieve Results from a Submitted Asynchronous DLP Content Inspection job
 **URL:** https://docs.netskope.com/en/retrieve-result-from-dlp-content-inspection-job
 **Last Modified:** 2026-06-25T19:16:09+00:00
-**Scraped:** 2026-12-28T16:03:52.523017+00:00
+**Scraped:** 2026-12-29T15:05:11.990390+00:00
 
-Retrieve Results from a Submitted Asynchronous DLP Content Inspection job - Netskope Technical Documentation
 Retrieve Results from a Submitted Asynchronous DLP Content Inspection job
 Retrieve the results of a previously submitted DLP content inspection job using the obtained job-id. This endpoint will be used to retrieve the results for both
 structured
@@ -6159,12 +6166,13 @@ critical
 This operation does not require authentication
 In this Topic
 Retrieve Results from a Submitted Asynchronous DLP Content Inspection job
+Retrieve Results from a Submitted Asynchronous DLP Content Inspection job - Netskope Technical Documentation
 
 ---
 ## Appliance Troubleshooting
 **URL:** https://docs.netskope.com/en/dlpondemandtroubleshooting
 **Last Modified:** 2026-06-25T19:19:33+00:00
-**Scraped:** 2026-12-28T16:04:03.174027+00:00
+**Scraped:** 2026-12-29T15:05:23.012834+00:00
 
 Appliance Troubleshooting - Netskope Technical Documentation
 Appliance Troubleshooting
@@ -6197,7 +6205,7 @@ Appliance Troubleshooting
 ## DLP On Demand Appliance
 **URL:** https://docs.netskope.com/en/dlp-on-demand-appliance
 **Last Modified:** 2026-06-25T19:18:15+00:00
-**Scraped:** 2026-12-28T16:04:07.428589+00:00
+**Scraped:** 2026-12-29T15:05:27.402379+00:00
 
 DLP On Demand Appliance
 DLP on Demand appliances must be tethered to the Netskope management plane to retrieve their configuration before becoming operational. A customer can deploy multiple appliances as needed for scalability or redundancy.
@@ -6217,8 +6225,9 @@ DLP On Demand Appliance
 ## Manage DLP On Demand
 **URL:** https://docs.netskope.com/en/manage-dlp-on-demand
 **Last Modified:** 2026-06-25T19:19:29+00:00
-**Scraped:** 2026-12-28T16:04:13.112656+00:00
+**Scraped:** 2026-12-29T15:05:32.950932+00:00
 
+Manage DLP On Demand - Netskope Technical Documentation
 Manage DLP On Demand
 To begin managing DLP On Demand, navigate to
 Settings > Security Cloud Platform > On-Premises Infrastructure
@@ -6238,9 +6247,8 @@ Manage DLP On Demand
 ## DLP Detection
 **URL:** https://docs.netskope.com/en/dlp-detection
 **Last Modified:** 2026-06-25T17:36:58+00:00
-**Scraped:** 2026-12-28T16:04:35.442634+00:00
+**Scraped:** 2026-12-29T15:05:56.289448+00:00
 
-DLP Detection - Netskope Technical Documentation
 DLP Detection
 For more information on DLP Detection, see the following pages:
 Data Taxonomy
@@ -6253,14 +6261,14 @@ Supported File Types for Detection
 Supported File Types for Content Inspection
 In this Topic
 DLP Detection
+DLP Detection - Netskope Technical Documentation
 
 ---
 ## Netskope One for Microsoft Purview DLP Supported Activities
 **URL:** https://docs.netskope.com/en/netskope-one-for-microsoft-purview-dlp-supported-activities
 **Last Modified:** 2026-06-25T19:18:20+00:00
-**Scraped:** 2026-12-28T16:04:44.975089+00:00
+**Scraped:** 2026-12-29T15:06:06.334284+00:00
 
-Netskope One for Microsoft Purview DLP Supported Activities - Netskope Technical Documentation
 Netskope One for Microsoft Purview DLP Supported Activities
 The following is a list of supported activities by Netskope for Microsoft Purview DLP. These activities are aligned with the DLP activities of Netskope.
 Netskope Activities
@@ -6325,12 +6333,13 @@ UPLOAD_TEXT
 DOWNLOAD_TEXT
 In this Topic
 Netskope One for Microsoft Purview DLP Supported Activities
+Netskope One for Microsoft Purview DLP Supported Activities - Netskope Technical Documentation
 
 ---
 ## Linux File Share Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/linux-file-share-plugin-for-exact-data-match
 **Last Modified:** 2026-10-07T05:16:13+00:00
-**Scraped:** 2026-12-28T16:05:07.717076+00:00
+**Scraped:** 2026-12-29T15:06:29.904707+00:00
 
 Linux File Share Plugin for Exact Data Match - Netskope Technical Documentation
 Linux File Share Plugin for Exact Data Match
@@ -6649,7 +6658,7 @@ Linux File Share Plugin for Exact Data Match
 ## OracleDB Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/oracledb-plugin-for-exact-data-match
 **Last Modified:** 2026-11-17T01:40:20+00:00
-**Scraped:** 2026-12-28T16:05:08.833881+00:00
+**Scraped:** 2026-12-29T15:06:31.015305+00:00
 
 OracleDB Plugin for Exact Data Match - Netskope Technical Documentation
 OracleDB Plugin for Exact Data Match
@@ -6945,9 +6954,8 @@ OracleDB Plugin for Exact Data Match
 ## Microsoft File Share Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/microsoft-file-share-plugin-for-exact-data-match
 **Last Modified:** 2026-10-07T05:16:21+00:00
-**Scraped:** 2026-12-28T16:05:10.232482+00:00
+**Scraped:** 2026-12-29T15:06:32.144528+00:00
 
-Microsoft File Share Plugin for Exact Data Match - Netskope Technical Documentation
 Microsoft File Share Plugin for Exact Data Match
 Release Notes
 1.1.0
@@ -7455,7 +7463,7 @@ Microsoft File Share Plugin for Exact Data Match
 ## MySQL Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/mysql-plugin-for-exact-data-match
 **Last Modified:** 2026-10-07T05:18:02+00:00
-**Scraped:** 2026-12-28T16:05:11.308213+00:00
+**Scraped:** 2026-12-29T15:06:33.249337+00:00
 
 MySQL Plugin for Exact Data Match - Netskope Technical Documentation
 MySQL Plugin for Exact Data Match
@@ -7788,7 +7796,7 @@ MySQL Plugin for Exact Data Match
 ## Microsoft SQL Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/microsoft-sql-plugin-for-exact-data-match
 **Last Modified:** 2026-11-04T01:26:25+00:00
-**Scraped:** 2026-12-28T16:05:17.753891+00:00
+**Scraped:** 2026-12-29T15:06:39.953393+00:00
 
 Microsoft SQL Plugin for Exact Data Match - Netskope Technical Documentation
 Microsoft SQL Plugin for Exact Data Match
@@ -8095,7 +8103,7 @@ Microsoft SQL Plugin for Exact Data Match
 ## Netskope EDM Forwarder/Receiver Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/netskope-edm-forwarder-receiver-plugin-for-exact-data-match
 **Last Modified:** 2026-10-07T05:12:53+00:00
-**Scraped:** 2026-12-28T16:05:18.820197+00:00
+**Scraped:** 2026-12-29T15:06:41.116092+00:00
 
 Netskope EDM Forwarder/Receiver Plugin for Exact Data Match - Netskope Technical Documentation
 Netskope EDM Forwarder/Receiver Plugin for Exact Data Match
@@ -8345,7 +8353,7 @@ Netskope EDM Forwarder/Receiver Plugin for Exact Data Match
 ## Integrating with DLP on Demand
 **URL:** https://docs.netskope.com/en/integrating-with-dlp-on-demand
 **Last Modified:** 2026-05-18T15:00:38+00:00
-**Scraped:** 2026-12-28T16:05:37.933032+00:00
+**Scraped:** 2026-12-29T15:07:00.922476+00:00
 
 Integrating with DLP on Demand - Netskope Technical Documentation
 Integrating with DLP on Demand
@@ -8435,7 +8443,7 @@ Integrating with DLP on Demand
 ## DLP Policies for AI Traffic
 **URL:** https://docs.netskope.com/en/dlp-policies-for-ai-traffic
 **Last Modified:** 2026-05-18T15:00:30+00:00
-**Scraped:** 2026-12-28T16:05:57.007867+00:00
+**Scraped:** 2026-12-29T15:07:21.329948+00:00
 
 DLP Policies for AI Traffic - Netskope Technical Documentation
 DLP Policies for AI Traffic
@@ -8516,9 +8524,8 @@ DLP Policies for AI Traffic
 ## Understanding the DSPM DLP Profiles & Rules Screen
 **URL:** https://docs.netskope.com/en/understanding-the-dspm-dlp-profiles-rules-screen
 **Last Modified:** 2026-04-08T22:49:48+00:00
-**Scraped:** 2026-12-28T16:06:30.532615+00:00
+**Scraped:** 2026-12-29T15:07:56.603418+00:00
 
-Understanding the DSPM DLP Profiles & Rules Screen - Netskope Technical Documentation
 Understanding the DSPM DLP Profiles & Rules Screen
 Overview
 The
@@ -8590,12 +8597,13 @@ Manage DSPM Data Tags
 .
 In this Topic
 Understanding the DSPM DLP Profiles & Rules Screen
+Understanding the DSPM DLP Profiles & Rules Screen - Netskope Technical Documentation
 
 ---
 ## AISecOps
 **URL:** https://docs.netskope.com/en/aisecops-dlp-agent
 **Last Modified:** 2026-11-17T20:01:36+00:00
-**Scraped:** 2026-12-28T16:06:39.007943+00:00
+**Scraped:** 2026-12-29T15:08:05.368371+00:00
 
 AISecOps
 Give your data security analysts their time back.
@@ -8655,14 +8663,14 @@ Open
 Netskope AISecOps agents are licensed features. Contact your account executive or the Netskope sales team to enable them for your tenant.
 In this Topic
 AISecOps
+AISecOps - Netskope Technical Documentation
 
 ---
 ## Granular Control and Data Loss Prevention (DLP)
 **URL:** https://docs.netskope.com/en/granular-control-and-data-loss-prevention-dlp
 **Last Modified:** 2026-09-28T07:31:53+00:00
-**Scraped:** 2026-12-28T16:06:44.298319+00:00
+**Scraped:** 2026-12-29T15:08:11.096836+00:00
 
-Granular Control and Data Loss Prevention (DLP) - Netskope Technical Documentation
 Granular Control and Data Loss Prevention (DLP)
 This topic provides an overview of how administrators can use the Skope IT application to monitor Model Context Protocol (MCP) communications in real-time. You will learn how to gain granular visibility into the interaction lifecycle—from initial handshakes to specific tool invocations and resource requests—to ensure compliance and detect potential threats. Furthermore, it explains how to analyze detailed event logs and initialization data to verify successful executions while ensuring sensitive data remains protected.
 Contact your Netskope account team to enable Agentic Broker in your account. Additional licensing is required for Agentic Broker and DLP. Note, to create a DLP policy, the DLP add-on license is required if you do not have DLP enabled in your account.
@@ -8762,8 +8770,8 @@ Granular Control and Data Loss Prevention (DLP)
 ---
 ## Predefined DLP Profiles for DSPM
 **URL:** https://docs.netskope.com/en/predefined-dlp-profiles-for-dspm
-**Last Modified:** 2026-05-05T21:45:08+00:00
-**Scraped:** 2026-12-28T16:08:37.640608+00:00
+**Last Modified:** 2026-12-28T15:56:05+00:00
+**Scraped:** 2026-12-29T15:10:09.757725+00:00
 
 Predefined DLP Profiles for DSPM
 Overview
@@ -9079,7 +9087,7 @@ US Personally Identifiable Information
 – Email Addresses [w/o Terms]
 – Personal Names
 – Personal Names [w/o Terms]
-– Postal Addresses
+– Postal Addresses [w/o Terms]
 – Social Security Numbers (US)
 – Telephone Numbers
 CCPA, PII
@@ -9100,7 +9108,7 @@ Predefined DLP Profiles for DSPM
 ## Troubleshooting DSPM with DLP
 **URL:** https://docs.netskope.com/en/troubleshooting-dspm-with-dlp
 **Last Modified:** 2026-09-17T17:03:33+00:00
-**Scraped:** 2026-12-28T16:08:44.180672+00:00
+**Scraped:** 2026-12-29T15:10:16.839190+00:00
 
 Troubleshooting DSPM with DLP - Netskope Technical Documentation
 Troubleshooting DSPM with DLP
@@ -9206,7 +9214,7 @@ Troubleshooting DSPM with DLP
 ## Deploy the DLP Appliance for DSPM
 **URL:** https://docs.netskope.com/en/deploy-the-dlp-appliance-for-dspm
 **Last Modified:** 2026-06-18T22:52:44+00:00
-**Scraped:** 2026-12-28T16:08:45.285518+00:00
+**Scraped:** 2026-12-29T15:10:17.948309+00:00
 
 Deploy the DLP Appliance for DSPM - Netskope Technical Documentation
 Deploy the DLP Appliance for DSPM
@@ -9687,9 +9695,8 @@ Deploy the DLP Appliance for DSPM
 ## SMB File Share Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/smb-file-share-plugin-for-exact-data-match
 **Last Modified:** 2026-10-07T05:18:50+00:00
-**Scraped:** 2026-12-28T16:09:01.313958+00:00
+**Scraped:** 2026-12-29T15:10:34.680839+00:00
 
-SMB File Share Plugin for Exact Data Match - Netskope Technical Documentation
 SMB File Share Plugin for Exact Data Match
 Release Notes
 1.0.0
@@ -10085,14 +10092,14 @@ EDM Netskope Exact Data Match [EDM Netskope] Received exit code 400, Error occur
 To resolve this error, you have to delete the existing files from staging.
 In this Topic
 SMB File Share Plugin for Exact Data Match
+SMB File Share Plugin for Exact Data Match - Netskope Technical Documentation
 
 ---
 ## DLP Entity
 **URL:** https://docs.netskope.com/en/dlp-entity
 **Last Modified:** 2026-12-02T00:35:56+00:00
-**Scraped:** 2026-12-28T16:09:17.571742+00:00
+**Scraped:** 2026-12-29T15:10:51.278739+00:00
 
-DLP Entity - Netskope Technical Documentation
 DLP Entity
 Netskope has renamed
 Data Identifier
@@ -10287,9 +10294,8 @@ DLP Entity
 ## DLP On Demand Public Cloud
 **URL:** https://docs.netskope.com/en/dlp-on-demand-public-cloud
 **Last Modified:** 2026-08-29T00:48:34+00:00
-**Scraped:** 2026-12-28T16:10:40.941654+00:00
+**Scraped:** 2026-12-29T15:12:19.291997+00:00
 
-DLP On Demand Public Cloud - Netskope Technical Documentation
 DLP On Demand Public Cloud
 DLP On Demand — Public Cloud gives you cloud-hosted Data Loss Prevention (DLP) inspection as a REST API, with nothing to deploy or maintain on your side. Instead of standing up and operating a DLP On Demand Appliance in your own environment, you send content to a Netskope-hosted endpoint and receive inspection results back over the API.
 Public Cloud Setup
@@ -10302,9 +10308,8 @@ DLP On Demand Public Cloud
 ## Data Loss Prevention Profiles for Private App Segments
 **URL:** https://docs.netskope.com/en/data-loss-prevention-profiles-for-private-app-segments
 **Last Modified:** 2026-09-22T23:01:00+00:00
-**Scraped:** 2026-12-28T16:11:29.067665+00:00
+**Scraped:** 2026-12-29T15:13:10.307112+00:00
 
-Data Loss Prevention Profiles for Private App Segments - Netskope Technical Documentation
 Data Loss Prevention Profiles for Private App Segments
 Use a DLP profile to define the sensitive content to inspect and the action to take when that profile matches. The following page contains the full private-app DLP procedure and limitations.
 Before you Begin
@@ -10450,7 +10455,7 @@ Data Loss Prevention Profiles for Private App Segments
 ## Endpoint DLP Outlook Plugin for Email DLP
 **URL:** https://docs.netskope.com/en/endpoint-dlp-outlook-plugin-for-email-dlp
 **Last Modified:** 2026-09-25T21:53:54+00:00
-**Scraped:** 2026-12-28T16:11:40.755616+00:00
+**Scraped:** 2026-12-29T15:13:22.748160+00:00
 
 Endpoint DLP Outlook Plugin for Email DLP - Netskope Technical Documentation
 Endpoint DLP Outlook Plugin for Email DLP
@@ -10544,7 +10549,7 @@ Endpoint DLP Outlook Plugin for Email DLP
 ## Configuring AI File Classification and Entity Detection for DLP On Demand
 **URL:** https://docs.netskope.com/en/configuring-ai-file-classification-and-entity-detection-for-dlp-on-demand
 **Last Modified:** 2026-12-08T00:07:44+00:00
-**Scraped:** 2026-12-28T16:12:24.594385+00:00
+**Scraped:** 2026-12-29T15:14:07.850909+00:00
 
 Configuring AI File Classification and Entity Detection for DLP On Demand
 The DLP On Demand (DLPoD) appliance supports three AI-powered content inspection capabilities, referred to together as
@@ -10755,13 +10760,15 @@ request dlp-llm configure        # AI File Classification (Bedrock)
 request dlp-llm-ner configure    # NER and genomic detection (SageMaker)
 In this Topic
 Configuring AI File Classification and Entity Detection for DLP On Demand
+Configuring AI File Classification and Entity Detection for DLP On Demand - Netskope Technical Documentation
 
 ---
 ## Exact Data Match Module
 **URL:** https://docs.netskope.com/en/exact-data-match-module
 **Last Modified:** 2026-11-19T21:53:51+00:00
-**Scraped:** 2026-12-28T16:12:56.667650+00:00
+**Scraped:** 2026-12-29T15:14:41.364604+00:00
 
+Exact Data Match Module - Netskope Technical Documentation
 Exact Data Match Module
 The Exact Data Match (EDM) module is a part of Cloud Exchange’s Data Protection (DLP) suite, designed to help organizations protect structured sensitive data. It works by generating cryptographic hashes of structured data (like from CSV files or database queries) and securely shares these hashes with the Netskope Tenant. These hashes are used to create real-time DLP policies that prevent sensitive data from leaving your network.
 The module is designed exclusively for deployment within Standalone containers on RHEL and Ubuntu systems and is not supported on medium stack instances or high-availability (HA) clusters. These deployment restrictions are now enforced.
@@ -10803,7 +10810,7 @@ Exact Data Match Module
 ## Configure 3rd-party Exact Data Match Plugins
 **URL:** https://docs.netskope.com/en/configure-3rd-party-exact-data-match-plugins
 **Last Modified:** 2026-10-27T18:32:52+00:00
-**Scraped:** 2026-12-28T16:13:06.382981+00:00
+**Scraped:** 2026-12-29T15:14:51.443885+00:00
 
 Configure 3rd-party Exact Data Match Plugins
 Only
@@ -10823,12 +10830,13 @@ OracleDB Plugin for Exact Data Match
 SMB File Share Plugin for Exact Data Match
 In this Topic
 Configure 3rd-party Exact Data Match Plugins
+Configure 3rd-party Exact Data Match Plugins - Netskope Technical Documentation
 
 ---
 ## Exact Data Match Plugin
 **URL:** https://docs.netskope.com/en/exact-data-match-plugin
 **Last Modified:** 2026-12-21T12:09:14+00:00
-**Scraped:** 2026-12-28T16:13:09.560652+00:00
+**Scraped:** 2026-12-29T15:14:54.829374+00:00
 
 Exact Data Match Plugin - Netskope Technical Documentation
 Exact Data Match Plugin
@@ -11328,7 +11336,7 @@ Exact Data Match Plugin
 ## Configure Exact Data Match Sharing
 **URL:** https://docs.netskope.com/en/configure-exact-data-match-sharing
 **Last Modified:** 2026-10-27T18:34:23+00:00
-**Scraped:** 2026-12-28T16:13:18.535188+00:00
+**Scraped:** 2026-12-29T15:15:03.779755+00:00
 
 Configure Exact Data Match Sharing - Netskope Technical Documentation
 Configure Exact Data Match Sharing
@@ -11396,7 +11404,7 @@ Configure Exact Data Match Sharing
 ## View Configured Exact Data Match Plugins
 **URL:** https://docs.netskope.com/en/view-configured-exact-data-match-plugins
 **Last Modified:** 2026-10-27T18:35:01+00:00
-**Scraped:** 2026-12-28T16:13:25.008054+00:00
+**Scraped:** 2026-12-29T15:15:10.657763+00:00
 
 View Configured Exact Data Match Plugins - Netskope Technical Documentation
 View Configured Exact Data Match Plugins
@@ -11432,9 +11440,8 @@ View Configured Exact Data Match Plugins
 ## Configure a DLP Profile on a Netskope Tenant
 **URL:** https://docs.netskope.com/en/configure-a-dlp-profile-on-netskope-tenant
 **Last Modified:** 2026-11-02T20:52:10+00:00
-**Scraped:** 2026-12-28T16:13:29.276693+00:00
+**Scraped:** 2026-12-29T15:15:15.020565+00:00
 
-Configure a DLP Profile on a Netskope Tenant - Netskope Technical Documentation
 Configure a DLP Profile on a Netskope Tenant
 To use the Custom File Classifiers trained on the Netskope Tenant, you can configure a DLP Profile that can then be used in a Real-time Protection policy.
 Log in to your Netskope Tenant and go to
@@ -11462,13 +11469,15 @@ here
 to create a Real-time Protection policy using this DLP profile.
 In this Topic
 Configure a DLP Profile on a Netskope Tenant
+Configure a DLP Profile on a Netskope Tenant - Netskope Technical Documentation
 
 ---
 ## Configure a Real-time Protection Policy using a DLP Profile on a Netskope Tenant
 **URL:** https://docs.netskope.com/en/configure-a-real-time-protection-policy-using-the-dlp-profile-on-netskope-tenant
 **Last Modified:** 2026-11-02T20:53:26+00:00
-**Scraped:** 2026-12-28T16:13:30.360979+00:00
+**Scraped:** 2026-12-29T15:15:16.134812+00:00
 
+Configure a Real-time Protection Policy using a DLP Profile on a Netskope Tenant - Netskope Technical Documentation
 Configure a Real-time Protection Policy using a DLP Profile on a Netskope Tenant
 This policy configuration is just an example of how the File Hashes sent from Netskope Cloud Exchange can be utilized for Real-Time Protection. Modify as appropriate for your organization and use case. Create a
 DLP Profile
@@ -11538,7 +11547,7 @@ Configure a Real-time Protection Policy using a DLP Profile on a Netskope Tenant
 ## Update Configured Exact Data Match Plugins
 **URL:** https://docs.netskope.com/en/update-configured-exact-data-match-plugins
 **Last Modified:** 2026-10-27T18:37:01+00:00
-**Scraped:** 2026-12-28T16:13:32.481354+00:00
+**Scraped:** 2026-12-29T15:15:18.360604+00:00
 
 Update Configured Exact Data Match Plugins - Netskope Technical Documentation
 Update Configured Exact Data Match Plugins
@@ -11556,7 +11565,7 @@ Update Configured Exact Data Match Plugins
 ## AWS S3 Plugin for Exact Data Match
 **URL:** https://docs.netskope.com/en/aws-s3-plugin-for-exact-data-match
 **Last Modified:** 2026-11-10T02:45:02+00:00
-**Scraped:** 2026-12-28T16:14:20.899042+00:00
+**Scraped:** 2026-12-29T15:16:09.296123+00:00
 
 AWS S3 Plugin for Exact Data Match - Netskope Technical Documentation
 AWS S3 Plugin for Exact Data Match
@@ -12429,9 +12438,8 @@ AWS S3 Plugin for Exact Data Match
 ## Fallback Action for Email DLP
 **URL:** https://docs.netskope.com/en/fallback-action-for-email-dlp
 **Last Modified:** 2026-11-11T17:51:58+00:00
-**Scraped:** 2026-12-28T16:14:24.178221+00:00
+**Scraped:** 2026-12-29T15:16:13.094589+00:00
 
-Fallback Action for Email DLP - Netskope Technical Documentation
 Fallback Action for Email DLP
 In the event that Netskope Email DLP cannot always scan an email for DLP because of conditions like file size, scan time limits and any other unexpected errors, fallback action gets triggered. The SMTP Proxy adds a header to the message and delivers the message to your next-hop mail server so that your mail server can quarantine, reject, flag, or deliver it according to your data security policy. The SMTP Proxy also records it in the event for the message.
 Fallback Action is enabled by default for FedRAMP tenants. For all other tenants, your Netskope account team can enable Fallback Action on request.
@@ -12481,13 +12489,15 @@ DLP scan file-size limit exceeded; DLP Scan timeout; DLP system error
 Why the scan did not complete.
 In this Topic
 Fallback Action for Email DLP
+Fallback Action for Email DLP - Netskope Technical Documentation
 
 ---
 ## Deploy Endpoint DLP Browser Extensions on macOS
 **URL:** https://docs.netskope.com/en/deploy-endpoint-dlp-browser-extensions-on-macos
 **Last Modified:** 2026-12-17T18:46:29+00:00
-**Scraped:** 2026-12-28T16:15:47.844375+00:00
+**Scraped:** 2026-12-29T15:17:39.735265+00:00
 
+Deploy Endpoint DLP Browser Extensions on macOS - Netskope Technical Documentation
 Deploy Endpoint DLP Browser Extensions on macOS
 Endpoint DLP uses browser extensions on macOS to enforce Browser Application Control. The extensions intercept each file that a user tries to upload through a web browser and evaluate it against your policy. Depending on the policy match, the action is
 Allow
@@ -12747,7 +12757,7 @@ Deploy Endpoint DLP Browser Extensions on macOS
 ## Data Loss Prevention
 **URL:** https://docs.netskope.com/en/data-loss-prevention
 **Last Modified:** 2026-02-18T21:53:34+00:00
-**Scraped:** 2026-12-28T16:15:54.246776+00:00
+**Scraped:** 2026-12-29T15:17:47.561519+00:00
 
 Data Loss Prevention - Netskope Technical Documentation
 Data Loss Prevention
@@ -12773,9 +12783,8 @@ Data Loss Prevention
 ## DLP On Demand Appliance Release Notes Version - 135.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-dlp-on-demand-appliance-135
 **Last Modified:** 2026-03-30T23:51:43+00:00
-**Scraped:** 2026-12-28T16:32:29.243984+00:00
+**Scraped:** 2026-12-29T15:35:43.566919+00:00
 
-DLP On Demand Appliance Release Notes Version - 135.0.0 - Netskope Technical Documentation
 DLP On Demand Appliance Release Notes Version - 135.0.0
 Release Date: March 30, 2026
 This release provides several improvements for Netskope’s DLP On Demand appliance, such as new features, enhancements, known issues, and fixed issues.
@@ -12786,7 +12795,7 @@ Fixed Issues
 ## DLP On Demand Appliance Release Notes Version - 135.0.0
 **URL:** https://docs.netskope.com/en/fixed-issues-in-dlp-on-demand-appliance-135
 **Last Modified:** 2026-03-30T23:52:04+00:00
-**Scraped:** 2026-12-28T16:32:30.297738+00:00
+**Scraped:** 2026-12-29T15:35:44.662579+00:00
 
 DLP On Demand Appliance Release Notes Version - 135.0.0 - Netskope Technical Documentation
 DLP On Demand Appliance Release Notes Version - 135.0.0
@@ -12799,7 +12808,7 @@ Fixed Issues
 ## DLP On Demand Appliance Release Notes Version - 135.0.0
 **URL:** https://docs.netskope.com/en/dlp-on-demand-appliance-release-notes-version-135
 **Last Modified:** 2026-03-31T02:26:52+00:00
-**Scraped:** 2026-12-28T16:32:31.374804+00:00
+**Scraped:** 2026-12-29T15:35:45.759381+00:00
 
 DLP On Demand Appliance Release Notes Version - 135.0.0 - Netskope Technical Documentation
 DLP On Demand Appliance Release Notes Version - 135.0.0
@@ -12812,7 +12821,7 @@ Fixed Issues
 ## AI Security Ops Release Notes Version - March 2026
 **URL:** https://docs.netskope.com/en/ai-security-ops-dlp-agent-release-notes-version-136-1
 **Last Modified:** 2026-07-17T21:10:48+00:00
-**Scraped:** 2026-12-28T16:32:57.789935+00:00
+**Scraped:** 2026-12-29T15:36:14.013287+00:00
 
 AI Security Ops Release Notes Version - March 2026 - Netskope Technical Documentation
 AI Security Ops Release Notes Version - March 2026
@@ -12839,9 +12848,8 @@ Provides comprehensive Triage, Investigate, and Respond workflows, including the
 ## DLP On Demand Appliance Release Notes Version - 139.0.0
 **URL:** https://docs.netskope.com/en/dlp-on-demand-appliance-release-notes-version-139-0-0-0-0
 **Last Modified:** 2026-07-06T22:14:18+00:00
-**Scraped:** 2026-12-28T16:34:18.494010+00:00
+**Scraped:** 2026-12-29T15:37:39.571656+00:00
 
-DLP On Demand Appliance Release Notes Version - 139.0.0 - Netskope Technical Documentation
 DLP On Demand Appliance Release Notes Version - 139.0.0
 Release Date: July 6, 2026
 This release provides several improvements for Netskope’s DLP On Demand appliance, such as new features, enhancements, known issues, and fixed issues.
@@ -12851,22 +12859,23 @@ Note:
 Resize the appliance only using the supported hardware profiles. See
 Appliance Setup
 for the supported profiles.
+DLP On Demand Appliance Release Notes Version - 139.0.0 - Netskope Technical Documentation
 
 ---
 ## DLP On Demand Appliance Release Notes Version - 141.0.0
 **URL:** https://docs.netskope.com/en/new-features-and-enhancements-in-dlp-on-demand-appliance-141-0-0
 **Last Modified:** 2026-11-17T22:16:39+00:00
-**Scraped:** 2026-12-28T16:37:05.377242+00:00
+**Scraped:** 2026-12-29T15:40:36.021169+00:00
 
-DLP On Demand Appliance Release Notes Version - 141.0.0 - Netskope Technical Documentation
 DLP On Demand Appliance Release Notes Version - 141.0.0
 What's New
+DLP On Demand Appliance Release Notes Version - 141.0.0 - Netskope Technical Documentation
 
 ---
 ## DLP On Demand Appliance Release Notes Version - 141.0.0
 **URL:** https://docs.netskope.com/en/dlp-on-demand-appliance-release-notes-version-141-0-0
 **Last Modified:** 2026-11-17T22:18:23+00:00
-**Scraped:** 2026-12-28T16:37:06.431643+00:00
+**Scraped:** 2026-12-29T15:40:37.115256+00:00
 
 DLP On Demand Appliance Release Notes Version - 141.0.0 - Netskope Technical Documentation
 DLP On Demand Appliance Release Notes Version - 141.0.0
