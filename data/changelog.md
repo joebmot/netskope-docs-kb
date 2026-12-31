@@ -1,56 +1,56 @@
-# Changelog — 2026-12-30 14:45 UTC
+# Changelog — 2026-12-31 14:59 UTC
 
 **Total pages:** 3876
-**New:** 0  |  **Updated:** 1705  |  **Errors:** 0
+**New:** 0  |  **Updated:** 1161  |  **Errors:** 0
 
 ## Updated Pages
-- https://docs.netskope.com/en/access-the-admin-console
-- https://docs.netskope.com/en/advanced-threat-protection
-- https://docs.netskope.com/en/alert-block-upon-detection-of-password-protected-files
-- https://docs.netskope.com/en/alert-when-a-file-is-made-public
+- https://docs.netskope.com/en/about-the-admin-console
+- https://docs.netskope.com/en/add-bypasses-in-netskope
 - https://docs.netskope.com/en/alert-on-all-activities-accessing-a-managed-service-via-reverse-proxy
-- https://docs.netskope.com/en/allow-access-to-a-sanctioned-instance-of-a-supported-corporate-app
+- https://docs.netskope.com/en/allow-access-to-a-sanctioned-application-based-on-app-tag
 - https://docs.netskope.com/en/analyze-and-report-on-using-corporate-credentials-on-non-sanctioned-apps
-- https://docs.netskope.com/en/analyze-user-activity-such-as-uploads-or-posts-in-cloud-apps-that-create-or-shares-content
-- https://docs.netskope.com/en/allowlist-the-netskope-client
+- https://docs.netskope.com/en/api-observe-for-managed-app-activities
 - https://docs.netskope.com/en/api-connectors
-- https://docs.netskope.com/en/apply-policies-based-on-the-application-instance
 - https://docs.netskope.com/en/api-protection-scans
 - https://docs.netskope.com/en/apply-policies-based-on-the-constraint-profile
 - https://docs.netskope.com/en/apply-policies-based-on-the-source-of-traffic
-- https://docs.netskope.com/en/apply-policies-based-on-the-source-of-traffic-trusted-or-untrusted-networks
-- https://docs.netskope.com/en/architectural-advantage-features
 - https://docs.netskope.com/en/award-winning-dlp-features
 - https://docs.netskope.com/en/auto-remediation
-- https://docs.netskope.com/en/blocking-online-ads-silently
 - https://docs.netskope.com/en/bypass-netskope-from-your-vpn
-- https://docs.netskope.com/en/check-firewall-policy
+- https://docs.netskope.com/en/casb-api-protection
 - https://docs.netskope.com/en/coach-users-away-from-unsanctioned-applications-and-allow-justification-of-required-use
-- https://docs.netskope.com/en/cloud-inline-protection
+- https://docs.netskope.com/en/configure-a-steering-profile
 - https://docs.netskope.com/en/create-a-list-of-externally-shared-documents-stored-in-an-api-protected-service
-- https://docs.netskope.com/en/create-a-list-of-executable-or-other-files-stored-in-an-api-protected-service
-- https://docs.netskope.com/en/create-a-list-of-users-with-most-public-files-stored-in-an-api-protected-service
-- https://docs.netskope.com/en/create-a-list-of-users-with-non-expiring-links-to-files-stored-in-an-api-protected-service
-- https://docs.netskope.com/en/create-a-policy-to-alert-or-block-sharing-of-sensitive-data-with-external-teams
-- https://docs.netskope.com/en/create-a-policy-to-identify-and-modify-internal-and-external-sharing
-- https://docs.netskope.com/en/create-a-policy-to-find-encrypted-or-password-protected-files
+- https://docs.netskope.com/en/create-a-dlp-policy-to-search-an-entire-data-repository-and-apply-predefined-labels-per-enterprise-data-classification-rules
+- https://docs.netskope.com/en/create-a-list-of-publicly-accessible-documents-in-an-api-protected-service
+- https://docs.netskope.com/en/create-a-list-of-private-documents-stored-in-an-api-protected-service
+- https://docs.netskope.com/en/create-a-policy-to-allow-sharing-with-approved-external-users
+- https://docs.netskope.com/en/create-a-policy-to-identify-sensitive-data-in-specific-locations-public-external-or-non-approved-groups
 - https://docs.netskope.com/en/create-and-validate-a-security-policy
 - https://docs.netskope.com/en/cspm-scans-on-aws-accounts
-- https://docs.netskope.com/en/create-reports-on-activity-or-incidents-in-an-api-protected-service
-- https://docs.netskope.com/en/cspm-scans-on-gcp-accounts
-- https://docs.netskope.com/en/deploy-the-netskope-client
-- https://docs.netskope.com/en/dlp-scans-on-aws-accounts
 - https://docs.netskope.com/en/filtering-traffic-to-high-risk-countries
 - https://docs.netskope.com/en/iaas-monitor
-- https://docs.netskope.com/en/http-header-policies
 - https://docs.netskope.com/en/granular-visibility-and-control-of-saas-iaas-and-web-features
-- https://docs.netskope.com/en/iaas
-- https://docs.netskope.com/en/integrations-videos
 - https://docs.netskope.com/en/integrate-an-identity-provider-idp
-- https://docs.netskope.com/en/investigate-specific-internal-user-activity-to-determine-risk-posture
-- https://docs.netskope.com/en/investigate-specific-external-user-activity-to-determine-risk-posture
-- https://docs.netskope.com/en/monitor-activity-with-reverse-proxy-as-an-access-method
 - https://docs.netskope.com/en/manual-steps-for-remediation
 - https://docs.netskope.com/microlearning-video-library
+- https://docs.netskope.com/en/netskope-client-videos
 - https://docs.netskope.com/en/netskope-directory-importer-videos
-- https://docs.netskope.com/en/netskope-security-cloud-features
+- https://docs.netskope.com/en/protect-against-network-based-attacks
+- https://docs.netskope.com/en/protect-against-unknown-malicious-websites
+- https://docs.netskope.com/en/protection-against-insider-threats
+- https://docs.netskope.com/en/quick-start
+- https://docs.netskope.com/en/shadow-it-identifying-unsanctioned-aws-accounts-using-advanced-analytics
+- https://docs.netskope.com/en/threat-scan-on-iaas-storage
+- https://docs.netskope.com/en/supported-integrations-features
+- https://docs.netskope.com/en/understanding-api-protection
+- https://docs.netskope.com/en/use-cci-to-understand-cloud-spending
+- https://docs.netskope.com/en/using-classic-reports
+- https://docs.netskope.com/en/vendor-risk-assessment
+- https://docs.netskope.com/en/view-the-number-of-sessions-and-users-by-category-or-app
+- https://docs.netskope.com/en/view-users-access-to-cloud-services-geographically
+- https://docs.netskope.com/en/workplace-from-meta-posts-with-violations-page
+- https://docs.netskope.com/en/workplace-from-meta-messages-with-violations-page
+- https://docs.netskope.com/en/workplace-from-meta-users-page
+- https://docs.netskope.com/en/about-page-events
+- https://docs.netskope.com/en/access-control-in-netskope-iot-security

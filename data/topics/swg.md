@@ -1,12 +1,12 @@
 # Netskope Docs — Swg
-_Generated: 2026-12-30 14:45 UTC_
+_Generated: 2026-12-31 14:59 UTC_
 _Pages: 20_
 
 ---
 ## NGSWG Basic Policies
 **URL:** https://docs.netskope.com/en/ngswg-basic-policies
 **Last Modified:** 2025-08-31T01:51:20+00:00
-**Scraped:** 2026-12-30T13:38:28.674888+00:00
+**Scraped:** 2026-12-31T13:52:18.525914+00:00
 
 NGSWG Basic Policies - Netskope Technical Documentation
 NGSWG Basic Policies
@@ -36,7 +36,7 @@ NGSWG Basic Policies
 ## SWG Web traffic
 **URL:** https://docs.netskope.com/en/swg-web-traffic
 **Last Modified:** 2025-08-31T01:51:20+00:00
-**Scraped:** 2026-12-30T13:38:49.962137+00:00
+**Scraped:** 2026-12-31T13:52:39.986237+00:00
 
 SWG Web traffic - Netskope Technical Documentation
 SWG Web traffic
@@ -66,7 +66,7 @@ SWG Web traffic
 ## About Netskope Secure Web Gateway
 **URL:** https://docs.netskope.com/en/about-netskope-secure-web-gateway
 **Last Modified:** 2026-08-18T17:43:28+00:00
-**Scraped:** 2026-12-30T13:39:16.124257+00:00
+**Scraped:** 2026-12-31T13:53:06.379499+00:00
 
 About Netskope Secure Web Gateway - Netskope Technical Documentation
 About Netskope Secure Web Gateway
@@ -139,7 +139,7 @@ About Netskope Secure Web Gateway
 ## Best Practices for Real-time Protection Policies
 **URL:** https://docs.netskope.com/en/best-practices-for-real-time-protection-policies
 **Last Modified:** 2026-08-18T17:40:52+00:00
-**Scraped:** 2026-12-30T13:40:30.913381+00:00
+**Scraped:** 2026-12-31T13:54:22.051502+00:00
 
 Best Practices for Real-time Protection Policies - Netskope Technical Documentation
 Best Practices for Real-time Protection Policies
@@ -193,8 +193,9 @@ Best Practices for Real-time Protection Policies
 ## Create a Real-time Protection Policy for Isolation (Targeted RBI)
 **URL:** https://docs.netskope.com/en/create-a-real-time-protection-policy-for-isolation-targeted-rbi
 **Last Modified:** 2025-08-31T01:46:34+00:00
-**Scraped:** 2026-12-30T13:41:48.909959+00:00
+**Scraped:** 2026-12-31T13:55:41.313597+00:00
 
+Create a Real-time Protection Policy for Isolation (Targeted RBI) - Netskope Technical Documentation
 Create a Real-time Protection Policy for Isolation (Targeted RBI)
 Policies are defined using a set of variables. These variables define the criteria for detecting policy violations.
 For descriptions for each of the variables used, refer to Real-time Protection
@@ -324,9 +325,8 @@ Create a Real-time Protection Policy for Isolation (Targeted RBI)
 ## Create a Real-time Protection Policy for Web Categories
 **URL:** https://docs.netskope.com/en/create-a-real-time-protection-policy-for-web-categories
 **Last Modified:** 2026-08-18T17:43:31+00:00
-**Scraped:** 2026-12-30T13:41:52.197021+00:00
+**Scraped:** 2026-12-31T13:55:44.517475+00:00
 
-Create a Real-time Protection Policy for Web Categories - Netskope Technical Documentation
 Create a Real-time Protection Policy for Web Categories
 When you have visibility into the web traffic and the activities performed by users, the next step is to define policies to enforce your business rules. Policies allow you to enforce an action (like block) based on web categories, users and groups, app activity, and so on. In addition to this, you can also define data loss prevention (DLP) and threat protection profiles to inspect traffic to prevent sensitive and critical data leaks and exposure. For a more detailed view of each policy, click the expand icon adjacent to the name of the policy.
 You can move policies by dragging the icon beside the policy name. For more options, like cloning a policy, click the three dots to the far right of this policy to open a menu that enables you to clone, revert, disable, move, and delete policies.
@@ -372,8 +372,9 @@ Create a Real-time Protection Policy for Web Categories
 ## Creating a Threat Protection Policy for Real-time Protection
 **URL:** https://docs.netskope.com/en/creating-a-threat-protection-policy-for-real-time-protection
 **Last Modified:** 2025-09-03T18:23:19+00:00
-**Scraped:** 2026-12-30T13:42:20.529142+00:00
+**Scraped:** 2026-12-31T13:56:13.139578+00:00
 
+Creating a Threat Protection Policy for Real-time Protection - Netskope Technical Documentation
 Creating a Threat Protection Policy for Real-time Protection
 Netskope can scan files stored in your cloud storage applications for malware. Real-time Protection policies scan files for malware by default. For added protection, optional configurations include allowlist and blocklist file hash lists for malware detection, and integrating Carbon Black for endpoint protection to use remediation profiles while creating an Real-time Protection policy.
 To use the optional configurations in a Real-time Protection policy, configure these options before creating the Real-time Protection policy:
@@ -450,7 +451,7 @@ Creating a Threat Protection Policy for Real-time Protection
 ## Real-time Protection for Public Cloud
 **URL:** https://docs.netskope.com/en/real-time-protection-for-public-cloud
 **Last Modified:** 2025-08-31T01:50:20+00:00
-**Scraped:** 2026-12-30T13:46:26.303362+00:00
+**Scraped:** 2026-12-31T14:00:21.255754+00:00
 
 Real-time Protection for Public Cloud - Netskope Technical Documentation
 Real-time Protection for Public Cloud
@@ -468,7 +469,7 @@ Real-time Protection for Public Cloud
 ## Supported AWS Entities for Real-time Protection
 **URL:** https://docs.netskope.com/en/supported-aws-entities-for-real-time-protection
 **Last Modified:** 2025-08-31T01:50:21+00:00
-**Scraped:** 2026-12-30T13:47:57.625963+00:00
+**Scraped:** 2026-12-31T14:01:54.801671+00:00
 
 Supported AWS Entities for Real-time Protection
 Netskope for IaaS Real-time Protection provides robust real-time activity monitoring and enforcement for AWS Services across API and Browser/Console traffic. The following table provides the list of AWS services that are supported for Real-time Protection.
@@ -39592,9 +39593,8 @@ Supported AWS Entities for Real-time Protection - Netskope Technical Documentati
 ## Configure Real-time Protection Policies for Email Outbound
 **URL:** https://docs.netskope.com/en/configure-real-time-protection-policies-for-email-outbound
 **Last Modified:** 2026-09-28T21:15:21+00:00
-**Scraped:** 2026-12-30T13:50:58.682525+00:00
+**Scraped:** 2026-12-31T14:04:57.878770+00:00
 
-Configure Real-time Protection Policies for Email Outbound - Netskope Technical Documentation
 Configure Real-time Protection Policies for Email Outbound
 Real-time Protection policies enable Netskope to scan outgoing emails for DLP violations. This protection is done as emails are received from Microsoft Exchange or Gmail and processed by the SMTP Proxy which allows data to be examined and protected in real time.
 In the Netskope UI, navigate to
@@ -39719,7 +39719,7 @@ Configure Real-time Protection Policies for Email Outbound
 ## Create a Real-time Protection Policy for Threat Exchange File Hashes
 **URL:** https://docs.netskope.com/en/create-a-real-time-protection-policy-for-threat-exchange-file-hashes
 **Last Modified:** 2026-03-21T02:26:06+00:00
-**Scraped:** 2026-12-30T13:51:12.314503+00:00
+**Scraped:** 2026-12-31T14:05:11.690071+00:00
 
 Create a Real-time Protection Policy for Threat Exchange File Hashes - Netskope Technical Documentation
 Create a Real-time Protection Policy for Threat Exchange File Hashes
@@ -39749,7 +39749,7 @@ Create a Real-time Protection Policy for Threat Exchange File Hashes
 ## Supported GCP Entities for Real-time Protection
 **URL:** https://docs.netskope.com/en/supported-gcp-entities-for-real-time-protection
 **Last Modified:** 2025-08-31T01:50:21+00:00
-**Scraped:** 2026-12-30T13:59:36.309241+00:00
+**Scraped:** 2026-12-31T14:13:40.393629+00:00
 
 Supported GCP Entities for Real-time Protection - Netskope Technical Documentation
 Supported GCP Entities for Real-time Protection
@@ -53619,7 +53619,7 @@ Supported GCP Entities for Real-time Protection
 ## Configuring Real-time Protection Policies
 **URL:** https://docs.netskope.com/en/configuring-real-time-protection-policies
 **Last Modified:** 2026-12-17T07:03:59+00:00
-**Scraped:** 2026-12-30T14:00:28.482269+00:00
+**Scraped:** 2026-12-31T14:14:33.097290+00:00
 
 Configuring Real-time Protection Policies - Netskope Technical Documentation
 Configuring Real-time Protection Policies
@@ -54005,8 +54005,9 @@ Configuring Real-time Protection Policies
 ## Real-time Protection for IaaS
 **URL:** https://docs.netskope.com/en/real-time-protection-for-iaas
 **Last Modified:** 2025-08-31T01:50:20+00:00
-**Scraped:** 2026-12-30T14:00:30.574709+00:00
+**Scraped:** 2026-12-31T14:14:35.206881+00:00
 
+Real-time Protection for IaaS - Netskope Technical Documentation
 Real-time Protection for IaaS
 You can define granular
 Real-time Protection policies
@@ -54087,9 +54088,8 @@ Real-time Protection for IaaS
 ## Real-time Protection Policies for MCP Security
 **URL:** https://docs.netskope.com/en/real-time-protection-policies-for-mcp-security
 **Last Modified:** 2026-11-13T00:03:20+00:00
-**Scraped:** 2026-12-30T14:14:08.354498+00:00
+**Scraped:** 2026-12-31T14:28:21.135206+00:00
 
-Real-time Protection Policies for MCP Security - Netskope Technical Documentation
 Real-time Protection Policies for MCP Security
 Real-time Protection (RTP) policies for Model Context Protocol (MCP) security let you control communications between AI agents and MCP servers — the third-party services that expose tools, prompts, and resources to those agents. You can create sophisticated RTP policies specifically for MCP traffic to allow, alert, or block communications based on the destination server, the category of server, specific protocol activities, CCL score or the MCP protocol version in use.
 To use CCL scrore as a criteria, set the
@@ -54197,7 +54197,7 @@ Real-time Protection Policies for MCP Security
 ## Creating an AI Guardrails Policy for Real-time Protection
 **URL:** https://docs.netskope.com/en/creating-an-ai-security-guardrails-policy-for-real-time-protection
 **Last Modified:** 2026-05-07T16:02:42+00:00
-**Scraped:** 2026-12-30T14:15:14.768649+00:00
+**Scraped:** 2026-12-31T14:29:27.692542+00:00
 
 Creating an AI Guardrails Policy for Real-time Protection
 After creating an
@@ -54292,8 +54292,9 @@ Creating an AI Guardrails Policy for Real-time Protection
 ## Create an Agent Action Control Policy for Real-time Protection
 **URL:** https://docs.netskope.com/en/create-an-agent-action-control-policy-for-real-time-protection
 **Last Modified:** 2026-12-01T23:12:01+00:00
-**Scraped:** 2026-12-30T14:17:06.455425+00:00
+**Scraped:** 2026-12-31T14:31:20.599020+00:00
 
+Create an Agent Action Control Policy for Real-time Protection - Netskope Technical Documentation
 Create an Agent Action Control Policy for Real-time Protection
 To regulate and control the actions performed by agents across your organization, you need a Real-time Protection policy so you can apply the policy to the agents across your organization.
 To create an Agent Action Control policy for Real-time Protection:
@@ -54359,13 +54360,12 @@ Apply Changes
 After creating an Agent Action Control policy, you can view the matched policy alerts in Skope IT.
 In this Topic
 Create an Agent Action Control Policy for Real-time Protection
-Create an Agent Action Control Policy for Real-time Protection - Netskope Technical Documentation
 
 ---
 ## Manage Certificates for VPE-SWG
 **URL:** https://docs.netskope.com/en/manage-certificates-for-vpe-swg
 **Last Modified:** 2026-10-30T16:10:09+00:00
-**Scraped:** 2026-12-30T14:21:26.330919+00:00
+**Scraped:** 2026-12-31T14:35:43.010509+00:00
 
 Manage Certificates for VPE-SWG - Netskope Technical Documentation
 Manage Certificates for VPE-SWG
@@ -54421,9 +54421,8 @@ Manage Certificates for VPE-SWG
 ## Netskope Secure Web Gateway
 **URL:** https://docs.netskope.com/en/netskope-secure-web-gateway
 **Last Modified:** 2026-11-12T05:11:30+00:00
-**Scraped:** 2026-12-30T14:23:24.806211+00:00
+**Scraped:** 2026-12-31T14:37:42.305839+00:00
 
-Netskope Secure Web Gateway - Netskope Technical Documentation
 Netskope Secure Web Gateway
 A
 secure web gateway (SWG)
@@ -54448,6 +54447,6 @@ Netskope Secure Web Gateway
 ## Real-time Protection - Netskope Technical Documentation
 **URL:** https://docs.netskope.com/en/real-time-protection
 **Last Modified:** 2026-12-15T06:01:52+00:00
-**Scraped:** 2026-12-30T14:23:27.944494+00:00
+**Scraped:** 2026-12-31T14:37:45.466872+00:00
 
 Real-time Protection - Netskope Technical Documentation
