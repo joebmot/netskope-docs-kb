@@ -1,12 +1,12 @@
 # Netskope Docs — Logging Siem
-_Generated: 2026-12-31 14:59 UTC_
-_Pages: 114_
+_Generated: 2027-01-01 15:35 UTC_
+_Pages: 115_
 
 ---
 ## Configure a Custom Log Parser
 **URL:** https://docs.netskope.com/en/configure-a-custom-log-parser
 **Last Modified:** 2025-08-31T01:50:04+00:00
-**Scraped:** 2026-12-31T13:54:43.629535+00:00
+**Scraped:** 2027-01-01T14:30:42.716056+00:00
 
 Configure a Custom Log Parser - Netskope Technical Documentation
 Configure a Custom Log Parser
@@ -160,7 +160,7 @@ Configure a Custom Log Parser
 ## Discover Operational Technology in Device Intelligence
 **URL:** https://docs.netskope.com/en/discover-operational-technology-in-netskope-iot-security
 **Last Modified:** 2025-08-31T01:47:50+00:00
-**Scraped:** 2026-12-31T13:56:53.814342+00:00
+**Scraped:** 2027-01-01T14:32:51.009778+00:00
 
 Discover Operational Technology in Device Intelligence - Netskope Technical Documentation
 Discover Operational Technology in Device Intelligence
@@ -179,7 +179,7 @@ Discover Operational Technology in Device Intelligence
 ## How to View “Netskope Audit Log Permissions – Read and Create” in Salesforce Profiles
 **URL:** https://docs.netskope.com/en/how-to-view-netskope-audit-log-permissions-read-and-create-in-salesforce-profiles
 **Last Modified:** 2025-09-01T12:32:33+00:00
-**Scraped:** 2026-12-31T13:58:11.652524+00:00
+**Scraped:** 2027-01-01T14:34:07.940852+00:00
 
 How to View “Netskope Audit Log Permissions – Read and Create” in Salesforce Profiles - Netskope Technical Documentation
 How to View “Netskope Audit Log Permissions – Read and Create” in Salesforce Profiles
@@ -233,7 +233,7 @@ How to View “Netskope Audit Log Permissions – Read and Create” in Salesfor
 ## How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles
 **URL:** https://docs.netskope.com/en/how-to-assign-netskope-audit-log-permissions-read-and-create-to-salesforce-profiles
 **Last Modified:** 2025-09-01T12:32:34+00:00
-**Scraped:** 2026-12-31T13:58:12.706587+00:00
+**Scraped:** 2027-01-01T14:34:08.994794+00:00
 
 How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles - Netskope Technical Documentation
 How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesforce Profiles
@@ -330,7 +330,7 @@ How to Assign “Netskope Audit Log Permissions - Read and Create” to Salesfor
 ## Key-Value Log Type
 **URL:** https://docs.netskope.com/en/key-value-log-type
 **Last Modified:** 2025-08-31T01:50:06+00:00
-**Scraped:** 2026-12-31T13:58:38.164813+00:00
+**Scraped:** 2027-01-01T14:34:34.145631+00:00
 
 Key-Value Log Type - Netskope Technical Documentation
 Key-Value Log Type
@@ -370,7 +370,7 @@ Key-Value Log Type
 ## Upload Logs from Mac or Linux using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-from-mac-or-linux-using-sftp
 **Last Modified:** 2025-08-31T01:50:04+00:00
-**Scraped:** 2026-12-31T14:02:12.943336+00:00
+**Scraped:** 2027-01-01T14:38:05.537786+00:00
 
 Upload Logs from Mac or Linux using SFTP - Netskope Technical Documentation
 Upload Logs from Mac or Linux using SFTP
@@ -411,9 +411,8 @@ Upload Logs from Mac or Linux using SFTP
 ## Upload Logs from Windows using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-from-windows-using-sftp
 **Last Modified:** 2025-08-31T01:50:03+00:00
-**Scraped:** 2026-12-31T14:02:15.054530+00:00
+**Scraped:** 2027-01-01T14:38:07.629507+00:00
 
-Upload Logs from Windows using SFTP - Netskope Technical Documentation
 Upload Logs from Windows using SFTP
 Make sure your log files have the
 .log
@@ -476,7 +475,7 @@ Upload Logs from Windows using SFTP
 ## Upload Logs to the Netskope Cloud
 **URL:** https://docs.netskope.com/en/upload-logs-to-the-netskope-cloud
 **Last Modified:** 2025-08-31T01:50:01+00:00
-**Scraped:** 2026-12-31T14:02:16.113280+00:00
+**Scraped:** 2027-01-01T14:38:08.672376+00:00
 
 Upload Logs to the Netskope Cloud - Netskope Technical Documentation
 Upload Logs to the Netskope Cloud
@@ -491,9 +490,8 @@ Upload Logs to the Netskope Cloud
 ## Action Logs
 **URL:** https://docs.netskope.com/en/user-risk-exchange-action-logs
 **Last Modified:** 2026-02-05T19:31:52+00:00
-**Scraped:** 2026-12-31T14:04:10.334854+00:00
+**Scraped:** 2027-01-01T14:40:01.624199+00:00
 
-Action Logs - Netskope Technical Documentation
 Action Logs
 Action logs are logs of actions performed on users or hosts. A write-access user can view and filter through action logs to view actions taken.
 Go to
@@ -508,9 +506,8 @@ Action Logs
 ## AWS CloudTrail Lake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-cloudtrail-lake-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:43:40+00:00
-**Scraped:** 2026-12-31T14:04:13.535658+00:00
+**Scraped:** 2027-01-01T14:40:04.784509+00:00
 
-AWS CloudTrail Lake Plugin for Log Shipper - Netskope Technical Documentation
 AWS CloudTrail Lake Plugin for Log Shipper
 This document explains how to configure the AWS Cloudtrail Lake plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows ingestion of Netskope events and alerts into your CloudTrail event data store.
 Prerequisites
@@ -703,7 +700,7 @@ AWS CloudTrail Lake Plugin for Log Shipper
 ## AWS S3 Events and Alerts Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-s3-events-alerts-plugin-for-log-shipper
 **Last Modified:** 2026-08-26T00:55:59+00:00
-**Scraped:** 2026-12-31T14:04:17.919819+00:00
+**Scraped:** 2027-01-01T14:40:09.136956+00:00
 
 AWS S3 Events and Alerts Plugin for Log Shipper - Netskope Technical Documentation
 AWS S3 Events and Alerts Plugin for Log Shipper
@@ -1569,9 +1566,8 @@ AWS S3 Events and Alerts Plugin for Log Shipper
 ## AWS S3 WebTx Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-s3-webtx-plugin-for-log-shipper
 **Last Modified:** 2026-11-19T00:50:46+00:00
-**Scraped:** 2026-12-31T14:04:20.171125+00:00
+**Scraped:** 2027-01-01T14:40:11.330111+00:00
 
-AWS S3 WebTx Plugin for Log Shipper - Netskope Technical Documentation
 AWS S3 WebTx Plugin for Log Shipper
 Release Notes
 1.3.0
@@ -2546,7 +2542,7 @@ AWS S3 WebTx Plugin for Log Shipper
 ## Google Chronicle Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/chronicle-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:52:35+00:00
-**Scraped:** 2026-12-31T14:04:26.677568+00:00
+**Scraped:** 2027-01-01T14:40:17.726638+00:00
 
 Google Chronicle Plugin for Log Shipper - Netskope Technical Documentation
 Google Chronicle Plugin for Log Shipper
@@ -2840,9 +2836,8 @@ Google Chronicle Plugin for Log Shipper
 ## Configure 3rd-party Log Shipper Plugins
 **URL:** https://docs.netskope.com/en/configure-3rd-party-log-shipper-plugins
 **Last Modified:** 2026-11-24T02:19:26+00:00
-**Scraped:** 2026-12-31T14:04:32.325319+00:00
+**Scraped:** 2027-01-01T14:40:23.019974+00:00
 
-Configure 3rd-party Log Shipper Plugins - Netskope Technical Documentation
 Configure 3rd-party Log Shipper Plugins
 Only write-access users can configure Log Shipper plugins. Log Shipper comes with the library of supported plugins. Plugins can be easily configured to ingest logs into multiple 3rd-party SIEM platforms by following the applicable plugin guide.
 You can also disable, enable, or delete existing plugin configurations. Log Shipper can be configured with multiple plugins to the same system for different workflows from either the same Netskope tenant or multiple Netskope tenants.
@@ -2890,7 +2885,7 @@ Configure 3rd-party Log Shipper Plugins
 ## Configure Log Shipper Log Delivery
 **URL:** https://docs.netskope.com/en/configure-log-shipper-siem-mappings
 **Last Modified:** 2025-10-31T05:13:27+00:00
-**Scraped:** 2026-12-31T14:04:49.385250+00:00
+**Scraped:** 2027-01-01T14:40:39.800004+00:00
 
 Configure Log Shipper Log Delivery - Netskope Technical Documentation
 Configure Log Shipper Log Delivery
@@ -2924,7 +2919,7 @@ Configure Log Shipper Log Delivery
 ## Elastic Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/elastic-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:52:10+00:00
-**Scraped:** 2026-12-31T14:05:25.594955+00:00
+**Scraped:** 2027-01-01T14:41:15.968130+00:00
 
 Elastic Plugin for Log Shipper - Netskope Technical Documentation
 Elastic Plugin for Log Shipper
@@ -3144,8 +3139,9 @@ Elastic Plugin for Log Shipper
 ## Google Cloud Storage Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/google-cloud-storage-plugin-for-log-shipper
 **Last Modified:** 2026-12-16T02:11:21+00:00
-**Scraped:** 2026-12-31T14:05:34.386189+00:00
+**Scraped:** 2027-01-01T14:41:24.409895+00:00
 
+Google Cloud Storage Plugin for Log Shipper - Netskope Technical Documentation
 Google Cloud Storage Plugin for Log Shipper
 Release Notes
 2.0.0 (Requires minimum Cloud Exchange version 6.1.0)
@@ -3449,9 +3445,8 @@ Google Cloud Storage Plugin for Log Shipper
 ## Google Cloud SCC Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/google-cloud-scc-plugin-for-log-shipper
 **Last Modified:** 2026-05-28T22:06:32+00:00
-**Scraped:** 2026-12-31T14:05:35.486868+00:00
+**Scraped:** 2027-01-01T14:41:25.506850+00:00
 
-Google Cloud SCC Plugin for Log Shipper - Netskope Technical Documentation
 Google Cloud SCC Plugin for Log Shipper
 This document explains how to configure your Google Cloud SCC plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows ingestion of Netskope alerts and events into your Goggle Cloud SCC tenant in JSON format.
 Prerequisites
@@ -3852,7 +3847,7 @@ Google Cloud SCC Plugin for Log Shipper
 ## Logging
 **URL:** https://docs.netskope.com/en/logging
 **Last Modified:** 2025-10-31T01:16:14+00:00
-**Scraped:** 2026-12-31T14:05:50.351497+00:00
+**Scraped:** 2027-01-01T14:41:40.183233+00:00
 
 Logging - Netskope Technical Documentation
 Logging
@@ -3897,7 +3892,7 @@ Logging
 ## Logs
 **URL:** https://docs.netskope.com/en/logs
 **Last Modified:** 2025-10-31T01:27:09+00:00
-**Scraped:** 2026-12-31T14:05:52.495567+00:00
+**Scraped:** 2027-01-01T14:41:42.300188+00:00
 
 Logs - Netskope Technical Documentation
 Logs
@@ -3925,9 +3920,8 @@ Logs
 ## Manage Log Shipper Business Rules
 **URL:** https://docs.netskope.com/en/manage-log-shipper-business-rules
 **Last Modified:** 2025-10-31T05:03:29+00:00
-**Scraped:** 2026-12-31T14:05:54.634779+00:00
+**Scraped:** 2027-01-01T14:41:44.404753+00:00
 
-Manage Log Shipper Business Rules - Netskope Technical Documentation
 Manage Log Shipper Business Rules
 Only write-access users can manage Log Shipper Business Rules.
 View Log Shipper Business Rules
@@ -3971,7 +3965,7 @@ Manage Log Shipper Business Rules
 ## Microsoft Sentinel Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-sentinel-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:38:02+00:00
-**Scraped:** 2026-12-31T14:06:03.307261+00:00
+**Scraped:** 2027-01-01T14:41:53.175564+00:00
 
 Microsoft Sentinel Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Sentinel Plugin for Log Shipper
@@ -4265,8 +4259,9 @@ Microsoft Sentinel Plugin for Log Shipper
 ## Microsoft Azure Cloud Storage Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-storage-plugin-for-log-shipper
 **Last Modified:** 2026-12-16T04:58:05+00:00
-**Scraped:** 2026-12-31T14:06:04.396140+00:00
+**Scraped:** 2027-01-01T14:41:54.228263+00:00
 
+Microsoft Azure Cloud Storage Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Cloud Storage Plugin for Log Shipper
 Release Notes
 1.1.0 (Requires minimum Cloud Exchange version 6.1.0)
@@ -4593,8 +4588,9 @@ Microsoft Azure Cloud Storage Plugin for Log Shipper
 ## Microsoft Azure Monitor Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-monitor-plugin-for-log-shipper
 **Last Modified:** 2026-11-17T01:15:25+00:00
-**Scraped:** 2026-12-31T14:06:05.497164+00:00
+**Scraped:** 2027-01-01T14:41:55.315737+00:00
 
+Microsoft Azure Monitor Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Monitor Plugin for Log Shipper
 Release Notes
 2.1.0 (Requires minimum Cloud Exchange version 6.1.0)
@@ -4982,7 +4978,7 @@ Microsoft Azure Monitor Plugin for Log Shipper
 ## Microsoft Defender for Cloud Apps Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-defender-for-cloud-apps-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:56:56+00:00
-**Scraped:** 2026-12-31T14:06:08.760192+00:00
+**Scraped:** 2027-01-01T14:41:58.539549+00:00
 
 Microsoft Defender for Cloud Apps Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Defender for Cloud Apps Plugin for Log Shipper
@@ -5410,8 +5406,9 @@ Microsoft Defender for Cloud Apps Plugin for Log Shipper
 ## Rapid7 Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/rapid7-plugin-for-log-shipper
 **Last Modified:** 2026-11-23T23:50:38+00:00
-**Scraped:** 2026-12-31T14:06:46.681529+00:00
+**Scraped:** 2027-01-01T14:42:35.617246+00:00
 
+Rapid7 Plugin for Log Shipper - Netskope Technical Documentation
 Rapid7 Plugin for Log Shipper
 Release Notes
 3.2.0
@@ -5710,7 +5707,7 @@ Rapid7 Plugin for Log Shipper
 ## QRadar Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/qradar-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T20:37:42+00:00
-**Scraped:** 2026-12-31T14:06:47.789233+00:00
+**Scraped:** 2027-01-01T14:42:36.710580+00:00
 
 QRadar Plugin for Log Shipper - Netskope Technical Documentation
 QRadar Plugin for Log Shipper
@@ -6240,7 +6237,7 @@ QRadar Plugin for Log Shipper
 ## Sophos Fusion Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/sophos-fusion-plugin-for-log-shipper
 **Last Modified:** 2026-11-20T01:30:21+00:00
-**Scraped:** 2026-12-31T14:07:00.579537+00:00
+**Scraped:** 2027-01-01T14:42:49.725895+00:00
 
 Sophos Fusion Plugin for Log Shipper - Netskope Technical Documentation
 Sophos Fusion Plugin for Log Shipper
@@ -6686,8 +6683,9 @@ Sophos Fusion Plugin for Log Shipper
 ## Syslog Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/syslog-plugin-for-log-shipper
 **Last Modified:** 2026-12-16T19:24:31+00:00
-**Scraped:** 2026-12-31T14:07:17.858275+00:00
+**Scraped:** 2027-01-01T14:43:06.850743+00:00
 
+Syslog Plugin for Log Shipper - Netskope Technical Documentation
 Syslog Plugin for Log Shipper
 Release Notes
 4.2.0 (Minimum required Cloud Exchange version 6.1.0)
@@ -7107,7 +7105,7 @@ Syslog Plugin for Log Shipper
 ## Update Configured Log Shipper Plugins
 **URL:** https://docs.netskope.com/en/update-configured-log-shipper-plugins-2
 **Last Modified:** 2026-10-29T19:22:39+00:00
-**Scraped:** 2026-12-31T14:07:26.532379+00:00
+**Scraped:** 2027-01-01T14:43:15.489106+00:00
 
 Update Configured Log Shipper Plugins - Netskope Technical Documentation
 Update Configured Log Shipper Plugins
@@ -7120,7 +7118,7 @@ Update Configured Log Shipper Plugins
 ## Get Log Upload Token
 **URL:** https://docs.netskope.com/en/get-log-upload-token
 **Last Modified:** 2025-08-31T01:39:22+00:00
-**Scraped:** 2026-12-31T14:09:34.753727+00:00
+**Scraped:** 2027-01-01T14:45:21.972422+00:00
 
 Get Log Upload Token - Netskope Technical Documentation
 Get Log Upload Token
@@ -7138,7 +7136,7 @@ Get Log Upload Token
 ## Import and Export CSA Custom Rules
 **URL:** https://docs.netskope.com/en/import-and-export-csa-custom-rules
 **Last Modified:** 2025-08-31T01:39:40+00:00
-**Scraped:** 2026-12-31T14:09:42.165988+00:00
+**Scraped:** 2027-01-01T14:45:29.304511+00:00
 
 Import and Export CSA Custom Rules - Netskope Technical Documentation
 Import and Export CSA Custom Rules
@@ -7269,7 +7267,7 @@ Import and Export CSA Custom Rules
 ## Set Log In Attempts
 **URL:** https://docs.netskope.com/en/set-log-in-attempts-85093
 **Last Modified:** 2025-08-31T01:38:53+00:00
-**Scraped:** 2026-12-31T14:10:32.438499+00:00
+**Scraped:** 2027-01-01T14:46:19.001946+00:00
 
 Set Log In Attempts - Netskope Technical Documentation
 Set Log In Attempts
@@ -7289,7 +7287,7 @@ Set Log In Attempts
 ## Set Log In Attempts
 **URL:** https://docs.netskope.com/en/set-log-in-attempts
 **Last Modified:** 2025-09-01T12:45:32+00:00
-**Scraped:** 2026-12-31T14:10:34.555062+00:00
+**Scraped:** 2027-01-01T14:46:21.099424+00:00
 
 Set Log In Attempts - Netskope Technical Documentation
 Set Log In Attempts
@@ -7309,9 +7307,8 @@ Set Log In Attempts
 ## Using the REST API v2 dataexport  Iterator Endpoints
 **URL:** https://docs.netskope.com/en/using-the-rest-api-v2-dataexport-iterator-endpoints
 **Last Modified:** 2026-05-01T16:03:26+00:00
-**Scraped:** 2026-12-31T14:11:09.377658+00:00
+**Scraped:** 2027-01-01T14:46:55.946850+00:00
 
-Using the REST API v2 dataexport Iterator Endpoints - Netskope Technical Documentation
 Using the REST API v2 dataexport  Iterator Endpoints
 The Netskope
 dataexport
@@ -7472,7 +7469,7 @@ Using the REST API v2 dataexport  Iterator Endpoints
 ## Advanced Log Upload Commands
 **URL:** https://docs.netskope.com/en/advanced-log-upload-commands-144862
 **Last Modified:** 2026-08-18T17:37:06+00:00
-**Scraped:** 2026-12-31T14:11:19.988687+00:00
+**Scraped:** 2027-01-01T14:47:06.431651+00:00
 
 Advanced Log Upload Commands - Netskope Technical Documentation
 Advanced Log Upload Commands
@@ -7525,7 +7522,7 @@ Advanced Log Upload Commands
 ## Advanced Log Upload Commands
 **URL:** https://docs.netskope.com/en/advanced-log-upload-commands
 **Last Modified:** 2026-08-18T17:18:26+00:00
-**Scraped:** 2026-12-31T14:11:22.094507+00:00
+**Scraped:** 2027-01-01T14:47:08.530658+00:00
 
 Advanced Log Upload Commands - Netskope Technical Documentation
 Advanced Log Upload Commands
@@ -7578,7 +7575,7 @@ Advanced Log Upload Commands
 ## Configure a Login Banner
 **URL:** https://docs.netskope.com/en/configure-a-login-banner
 **Last Modified:** 2026-08-18T17:02:48+00:00
-**Scraped:** 2026-12-31T14:11:31.983734+00:00
+**Scraped:** 2027-01-01T14:47:17.918882+00:00
 
 Configure a Login Banner - Netskope Technical Documentation
 Configure a Login Banner
@@ -7599,7 +7596,7 @@ Configure a Login Banner
 ## Configure a Login Banner
 **URL:** https://docs.netskope.com/en/configure-a-login-banner-144852
 **Last Modified:** 2026-08-11T11:31:41+00:00
-**Scraped:** 2026-12-31T14:11:34.118553+00:00
+**Scraped:** 2027-01-01T14:47:20.008427+00:00
 
 Configure a Login Banner - Netskope Technical Documentation
 Configure a Login Banner
@@ -7620,7 +7617,7 @@ Configure a Login Banner
 ## Configure Log Uploads
 **URL:** https://docs.netskope.com/en/configure-log-uploads-355003
 **Last Modified:** 2026-08-18T17:18:39+00:00
-**Scraped:** 2026-12-31T14:11:40.455242+00:00
+**Scraped:** 2027-01-01T14:47:26.309804+00:00
 
 Configure Log Uploads - Netskope Technical Documentation
 Configure Log Uploads
@@ -7648,7 +7645,7 @@ Configure Log Uploads
 ## Configure Log Uploads
 **URL:** https://docs.netskope.com/en/configure-log-uploads
 **Last Modified:** 2026-08-18T17:38:16+00:00
-**Scraped:** 2026-12-31T14:11:43.612122+00:00
+**Scraped:** 2027-01-01T14:47:29.446862+00:00
 
 Configure Log Uploads - Netskope Technical Documentation
 Configure Log Uploads
@@ -7670,7 +7667,7 @@ Configure Log Uploads
 ## Configure NFS on the Log Parser Appliance
 **URL:** https://docs.netskope.com/en/configure-nfs-on-the-log-parser-appliance
 **Last Modified:** 2026-08-18T17:18:27+00:00
-**Scraped:** 2026-12-31T14:11:44.691008+00:00
+**Scraped:** 2027-01-01T14:47:30.502054+00:00
 
 Configure NFS on the Log Parser Appliance - Netskope Technical Documentation
 Configure NFS on the Log Parser Appliance
@@ -7749,7 +7746,7 @@ Configure NFS on the Log Parser Appliance
 ## Configure SSH Keys for Log Uploads
 **URL:** https://docs.netskope.com/en/configure-ssh-keys-for-log-uploads-144858
 **Last Modified:** 2026-08-18T17:04:04+00:00
-**Scraped:** 2026-12-31T14:11:51.005026+00:00
+**Scraped:** 2027-01-01T14:47:36.765019+00:00
 
 Configure SSH Keys for Log Uploads - Netskope Technical Documentation
 Configure SSH Keys for Log Uploads
@@ -7805,7 +7802,7 @@ Configure SSH Keys for Log Uploads
 ## Configure Syslog on the Appliance
 **URL:** https://docs.netskope.com/en/configure-syslog-on-the-appliance
 **Last Modified:** 2026-08-18T17:03:58+00:00
-**Scraped:** 2026-12-31T14:11:52.062409+00:00
+**Scraped:** 2027-01-01T14:47:37.813516+00:00
 
 Configure Syslog on the Appliance - Netskope Technical Documentation
 Configure Syslog on the Appliance
@@ -7926,7 +7923,7 @@ Configure Syslog on the Appliance
 ## Configure SSH Keys for Log Uploads
 **URL:** https://docs.netskope.com/en/configure-ssh-keys-for-log-uploads
 **Last Modified:** 2026-08-18T17:04:00+00:00
-**Scraped:** 2026-12-31T14:11:53.116187+00:00
+**Scraped:** 2027-01-01T14:47:38.854727+00:00
 
 Configure SSH Keys for Log Uploads - Netskope Technical Documentation
 Configure SSH Keys for Log Uploads
@@ -7982,7 +7979,7 @@ Configure SSH Keys for Log Uploads
 ## Configure Syslog on the OPLP
 **URL:** https://docs.netskope.com/en/configure-syslog-on-the-oplp
 **Last Modified:** 2026-08-18T17:04:02+00:00
-**Scraped:** 2026-12-31T14:11:55.222598+00:00
+**Scraped:** 2027-01-01T14:47:40.946765+00:00
 
 Configure Syslog on the OPLP - Netskope Technical Documentation
 Configure Syslog on the OPLP
@@ -8116,7 +8113,7 @@ Configure Syslog on the OPLP
 ## Configure the Log Parser Appliance on the Management Plane
 **URL:** https://docs.netskope.com/en/configure-the-log-parser-appliance-on-the-management-plane
 **Last Modified:** 2026-08-18T17:38:12+00:00
-**Scraped:** 2026-12-31T14:12:00.479305+00:00
+**Scraped:** 2027-01-01T14:47:46.167029+00:00
 
 Configure the Log Parser Appliance on the Management Plane - Netskope Technical Documentation
 Configure the Log Parser Appliance on the Management Plane
@@ -8196,7 +8193,7 @@ Configure the Log Parser Appliance on the Management Plane
 ## Enable Hashing and Redaction of Log Fields
 **URL:** https://docs.netskope.com/en/enable-hashing-and-redaction-of-log-fields
 **Last Modified:** 2026-08-18T17:22:10+00:00
-**Scraped:** 2026-12-31T14:12:12.099572+00:00
+**Scraped:** 2027-01-01T14:47:57.997165+00:00
 
 Enable Hashing and Redaction of Log Fields - Netskope Technical Documentation
 Enable Hashing and Redaction of Log Fields
@@ -8229,7 +8226,7 @@ Enable Hashing and Redaction of Log Fields
 ## Export or Import Configurations
 **URL:** https://docs.netskope.com/en/export-or-import-configurations
 **Last Modified:** 2026-08-18T17:37:11+00:00
-**Scraped:** 2026-12-31T14:12:21.638377+00:00
+**Scraped:** 2027-01-01T14:48:07.450585+00:00
 
 Export or Import Configurations - Netskope Technical Documentation
 Export or Import Configurations
@@ -8243,7 +8240,7 @@ Export or Import Configurations
 ## Exporting Configurations
 **URL:** https://docs.netskope.com/en/exporting-configurations
 **Last Modified:** 2026-08-18T17:14:13+00:00
-**Scraped:** 2026-12-31T14:12:23.773060+00:00
+**Scraped:** 2027-01-01T14:48:09.547196+00:00
 
 Exporting Configurations - Netskope Technical Documentation
 Exporting Configurations
@@ -8275,7 +8272,7 @@ Exporting Configurations
 ## Log in to the Appliance
 **URL:** https://docs.netskope.com/en/log-in-to-the-appliance
 **Last Modified:** 2026-08-18T17:18:40+00:00
-**Scraped:** 2026-12-31T14:12:40.020113+00:00
+**Scraped:** 2027-01-01T14:48:25.230989+00:00
 
 Log in to the Appliance - Netskope Technical Documentation
 Log in to the Appliance
@@ -8378,7 +8375,7 @@ Log in to the Appliance
 ## Monitor Log Processing Status using a Command Line Interface
 **URL:** https://docs.netskope.com/en/monitor-log-processing-status-using-a-command-line-interface
 **Last Modified:** 2026-08-18T17:15:08+00:00
-**Scraped:** 2026-12-31T14:12:48.468397+00:00
+**Scraped:** 2027-01-01T14:48:33.605833+00:00
 
 Monitor Log Processing Status using a Command Line Interface - Netskope Technical Documentation
 Monitor Log Processing Status using a Command Line Interface
@@ -8440,7 +8437,7 @@ Monitor Log Processing Status using a Command Line Interface
 ## Upload Logs from an Amazon S3 Bucket
 **URL:** https://docs.netskope.com/en/upload-logs-from-an-amazon-s3-bucket
 **Last Modified:** 2026-08-18T17:37:05+00:00
-**Scraped:** 2026-12-31T14:13:11.737087+00:00
+**Scraped:** 2027-01-01T14:48:56.739541+00:00
 
 Upload Logs from an Amazon S3 Bucket - Netskope Technical Documentation
 Upload Logs from an Amazon S3 Bucket
@@ -8477,7 +8474,7 @@ Upload Logs from an Amazon S3 Bucket
 ## Upload Logs using FTPS
 **URL:** https://docs.netskope.com/en/upload-logs-using-ftps
 **Last Modified:** 2026-08-18T17:18:25+00:00
-**Scraped:** 2026-12-31T14:13:12.792618+00:00
+**Scraped:** 2027-01-01T14:48:57.789966+00:00
 
 Upload Logs using FTPS - Netskope Technical Documentation
 Upload Logs using FTPS
@@ -8532,7 +8529,7 @@ Upload Logs using FTPS
 ## Upload Logs using FTPS
 **URL:** https://docs.netskope.com/en/upload-logs-using-ftps-158321
 **Last Modified:** 2026-08-18T17:37:04+00:00
-**Scraped:** 2026-12-31T14:13:14.896821+00:00
+**Scraped:** 2027-01-01T14:48:59.899498+00:00
 
 Upload Logs using FTPS - Netskope Technical Documentation
 Upload Logs using FTPS
@@ -8587,7 +8584,7 @@ Upload Logs using FTPS
 ## Upload Logs using SCP
 **URL:** https://docs.netskope.com/en/upload-logs-using-scp-158320
 **Last Modified:** 2026-08-18T17:37:03+00:00
-**Scraped:** 2026-12-31T14:13:15.947037+00:00
+**Scraped:** 2027-01-01T14:49:00.938019+00:00
 
 Upload Logs using SCP - Netskope Technical Documentation
 Upload Logs using SCP
@@ -8620,7 +8617,7 @@ Upload Logs using SCP
 ## Upload Logs using SCP
 **URL:** https://docs.netskope.com/en/upload-logs-using-scp
 **Last Modified:** 2026-08-18T17:18:26+00:00
-**Scraped:** 2026-12-31T14:13:17.014048+00:00
+**Scraped:** 2027-01-01T14:49:01.983763+00:00
 
 Upload Logs using SCP - Netskope Technical Documentation
 Upload Logs using SCP
@@ -8653,7 +8650,7 @@ Upload Logs using SCP
 ## Upload Logs using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-using-sftp-144860
 **Last Modified:** 2026-08-18T17:04:06+00:00
-**Scraped:** 2026-12-31T14:13:18.069167+00:00
+**Scraped:** 2027-01-01T14:49:03.025843+00:00
 
 Upload Logs using SFTP - Netskope Technical Documentation
 Upload Logs using SFTP
@@ -8751,7 +8748,7 @@ Upload Logs using SFTP
 ## Upload Logs using SFTP
 **URL:** https://docs.netskope.com/en/upload-logs-using-sftp
 **Last Modified:** 2026-08-18T17:18:24+00:00
-**Scraped:** 2026-12-31T14:13:20.187221+00:00
+**Scraped:** 2027-01-01T14:49:05.140395+00:00
 
 Upload Logs using SFTP - Netskope Technical Documentation
 Upload Logs using SFTP
@@ -8849,7 +8846,7 @@ Upload Logs using SFTP
 ## Verify the Log Parser Connection
 **URL:** https://docs.netskope.com/en/verify-the-log-parser-connection
 **Last Modified:** 2026-08-18T17:37:06+00:00
-**Scraped:** 2026-12-31T14:13:22.294565+00:00
+**Scraped:** 2027-01-01T14:49:07.231219+00:00
 
 Verify the Log Parser Connection - Netskope Technical Documentation
 Verify the Log Parser Connection
@@ -8865,7 +8862,7 @@ Verify the Log Parser Connection
 ## AWS Security Lake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/amazon-security-lake-plugin-for-log-shipper
 **Last Modified:** 2026-10-31T00:51:02+00:00
-**Scraped:** 2026-12-31T14:13:34.424326+00:00
+**Scraped:** 2027-01-01T14:49:18.908287+00:00
 
 AWS Security Lake Plugin for Log Shipper
 Release Notes
@@ -10108,8 +10105,9 @@ AWS Security Lake Plugin for Log Shipper
 ## App Catalog
 **URL:** https://docs.netskope.com/en/app-catalog
 **Last Modified:** 2026-12-28T08:52:10+00:00
-**Scraped:** 2026-12-31T14:13:35.500854+00:00
+**Scraped:** 2027-01-01T14:49:19.950840+00:00
 
+App Catalog - Netskope Technical Documentation
 App Catalog
 After you click Search the results display in the App Catalog page. This lists all the apps that meet your search criteria. You can change your search criteria from this page to further refine your search or click Clear to start over.
 Click any application to view
@@ -10143,7 +10141,7 @@ App Catalog
 ## 3rd Party App Risk Assessment Catalog
 **URL:** https://docs.netskope.com/en/3rd-party-app-risk-assessment-catalog
 **Last Modified:** 2026-10-27T06:59:46+00:00
-**Scraped:** 2026-12-31T14:13:53.142568+00:00
+**Scraped:** 2027-01-01T14:49:37.362656+00:00
 
 3rd Party App Risk Assessment Catalog - Netskope Technical Documentation
 3rd Party App Risk Assessment Catalog
@@ -10164,9 +10162,8 @@ In this Topic
 ## Kafka Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/kafka-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T01:59:24+00:00
-**Scraped:** 2026-12-31T14:14:05.112892+00:00
+**Scraped:** 2027-01-01T14:49:49.130794+00:00
 
-Kafka Plugin for Log Shipper - Netskope Technical Documentation
 Kafka Plugin for Log Shipper
 Release Notes
 1.1.1 (Required minimum CE version for this is 7.0.0)
@@ -10429,7 +10426,7 @@ Kafka Plugin for Log Shipper
 ## CrowdStrike LogScale Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/crowdstrike-logscale-plugin-for-log-shipper
 **Last Modified:** 2026-05-28T03:46:17+00:00
-**Scraped:** 2026-12-31T14:14:07.233685+00:00
+**Scraped:** 2027-01-01T14:49:51.591879+00:00
 
 CrowdStrike LogScale Plugin for Log Shipper
 This document explains how to ingest Netskope Alerts, Events, and Web transaction logs in JSON format from your Netskope tenant to the CrowdStrike LogScale  using Cloud Exchange with the CLS CrowdStrike LogScale plugin. The plugin transforms and ingests the alerts, events, and WebTX logs into the CrowdStrike LogScale HTTP Event Collector.
@@ -10616,9 +10613,8 @@ CrowdStrike LogScale Plugin for Log Shipper
 ## Bitsight ThirdPartyTrust Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/bitsight-thirdpartytrust-plugin-for-log-shipper
 **Last Modified:** 2026-05-28T22:51:59+00:00
-**Scraped:** 2026-12-31T14:14:17.835227+00:00
+**Scraped:** 2027-01-01T14:50:02.118698+00:00
 
-Bitsight ThirdPartyTrust Plugin for Log Shipper - Netskope Technical Documentation
 Bitsight ThirdPartyTrust Plugin for Log Shipper
 This document explains how to configure the ThirdPartyTrust plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This integration allows pushing alerts and events from Netskope to the ThirdPartyTrust platform.
 Prerequisites
@@ -10706,7 +10702,7 @@ Bitsight ThirdPartyTrust Plugin for Log Shipper
 ## Datadog Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/datadog-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:19:30+00:00
-**Scraped:** 2026-12-31T14:16:03.912339+00:00
+**Scraped:** 2027-01-01T14:51:46.880952+00:00
 
 Datadog Plugin for Log Shipper - Netskope Technical Documentation
 Datadog Plugin for Log Shipper
@@ -10939,7 +10935,7 @@ Datadog Plugin for Log Shipper
 ## Local Export Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/local-export-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:22:44+00:00
-**Scraped:** 2026-12-31T14:16:04.996302+00:00
+**Scraped:** 2027-01-01T14:51:47.954215+00:00
 
 Local Export Plugin for Log Shipper - Netskope Technical Documentation
 Local Export Plugin for Log Shipper
@@ -11117,7 +11113,7 @@ Local Export Plugin for Log Shipper
 ## AWS SQS Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-sqs-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:45:18+00:00
-**Scraped:** 2026-12-31T14:16:32.036187+00:00
+**Scraped:** 2027-01-01T14:52:14.677642+00:00
 
 AWS SQS Plugin for Log Shipper - Netskope Technical Documentation
 AWS SQS Plugin for Log Shipper
@@ -11710,7 +11706,7 @@ AWS SQS Plugin for Log Shipper
 ## Topologies
 **URL:** https://docs.netskope.com/en/topologies-sites
 **Last Modified:** 2026-09-24T01:28:22+00:00
-**Scraped:** 2026-12-31T14:17:28.640972+00:00
+**Scraped:** 2027-01-01T14:53:10.868672+00:00
 
 Topologies - Netskope Technical Documentation
 Topologies
@@ -11822,7 +11818,7 @@ Topologies
 ## Export 3rd Party App Data
 **URL:** https://docs.netskope.com/en/export-3rd-party-app-data
 **Last Modified:** 2025-08-31T01:47:01+00:00
-**Scraped:** 2026-12-31T14:18:14.609353+00:00
+**Scraped:** 2027-01-01T14:53:56.417936+00:00
 
 Export 3rd Party App Data - Netskope Technical Documentation
 Export 3rd Party App Data
@@ -11855,8 +11851,9 @@ Export 3rd Party App Data
 ## Log Shipper Plugin
 **URL:** https://docs.netskope.com/en/log-shipper-plugin
 **Last Modified:** 2026-12-21T12:09:12+00:00
-**Scraped:** 2026-12-31T14:18:35.176041+00:00
+**Scraped:** 2027-01-01T14:54:16.492708+00:00
 
+Log Shipper Plugin - Netskope Technical Documentation
 Log Shipper Plugin
 Release Notes
 2.3.1 (Requires minimum Cloud Exchange version 6.1.0 and minimum Netskope Provider version 1.6.1)
@@ -15088,9 +15085,8 @@ Log Shipper Plugin
 ## Cloud Exchange Logs Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/cloud-exchange-logs-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:46:33+00:00
-**Scraped:** 2026-12-31T14:18:40.788141+00:00
+**Scraped:** 2027-01-01T14:54:21.958315+00:00
 
-Cloud Exchange Logs Plugin for Log Shipper - Netskope Technical Documentation
 Cloud Exchange Logs Plugin for Log Shipper
 This document explains how to configure the Cloud Exchange Logs v2.1.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin is used to pull logs of type Debug, Information, Warning and Error from Cloud Exchange Logs. This plugin can be used as a source plugin that can be used to ingest data to the 3rd-party platforms.
 Prerequisites
@@ -15192,7 +15188,7 @@ Cloud Exchange Logs Plugin for Log Shipper
 ## Export DSPM Logs to Amazon S3
 **URL:** https://docs.netskope.com/en/publishing-dspm-activity-logs-to-s3
 **Last Modified:** 2026-06-20T01:07:48+00:00
-**Scraped:** 2026-12-31T14:19:27.908200+00:00
+**Scraped:** 2027-01-01T14:55:09.136152+00:00
 
 Export DSPM Logs to Amazon S3 - Netskope Technical Documentation
 Export DSPM Logs to Amazon S3
@@ -15386,9 +15382,8 @@ Export DSPM Logs to Amazon S3
 ## FortiSIEM Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/fortisiem-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:34:15+00:00
-**Scraped:** 2026-12-31T14:19:34.819759+00:00
+**Scraped:** 2027-01-01T14:55:15.591192+00:00
 
-FortiSIEM Plugin for Log Shipper - Netskope Technical Documentation
 FortiSIEM Plugin for Log Shipper
 This document explains how to configure the FortiSIEM v1.0.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin supports ingestion of Alerts (Compromised Credential, Policy, Malsite, Malware, DLP, Security Assessment, Quarantine, Remediation, UBA, Watchlist, CTEP), Events (Page, Application, Audit, Infrastructure, Network, Incident, Endpoint), Web Transaction data, and CE logs (Debug, Information, Error, Warning) to FortiSIEM in JSON format.
 Prerequisites
@@ -15545,9 +15540,8 @@ FortiSIEM Plugin for Log Shipper
 ## Scality Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/scality-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T01:53:08+00:00
-**Scraped:** 2026-12-31T14:20:08.321779+00:00
+**Scraped:** 2027-01-01T14:55:48.626436+00:00
 
-Scality Plugin for Log Shipper - Netskope Technical Documentation
 Scality Plugin for Log Shipper
 Release Notes
 1.1.0 (Requires minimum Cloud Exchange version 6.0.0)
@@ -15788,7 +15782,7 @@ Scality Plugin for Log Shipper
 ## Microsoft Azure Event Hubs Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-event-hubs-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T10:37:08+00:00
-**Scraped:** 2026-12-31T14:20:12.587158+00:00
+**Scraped:** 2027-01-01T14:55:53.105406+00:00
 
 Microsoft Azure Event Hubs Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Event Hubs Plugin for Log Shipper
@@ -16118,9 +16112,8 @@ Microsoft Azure Event Hubs Plugin for Log Shipper
 ## Stream Logs to Amazon S3
 **URL:** https://docs.netskope.com/en/stream-logs-to-amazon-s3
 **Last Modified:** 2026-06-15T23:14:22+00:00
-**Scraped:** 2026-12-31T14:20:33.059263+00:00
+**Scraped:** 2027-01-01T14:56:13.078317+00:00
 
-Stream Logs to Amazon S3 - Netskope Technical Documentation
 Stream Logs to Amazon S3
 Netskope Log Streaming supports sending log files to Amazon S3. Provide details for the selected destination type. Destinations supported might offer different features and capabilities. The fields to fill in differ depending on the destination type the user selects.
 Select Amazon S3 with SQS for optimum performance.
@@ -16219,7 +16212,7 @@ Stream Logs to Amazon S3
 ## Stream Logs to Azure Blob
 **URL:** https://docs.netskope.com/en/stream-logs-to-azure-blob
 **Last Modified:** 2026-06-15T23:15:33+00:00
-**Scraped:** 2026-12-31T14:20:34.129499+00:00
+**Scraped:** 2027-01-01T14:56:14.124047+00:00
 
 Stream Logs to Azure Blob - Netskope Technical Documentation
 Stream Logs to Azure Blob
@@ -16248,7 +16241,7 @@ Stream Logs to Azure Blob
 ## Stream Logs to GCP Cloud Storage
 **URL:** https://docs.netskope.com/en/stream-logs-to-gcp-cloud-storage
 **Last Modified:** 2026-06-15T23:24:32+00:00
-**Scraped:** 2026-12-31T14:20:35.182481+00:00
+**Scraped:** 2027-01-01T14:56:15.167252+00:00
 
 Stream Logs to GCP Cloud Storage - Netskope Technical Documentation
 Stream Logs to GCP Cloud Storage
@@ -16297,7 +16290,7 @@ Stream Logs to GCP Cloud Storage
 ## Publisher Logs for Troubleshooting
 **URL:** https://docs.netskope.com/en/publisher-logs-for-troubleshooting
 **Last Modified:** 2026-03-03T02:05:27+00:00
-**Scraped:** 2026-12-31T14:21:26.177555+00:00
+**Scraped:** 2027-01-01T14:57:06.062275+00:00
 
 Publisher Logs for Troubleshooting - Netskope Technical Documentation
 Publisher Logs for Troubleshooting
@@ -16357,8 +16350,9 @@ Publisher Logs for Troubleshooting
 ## Publisher Filtering and Exporting Options
 **URL:** https://docs.netskope.com/en/publisher-filtering-and-exporting-options
 **Last Modified:** 2026-03-03T02:06:50+00:00
-**Scraped:** 2026-12-31T14:21:30.487331+00:00
+**Scraped:** 2027-01-01T14:57:10.263257+00:00
 
+Publisher Filtering and Exporting Options - Netskope Technical Documentation
 Publisher Filtering and Exporting Options
 To use these features, go to
 Settings > Security Cloud Platform > Publishers
@@ -16389,7 +16383,7 @@ Publisher Filtering and Exporting Options
 ## Understanding Supported Audit Log Events
 **URL:** https://docs.netskope.com/en/understanding-supported-audit-log-events
 **Last Modified:** 2026-01-16T07:49:39+00:00
-**Scraped:** 2026-12-31T14:21:39.390244+00:00
+**Scraped:** 2027-01-01T14:57:18.750723+00:00
 
 Understanding Supported Audit Log Events - Netskope Technical Documentation
 Understanding Supported Audit Log Events
@@ -16437,7 +16431,7 @@ Understanding Supported Audit Log Events
 ## CrowdStrike Next-Gen SIEM Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/crowdstrike-next-gen-siem-plugin-for-log-shipper
 **Last Modified:** 2026-12-10T05:38:35+00:00
-**Scraped:** 2026-12-31T14:21:59.644774+00:00
+**Scraped:** 2027-01-01T14:57:38.808042+00:00
 
 CrowdStrike Next-Gen SIEM Plugin for Log Shipper - Netskope Technical Documentation
 CrowdStrike Next-Gen SIEM Plugin for Log Shipper
@@ -16644,7 +16638,7 @@ CrowdStrike Next-Gen SIEM Plugin for Log Shipper
 ## Stream Logs to Splunk
 **URL:** https://docs.netskope.com/en/stream-logs-to-splunk
 **Last Modified:** 2026-05-28T02:28:42+00:00
-**Scraped:** 2026-12-31T14:22:26.461423+00:00
+**Scraped:** 2027-01-01T14:58:05.653849+00:00
 
 Stream Logs to Splunk - Netskope Technical Documentation
 Stream Logs to Splunk
@@ -17072,7 +17066,7 @@ Stream Logs to Splunk
 ## Log Streaming Integrations
 **URL:** https://docs.netskope.com/en/log-streaming-integrations
 **Last Modified:** 2026-02-11T21:38:48+00:00
-**Scraped:** 2026-12-31T14:22:27.512752+00:00
+**Scraped:** 2027-01-01T14:58:06.700733+00:00
 
 Log Streaming Integrations - Netskope Technical Documentation
 Log Streaming Integrations
@@ -17088,7 +17082,7 @@ Log Streaming Integrations
 ## AWS LogStreaming Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-logstreaming-plugin-for-log-shipper
 **Last Modified:** 2026-12-21T12:09:14+00:00
-**Scraped:** 2026-12-31T14:22:34.256451+00:00
+**Scraped:** 2027-01-01T14:58:13.070369+00:00
 
 AWS LogStreaming Plugin for Log Shipper - Netskope Technical Documentation
 AWS LogStreaming Plugin for Log Shipper
@@ -17781,7 +17775,7 @@ AWS LogStreaming Plugin for Log Shipper
 ## Azure Netskope Log Streaming Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/azure-logstreaming-plugin-for-log-shipper
 **Last Modified:** 2026-12-21T12:08:57+00:00
-**Scraped:** 2026-12-31T14:22:57.908613+00:00
+**Scraped:** 2027-01-01T14:58:36.383160+00:00
 
 Azure Netskope Log Streaming Plugin for Log Shipper - Netskope Technical Documentation
 Azure Netskope Log Streaming Plugin for Log Shipper
@@ -18068,7 +18062,7 @@ Azure Netskope Log Streaming Plugin for Log Shipper
 ## Review Custom Query Logs in DSPM
 **URL:** https://docs.netskope.com/en/review-custom-query-logs-in-dspm
 **Last Modified:** 2026-03-01T00:02:46+00:00
-**Scraped:** 2026-12-31T14:23:08.661664+00:00
+**Scraped:** 2027-01-01T14:58:46.963687+00:00
 
 Review Custom Query Logs in DSPM - Netskope Technical Documentation
 Review Custom Query Logs in DSPM
@@ -18211,7 +18205,7 @@ Review Custom Query Logs in DSPM
 ## View DSPM Activity Logs
 **URL:** https://docs.netskope.com/en/view-dspm-activity-logs
 **Last Modified:** 2026-02-05T19:41:07+00:00
-**Scraped:** 2026-12-31T14:23:47.482914+00:00
+**Scraped:** 2027-01-01T14:59:25.214193+00:00
 
 View DSPM Activity Logs - Netskope Technical Documentation
 View DSPM Activity Logs
@@ -18335,9 +18329,8 @@ View DSPM Activity Logs
 ## Audit Log
 **URL:** https://docs.netskope.com/en/audit-log-1
 **Last Modified:** 2025-08-31T01:38:34+00:00
-**Scraped:** 2026-12-31T14:24:23.997850+00:00
+**Scraped:** 2027-01-01T15:00:01.705372+00:00
 
-Audit Log - Netskope Technical Documentation
 Audit Log
 Home
 >
@@ -18524,7 +18517,7 @@ Audit Log
 ## Stream Logs to IBM QRadar
 **URL:** https://docs.netskope.com/en/stream-logs-to-ibm-qradar
 **Last Modified:** 2025-08-31T01:49:51+00:00
-**Scraped:** 2026-12-31T14:24:47.984524+00:00
+**Scraped:** 2027-01-01T15:00:25.426324+00:00
 
 Stream Logs to IBM QRadar - Netskope Technical Documentation
 Stream Logs to IBM QRadar
@@ -18579,7 +18572,7 @@ Stream Logs to IBM QRadar
 ## Stream Logs to Crowdstrike
 **URL:** https://docs.netskope.com/en/stream-logs-to-crowdstrike
 **Last Modified:** 2026-06-02T17:58:08+00:00
-**Scraped:** 2026-12-31T14:24:49.039319+00:00
+**Scraped:** 2027-01-01T15:00:26.514740+00:00
 
 Stream Logs to Crowdstrike - Netskope Technical Documentation
 Stream Logs to Crowdstrike
@@ -18739,9 +18732,8 @@ Stream Logs to Crowdstrike
 ## Stream Logs to Cribl
 **URL:** https://docs.netskope.com/en/stream-logs-to-cribl
 **Last Modified:** 2025-08-31T01:49:51+00:00
-**Scraped:** 2026-12-31T14:24:53.282728+00:00
+**Scraped:** 2027-01-01T15:00:30.709659+00:00
 
-Stream Logs to Cribl - Netskope Technical Documentation
 Stream Logs to Cribl
 The Netskope pack for Cribl offers log parsing and normalization for Netskope’s WebTx logs that are generated and placed into cloud storage containers (Netskope Log Streaming) by Intelligent Security Services Edge (SSE) components. The Netskope events are usually captured using a Cribl Stream Rest Collector whose config is maintained in the Cribl REST Collector Repository.
 Cribl’s pack retrieves web transaction data for the purpose of integrating this rich context into security analytics systems or for long-term compliance needs. Functionality within the packs dropping or reducing the data. Post setting up the stream to the cloud bucket, this pack can be used to ensure appropriate streaming to Cribl.
@@ -18762,7 +18754,7 @@ Stream Logs to Cribl
 ## Stream Logs to Elastic
 **URL:** https://docs.netskope.com/en/stream-logs-to-elastic
 **Last Modified:** 2025-10-14T23:25:04+00:00
-**Scraped:** 2026-12-31T14:25:52.190196+00:00
+**Scraped:** 2027-01-01T15:01:29.129137+00:00
 
 Stream Logs to Elastic - Netskope Technical Documentation
 Stream Logs to Elastic
@@ -18837,7 +18829,7 @@ Stream Logs to Elastic
 ## Action Logs
 **URL:** https://docs.netskope.com/en/action-logs
 **Last Modified:** 2025-10-31T23:04:54+00:00
-**Scraped:** 2026-12-31T14:26:11.423841+00:00
+**Scraped:** 2027-01-01T15:01:48.172430+00:00
 
 Action Logs - Netskope Technical Documentation
 Action Logs
@@ -18902,7 +18894,7 @@ Action Logs
 ## Importing and Exporting Dashboards
 **URL:** https://docs.netskope.com/en/importing-and-exporting-dashboards
 **Last Modified:** 2026-02-02T06:38:13+00:00
-**Scraped:** 2026-12-31T14:27:02.368494+00:00
+**Scraped:** 2027-01-01T15:02:38.282184+00:00
 
 Importing and Exporting Dashboards - Netskope Technical Documentation
 Importing and Exporting Dashboards
@@ -18983,9 +18975,8 @@ Importing and Exporting Dashboards
 ## Darktrace Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/darktrace-plugin-for-log-shipper
 **Last Modified:** 2026-03-18T01:41:50+00:00
-**Scraped:** 2026-12-31T14:28:01.009639+00:00
+**Scraped:** 2027-01-01T15:03:36.263213+00:00
 
-Darktrace Plugin for Log Shipper - Netskope Technical Documentation
 Darktrace Plugin for Log Shipper
 This document explains how to configure the Darktrace v1.0.0 plugin with the Log Shipper module of the Netskope Cloud Exchange platform. This plugin supports ingestion of Alerts (Anomaly, DLP, Malware, Policy, Compromised Credential, Legal Hold, Malsite, Quarantine, Remediation, Security Assessment, Watchlist, UBA, CTEP, Device, Content), Events (Page, Application, Audit, Infrastructure, Network, Incident, Endpoint, Client Status), BWAN Events (Authentication, Audit, Client, Gateway, System), WebTx [via Netskope LogStreaming] and Logs (Debug, Information, Error, Warning). The data will be ingested in the SIEM platform. This plugin supports ingestion in CEF and JSON format.
 Prerequisites
@@ -19161,8 +19152,8 @@ Darktrace Plugin for Log Shipper
 ---
 ## App Catalog and Risk Assessment
 **URL:** https://docs.netskope.com/en/app-catalog-and-risk-assessment
-**Last Modified:** 2026-11-18T05:44:10+00:00
-**Scraped:** 2026-12-31T14:28:27.453121+00:00
+**Last Modified:** 2026-12-30T16:46:34+00:00
+**Scraped:** 2027-01-01T15:04:02.812561+00:00
 
 App Catalog and Risk Assessment - Netskope Technical Documentation
 App Catalog and Risk Assessment
@@ -19258,7 +19249,7 @@ App Catalog and Risk Assessment
 ## Manage Logs
 **URL:** https://docs.netskope.com/en/manage-logs
 **Last Modified:** 2026-05-18T15:01:10+00:00
-**Scraped:** 2026-12-31T14:29:06.265979+00:00
+**Scraped:** 2027-01-01T15:04:40.912957+00:00
 
 Manage Logs - Netskope Technical Documentation
 Manage Logs
@@ -19317,7 +19308,7 @@ Manage Logs
 ## Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
 **URL:** https://docs.netskope.com/en/optimizing-splunk-ingestion-for-netskope-log-streaming-web-transaction-logs
 **Last Modified:** 2026-04-02T21:46:19+00:00
-**Scraped:** 2026-12-31T14:29:25.561386+00:00
+**Scraped:** 2027-01-01T15:05:00.319665+00:00
 
 Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs - Netskope Technical Documentation
 Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
@@ -19416,7 +19407,7 @@ Optimizing Splunk Ingestion for Netskope Log Streaming Web Transaction Logs
 ## Log Shipper Syslog Mapping
 **URL:** https://docs.netskope.com/en/log-shipper-syslog-mapping
 **Last Modified:** 2026-04-28T07:06:12+00:00
-**Scraped:** 2026-12-31T14:29:49.216358+00:00
+**Scraped:** 2027-01-01T15:05:23.529531+00:00
 
 Log Shipper Syslog Mapping - Netskope Technical Documentation
 Log Shipper Syslog Mapping
@@ -19445,7 +19436,7 @@ Log Shipper Syslog Mapping
 ## Microsoft Azure Log Analytics Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/microsoft-azure-log-analytics-plugin-for-log-shipper
 **Last Modified:** 2026-12-03T09:37:57+00:00
-**Scraped:** 2026-12-31T14:30:51.803404+00:00
+**Scraped:** 2027-01-01T15:06:25.766431+00:00
 
 Microsoft Azure Log Analytics Plugin for Log Shipper - Netskope Technical Documentation
 Microsoft Azure Log Analytics Plugin for Log Shipper
@@ -21092,7 +21083,7 @@ Microsoft Azure Log Analytics Plugin for Log Shipper
 ## Databricks Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/databricks-plugin-for-log-shipper
 **Last Modified:** 2026-10-08T21:51:55+00:00
-**Scraped:** 2026-12-31T14:31:14.244137+00:00
+**Scraped:** 2027-01-01T15:06:48.037187+00:00
 
 Databricks Plugin for Log Shipper - Netskope Technical Documentation
 Databricks Plugin for Log Shipper
@@ -21767,8 +21758,9 @@ Databricks Plugin for Log Shipper
 ## Configure Azure Log Analytics Workspace
 **URL:** https://docs.netskope.com/en/configure-azure-log-analytics-workspace
 **Last Modified:** 2026-07-13T05:09:33+00:00
-**Scraped:** 2026-12-31T14:31:29.128004+00:00
+**Scraped:** 2027-01-01T15:07:03.069913+00:00
 
+Configure Azure Log Analytics Workspace - Netskope Technical Documentation
 Configure Azure Log Analytics Workspace
 Integrating an Azure Log Analytics workspace with Netskope enables Microsoft Graph activity logs to flow from your SharePoint environment, including commercial, GCC, and GCC High tenants into Netskope for security monitoring and threat investigation. These logs expand the data available to
 Netskope Behavior Analytics
@@ -21887,24 +21879,25 @@ Configure Azure Log Analytics Workspace
 ---
 ## New MCP Servers added to MCP Servers Catalog
 **URL:** https://docs.netskope.com/en/non-cataloged-mcp-servers
-**Last Modified:** 2026-12-03T05:01:43+00:00
-**Scraped:** 2026-12-31T14:31:50.816587+00:00
+**Last Modified:** 2026-12-30T16:29:13+00:00
+**Scraped:** 2027-01-01T15:07:24.169232+00:00
 
 New MCP Servers added to MCP Servers Catalog
-MCP servers listed on this page are supported for Real-time Protection (RTP) policy creation. You can select these servers directly from the
+Netskope continuously expands the MCP Server Catalog (App Catalog > Generative AI > MCP Servers) to provide visibility and risk assessments for newly discovered remote MCP servers and code repositories.
+Real-time Protection (RTP) Policy Support
+All newly added MCP servers listed on this page are now fully supported for Real-time Protection (RTP) policy creation. You can select these servers directly from the
 Remote MCP Server
-list when configuring an
-Agentic Access
-policy, and they are automatically included in
-Category (
-MCP Server
-)
-and
-Any MCP Server Traffic
-policies.
-For configuration steps, see
-Real-time Protection Policies for MCP Security
+list when configuring an Agentic Access policy, and they are automatically included in Category (MCP Server) and Any MCP Server Traffic policies without requiring a separate Destination Profile.
+Not Available in Native Policy Dropdowns (Legacy Behavior):
+Newly added MCP servers do not appear in the Remote MCP Server selection dropdown when creating an Agentic Access Real-time Protection policy prior to native catalog sync.
+Excluded from Category-Based Policies (Legacy Behavior):
+Newly added servers are excluded from broad category rules (such as Any MCP Server Traffic) prior to native catalog sync.
+How to Enforce Policies on Destination-Profile Servers:
+To allow, alert, or block traffic to any newly added MCP server that requires a Destination Profile, create a URL-based Destination Profile using the server’s endpoint URL and attach it to a Real-time Protection policy. For step-by-step instructions, see
+Creating a Destination Profile for a Non-Cataloged MCP Server
 .
+Newly Added MCP Servers (Require Destination Profile)
+The following MCP servers have been added to the MCP Server Catalog and require a Destination Profile for Real-time Protection policy enforcement:
 Adobe AEM MCP
 Adobe Experience Manager MCP
 Affinity MCP
@@ -22131,8 +22124,253 @@ YokTez MCP
 You.com MCP
 Zoho MCP
 ZoomInfo MCP
-MCP Servers added up to Release 139.0.0
-The following MCP Servers that were added up to release 139.0.0 are available as part of the RTP policy.
+Adobe AEM MCP
+Adobe Experience Manager MCP
+Affinity MCP
+AgentMail MCP
+AgentNDX MCP
+AIDesigner MCP
+AirOps MCP
+Airtable MCP
+Akeneo MCP
+Alkemi MCP
+alphaXiv MCP
+Amazon Web Services MCP
+Apiiro Guardian Agent MCP
+Apollo MCP
+Appwrite Docs MCP
+Arcadia Finance MCP
+Atlan MCP
+Atlassian Rovo MCP
+Auth0 Docs MCP
+Base44 MCP
+Better Auth MCP
+Bigdata.com MCP
+Biorxiv MCP
+Bitly MCP
+Bitrefill MCP
+Booking.com MCP
+Braintrust MCP
+Brevo MCP
+Browser Use MCP
+Bryntum MCP
+Business Central MCP
+Cala MCP
+Calendly MCP
+CData Connect AI MCP
+Circleback MCP
+Claap MCP
+Clarity AI MCP
+Clay MCP
+ClickUp MCP
+Cloudflare API MCP
+Cloudflare Workers Builds MCP
+Cloudinary MCP
+CockroachDB Cloud MCP
+CoinGecko MCP
+Common Room MCP
+Consensus MCP
+Contentful Remote MCP
+Context7 MCP
+CopilotKit MCP
+Cortex MCP
+Coupler.io MCP
+Craft MCP
+Cube MCP
+Customer.io MCP
+Cypress Cloud MCP
+Datadog MCP
+DataHub MCP
+DealCentre MCP
+Demandbase MCP
+DevCyle MCP
+DevExpress MCP
+Devolutions Documentation MCP
+DigiCert MCP
+DocBase MCP
+Document360 MCP
+Dovetail MCP
+Drata MCP
+Draup MCP
+Draw.io MCP
+Dropbox MCP
+DX MCP
+EDINET DB MCP
+Egnyte MCP
+Embrace MCP
+Etherscan MCP
+Excalidraw+ MCP
+Exotel MCP
+Expo MCP
+Fal.ai MCP
+Fast MCP
+Fast.io MCP
+Fathom MCP
+Figma MCP
+Finout MCP
+Fluid Attacks MCP
+freee MCP
+Gamma MCP
+GitLab MCP
+GitMCP MCP
+Glama MCP
+Glean Docs MCP
+Gmail MCP
+GoDaddy Domains MCP
+Google Calendar MCP
+Google Drive MCP
+Granola MCP
+Greptile MCP
+Guru MCP
+Harness Developer Hub MCP
+Hex MCP
+Higgsfield AI MCP
+IFTTT MCP
+Incident.io MCP
+Inkeep MCP
+InsideOut MCP
+Instacart MCP
+InvertirOnline MCP
+Jam MCP
+Jamf Developer Portal MCP
+Jina AI Remote MCP
+Job Search MCP
+Jotform MCP
+Kaggle MCP
+Kentico Content Modeling MCP
+Kentico Documentation MCP
+Kiwi.com MCP
+Klaviyo MCP
+Knock MCP
+Krisp MCP
+LangChain Docs MCP
+LangSmith MCP
+LeanIX MCP
+Lenny Transcripts MCP
+LiveKit Docs MCP
+LogRocket MCP
+Lucid Developer Documentation MCP
+Magic Patterns MCP
+MailerLite MCP
+Marvin EU MCP
+Marvin MCP
+Medusa MCP
+Mem MCP
+Mem0 MCP
+Mermaid Chart MCP
+Microchip MCP
+Microsoft 365 Enterprise MCP
+Microsoft Fabric MCP
+Microsoft Sentinel MCP
+Mintlify MCP
+Monte Carlo MCP
+Morningstar MCP
+MoSPI MCP
+Mural Pay API MCP
+Music Studio MCP
+N8n MCP
+Netskope MCP
+New Relic MCP
+Nimble MCP
+OneTrust Developer Portal MCP
+OpenAI Docs MCP
+OpenFGA MCP
+OpenZeppelin Cairo Contracts MCP
+OpenZeppelin Solidity Contracts MCP
+OpenZeppelin Stellar Contracts MCP
+OpenZeppelin Stylus Contracts MCP
+Otter MCP
+PagerDuty MCP
+PandaDoc MCP
+Parallel Task MCP
+Pganalyze MCP
+Pipeworx MCP
+PixelLab MCP
+Plane MCP
+Port MCP
+PostHog MCP
+Privy Docs MCP
+prompts.chat MCP
+PubMed MCP
+Pylon MCP
+Quartr MCP
+Raygun MCP
+Read AI MCP
+ReadMe Documentation MCP
+Readwise MCP
+Redpanda Docs MCP
+Render MCP
+Sanity MCP
+Scalar MCP
+Scalr MCP
+Scholar Gateway MCP
+Scholar Sidekick MCP
+Semrush MCP
+SFR Analytics MCP
+Sigma Computing MCP
+SignNow MCP
+SimilarWeb MCP
+Sitecore Marketer MCP
+Slack MCP
+Slite MCP
+Smartsheet MCP
+Socket MCP
+Solo.io Docs MCP
+Sourcegraph MCP
+Sportradar MCP
+Stack Overflow MCP
+Storyblok MCP
+Subframe MCP
+Supermetrics MCP
+Svelte MCP
+ThoughtSpot MCP
+ThousandEyes MCP
+Thumbtack MCP
+TicketLens MCP
+TickTick MCP
+Tldraw MCP
+Topsort Analytics MCP
+Topsort Documentation MCP
+Tredict MCP
+Trivago MCP
+Unblocked MCP
+Vaadin MCP
+Vantage MCP
+VedAstro MCP
+VidIQ MCP
+Vuetify MCP
+Windsor.ai MCP
+Wiz MCP
+WordPress.com MCP
+Workable MCP
+Wrike MCP
+Wyndham Hotels & Resorts MCP
+Yargı MCP
+YokTez MCP
+You.com MCP
+Zoho MCP
+ZoomInfo MCP
+MCP Servers Added up to Release 139.0.0
+The following MCP servers added up to Release 139.0.0 are natively available in the Remote MCP Server dropdown when creating Real-time Protection policies:
+File AI
+urlDNA
+Aiven
+vLEI.wiki
+pre.dev Architect
+Nuxt
+Kite
+Explorium
+Sosumi
+ABAP
+Data.gouv.fr
+Pg-aiguide
+Monday.com
+Amplitude
+Rootly
+Hugging Face
+Open Targets Platform
+Miro
+Heroku
 File AI
 urlDNA
 Aiven
@@ -22159,7 +22397,7 @@ New MCP Servers added to MCP Servers Catalog
 ## Collect Logs from a Publisher
 **URL:** https://docs.netskope.com/en/collect-logs-from-a-publisher
 **Last Modified:** 2026-11-10T15:22:16+00:00
-**Scraped:** 2026-12-31T14:32:13.048269+00:00
+**Scraped:** 2027-01-01T15:07:46.186086+00:00
 
 Collect Logs from a Publisher - Netskope Technical Documentation
 Collect Logs from a Publisher
@@ -22397,7 +22635,7 @@ Collect Logs from a Publisher
 ## AI Asset billing methodology
 **URL:** https://docs.netskope.com/en/ai-asset-billing-methodology
 **Last Modified:** 2026-12-04T09:42:35+00:00
-**Scraped:** 2026-12-31T14:32:46.380529+00:00
+**Scraped:** 2027-01-01T15:08:19.198375+00:00
 
 AI Asset billing methodology - Netskope Technical Documentation
 AI Asset billing methodology
@@ -22537,9 +22775,8 @@ AI Asset billing methodology
 ## Log Shipper Module
 **URL:** https://docs.netskope.com/en/log-shipper-module
 **Last Modified:** 2026-11-24T20:55:13+00:00
-**Scraped:** 2026-12-31T14:34:44.446822+00:00
+**Scraped:** 2027-01-01T15:10:16.110190+00:00
 
-Log Shipper Module - Netskope Technical Documentation
 Log Shipper Module
 Log Shipper is a logging service that pulls all or a subset of customer tenant events and alerts logs and sends them in a customized, customer-selected format to its SIEM and datalake(s) using either the mapping wizard or the raw editor. Use either tool to add or remove fields, change mappings, change field headers, transform field extended attributes, or insert static placeholders to meet your specific log requirements.
 To enable the
@@ -22623,7 +22860,7 @@ Log Shipper Module
 ## AWS CloudWatch Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/aws-cloudwatch-plugin-for-log-shipper
 **Last Modified:** 2026-10-29T02:54:29+00:00
-**Scraped:** 2026-12-31T14:35:32.058993+00:00
+**Scraped:** 2027-01-01T15:11:03.424867+00:00
 
 AWS CloudWatch Plugin for Log Shipper - Netskope Technical Documentation
 AWS CloudWatch Plugin for Log Shipper
@@ -23524,7 +23761,7 @@ AWS CloudWatch Plugin for Log Shipper
 ## Snowflake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/snowflake-plugin-for-log-shipper
 **Last Modified:** 2026-11-18T01:55:51+00:00
-**Scraped:** 2026-12-31T14:36:09.908267+00:00
+**Scraped:** 2027-01-01T15:11:40.662662+00:00
 
 Snowflake Plugin for Log Shipper - Netskope Technical Documentation
 Snowflake Plugin for Log Shipper
@@ -25095,7 +25332,7 @@ Snowflake Plugin for Log Shipper
 ## SentinelOne Singularity Data Lake Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/sentinelone-singularity-data-lake-plugin-for-log-shipper
 **Last Modified:** 2026-12-09T20:22:13+00:00
-**Scraped:** 2026-12-31T14:36:18.598048+00:00
+**Scraped:** 2027-01-01T15:11:49.228733+00:00
 
 SentinelOne Singularity Data Lake Plugin for Log Shipper - Netskope Technical Documentation
 SentinelOne Singularity Data Lake Plugin for Log Shipper
@@ -25483,7 +25720,7 @@ SentinelOne Singularity Data Lake Plugin for Log Shipper
 ## Palo Alto Networks Cortex XDR Plugin for Log Shipper
 **URL:** https://docs.netskope.com/en/palo-alto-networks-cortex-xdr-plugin-for-log-shipper
 **Last Modified:** 2026-12-16T01:03:20+00:00
-**Scraped:** 2026-12-31T14:37:27.046547+00:00
+**Scraped:** 2027-01-01T15:12:57.185930+00:00
 
 Palo Alto Networks Cortex XDR Plugin for Log Shipper - Netskope Technical Documentation
 Palo Alto Networks Cortex XDR Plugin for Log Shipper
@@ -25730,10 +25967,149 @@ In this Topic
 Palo Alto Networks Cortex XDR Plugin for Log Shipper
 
 ---
+## Creating a Destination Profile for a Non-Cataloged MCP Server
+**URL:** https://docs.netskope.com/en/creating-a-destination-profile-for-a-non-cataloged-mcp-server
+**Last Modified:** 2026-12-30T16:56:57+00:00
+**Scraped:** 2027-01-01T15:13:05.907660+00:00
+
+Creating a Destination Profile for a Non-Cataloged MCP Server - Netskope Technical Documentation
+Creating a Destination Profile for a Non-Cataloged MCP Server
+While Netskope’s
+MCP Servers Catalog
+provides out-of-the-box recognition and policy selection for
+15,000+ remote MCP servers
+, engineering teams frequently build private internal MCP servers or connect to brand-new endpoints not yet listed in public directories. To govern a non-cataloged MCP server in a Real-time Protection (RTP) policy, create a URL-based
+Destination Profile
+and attach it to your policy rules.
+Watch how to use a Destination Profile to contain shadow MCP servers.
+Prerequisites
+Destination Profile Option Enabled:
+If
+Destination
+is not visible under
+Policies > Real-time Protection
+(or under
+Policies > Profiles
+), contact Netskope Support to enable the Destination Profile option for your tenant.
+SSL Decryption Enabled:
+URL records containing a path (for example,
+mygitserver.com/mcp
+) apply only to native HTTP and decrypted HTTPS traffic. Ensure SSL decryption is enabled for the target MCP server domain.
+How Destination Profile Enforcement Works
+The workflow involves creating a reusable URL definition for the MCP server endpoint and referencing that profile inside a Real-time Protection policy:
+Create a Destination Profile:
+Define the exact MCP server URL under
+Policies > Real-time Protection > Destination
+.
+Attach to an RTP Policy:
+Reference the profile as criteria in an
+Agentic Access
+Real-time Protection policy.
+Enforce Inline:
+Netskope evaluates outbound MCP requests against the profile URL and applies your configured policy action.
+Step 1: Create a Destination Profile
+Log in to the Netskope Tenant UI and navigate to
+Policies > Real-time Protection > Destination
+(or
+Policies > Profiles > Destination
+).
+Click
+New Destination Profile
+.
+Enter a descriptive
+Destination Profile Name
+(for example,
+Git MCP
+) and an optional
+Description
+.
+Under
+Match Type
+, select
+Exact
+(
+Case Insensitive
+or
+Case Sensitive
+) or
+RegEx
+.
+In the
+Definition
+field, enter
+one (and only one)
+MCP server URL (for example,
+mygitserver.com/mcp
+).
+Note:
+Enter only a single MCP server URL per Destination Profile when creating profiles for non-cataloged MCP servers.
+Click
+Save
+.
+Step 2: Create a Real-time Protection Policy Using the Destination Profile
+Navigate to
+Policies > Real-time Protection
+.
+Click
+New Policy
+and select
+Agentic Access
+.
+Under
+Source
+, keep
+All Users
+or click
+Add Criteria
+to scope the rule to specific users or groups.
+Under
+Destination
+, select
+Any MCP Server Traffic
+, click
+Add Criteria & Constraints
+, and select
+Destination Profile
+.
+Click the
+Destination Profile =
+field and select the profile(s) you created in Step 1 (for example,
+Git MCP
+). Keep the operator set to
+Matches
+.
+Under
+Profile & Action
+, select the desired
+Action
+(for example,
+Block
+or
+Alert
+) and an optional notification template.
+Enter a
+Policy Name
+, verify
+Status
+is
+Enabled
+, and click
+Save
+.
+Click
+Apply Changes
+in the upper-right corner of the Real-time Protection page to enforce the policy.
+Related Documentation
+New MCP Servers added to MCP Servers Catalog
+Configuring Agentic Access Policies
+In this Topic
+Creating a Destination Profile for a Non-Cataloged MCP Server
+
+---
 ## Log Streaming
 **URL:** https://docs.netskope.com/en/log-streaming
 **Last Modified:** 2026-04-27T21:31:56+00:00
-**Scraped:** 2026-12-31T14:38:09.752802+00:00
+**Scraped:** 2027-01-01T15:13:46.762085+00:00
 
 Log Streaming - Netskope Technical Documentation
 Log Streaming
